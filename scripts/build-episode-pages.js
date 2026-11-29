@@ -35,7 +35,7 @@ const PAGES = path.join(SITE, 'episodes');
 const ORIGIN = 'https://outofourdepth.com';
 const GENERATOR = 'scripts/build-episode-pages.js';
 const SHOW = 'Out of Our Depth';
-const SHOW_LINE = 'Out of Our Depth: AI for Normal People with Josh and Mary Eiland';
+const SHOW_LINE = 'Out of Our Depth: AI for Normal People with Josh Eiland and Mary Blankemeier';
 const APPLE_SHOW_ID = '6819080935';
 const RSS = 'https://anchor.fm/s/1174fa1b0/podcast/rss';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128 Safari/537.36';
@@ -271,7 +271,7 @@ async function importSnapshots(manifest, savedById) {
 
 const PEOPLE = [
   { '@type': 'Person', name: 'Josh Eiland' },
-  { '@type': 'Person', name: 'Mary Eiland', alternateName: 'Mary Blankemeier' },
+  { '@type': 'Person', name: 'Mary Blankemeier' },
 ];
 
 function jsonLd(obj) {
@@ -413,7 +413,7 @@ ${nav(true)}
       <header class="ep-head">
         <p class="h-mono"><a href="/#episodes">Episode ${ep.number}</a></p>
         <h1>${esc(title)}</h1>
-        <p class="ep-show"><a href="/">${SHOW}</a>: AI for Normal People with Josh and Mary Eiland</p>
+        <p class="ep-show"><a href="/">${SHOW}</a>: AI for Normal People with Josh Eiland and Mary Blankemeier</p>
         <p class="ep-date">Published <time datetime="${ep.published}">${date}</time>${snap.lengthSeconds ? `, ${Math.round(snap.lengthSeconds / 60)} minutes` : ''}</p>
       </header>
       <div class="ep-video">
@@ -451,7 +451,7 @@ function seriesLd(cfg) {
     '@id': `${ORIGIN}/#podcast`,
     name: SHOW,
     alternateName: 'Out of Our Depth: AI for Normal People',
-    description: 'Out of Our Depth is the AI for Normal People podcast with Josh and Mary Eiland, newlyweds at Stanford Business School learning AI out loud. Every week they dig into the hot topics in AI, test the tools and share back what they learn in plain English.',
+    description: 'Out of Our Depth is the AI for Normal People podcast with Josh Eiland and Mary Blankemeier, newlyweds at Stanford Business School learning AI out loud. Every week they dig into the hot topics in AI, test the tools and share back what they learn in plain English.',
     url: `${ORIGIN}/`,
     image: `${ORIGIN}/images/og-v7.png`,
     inLanguage: 'en',

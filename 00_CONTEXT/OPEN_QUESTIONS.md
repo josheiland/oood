@@ -54,6 +54,6 @@ Resolved by Josh's production instruction. See the November 25 release decision 
 
 ## Episode pages and search (GEO) — 2026-11-29
 
-- Which surname should the site and structured data use for Mary? The GEO brief and the caption glossary say "Mary Eiland"; the homepage About section, the bonus episode's YouTube description and the Builds page say "Mary Blankemeier". The `geo-site` branch uses "Mary Eiland" with "Mary Blankemeier" as `alternateName`.
-- Who adds each new episode to `04_PUBLISHING/site-episode-pages/manifest.json` and runs the `--import`, and when (at closeout)? Until someone does, a new episode's card links to YouTube.
+- ~~Which surname should the site and structured data use for Mary?~~ Resolved 2026-11-29: Josh said keep "Mary Blankemeier" for now. Pages and JSON-LD say "Josh Eiland and Mary Blankemeier".
+- Who adds each new episode to `04_PUBLISHING/site-episode-pages/manifest.json` and runs the `--import`, and when (at closeout)? Until someone does, a new episode's card links to YouTube. (jtan offered on 11/29 to do it at each closeout.)
 - Should the homepage show all episodes, or link to an all-episodes page, instead of the six newest plus "All on YouTube"?
