@@ -27,6 +27,12 @@ window.OOOD = {
   episodes: [
     // episodes:start
     {
+      id: 'd5azkffEuBI', number: '015', title: 'How to Use ChatGPT & Claude to HACK Cyber Monday',
+      published: '2026-11-29T03:00:15+00:00',
+      url: 'https://www.youtube.com/watch?v=d5azkffEuBI',
+      thumbnail: 'https://i.ytimg.com/vi/d5azkffEuBI/maxresdefault.jpg'
+    },
+    {
       id: 'B7CdxJTgh_0', number: '014', title: 'How We Use ChatGPT, Claude & Instinct as Personal Assistants',
       published: '2026-11-22T04:54:07+00:00',
       url: 'https://www.youtube.com/watch?v=B7CdxJTgh_0',
