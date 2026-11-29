@@ -351,7 +351,7 @@ function renderPage(ep, snap, ctx) {
 ${chapters.map((c) => {
     const inTranscript = sections.some((s) => s.start === c.start);
     const read = inTranscript ? ` <a class="ep-read" href="#t-${c.start}" data-read aria-label="Read the transcript of ${esc(c.title)}">Read</a>` : '';
-    return `            <li><a class="ep-ch" href="${at(c.start)}" target="_blank" rel="noopener"><span class="ep-time">${clock(c.start)}</span> ${esc(c.title)}</a>${read}</li>`;
+    return `            <li><a class="ep-ch" href="${at(c.start)}" target="_blank" rel="noopener" data-seek="${Math.floor(c.start)}"><span class="ep-time">${clock(c.start)}</span> ${esc(c.title)}</a>${read}</li>`;
   }).join('\n')}
           </ol>
         </section>`
@@ -365,9 +365,9 @@ ${chapters.map((c) => {
           <h2 id="transcript-title">Transcript</h2>
           <details class="ep-tx" id="transcript" data-transcript>
             <summary>Read the full transcript</summary>
-            <p class="ep-note">Made from our captions for the version on YouTube, so a few words may be off. Each time links to that moment in the video.</p>
+            <p class="ep-note">Made from our captions for the version on YouTube, so a few words may be off. Click a time to play the video from there.</p>
 ${sections.map((s) => `            <h3 id="t-${s.start}">${esc(s.title)}</h3>
-${s.paragraphs.map((p) => `            <p><a class="ep-time" href="${at(p.start)}" target="_blank" rel="noopener">${clock(p.start)}</a> ${esc(p.text)}</p>`).join('\n')}`).join('\n')}
+${s.paragraphs.map((p) => `            <p><a class="ep-time" href="${at(p.start)}" target="_blank" rel="noopener" data-seek="${Math.floor(p.start)}">${clock(p.start)}</a> ${esc(p.text)}</p>`).join('\n')}`).join('\n')}
           </details>
         </section>`
     : `
@@ -422,7 +422,7 @@ ${nav(true)}
         <p class="ep-date">Published <time datetime="${ep.published}">${date}</time>${snap.lengthSeconds ? `, ${Math.round(snap.lengthSeconds / 60)} minutes` : ''}</p>
       </header>
       <div class="ep-video">
-        <iframe src="https://www.youtube-nocookie.com/embed/${ep.id}" title="${esc(title)} on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe id="player" data-player src="https://www.youtube-nocookie.com/embed/${ep.id}?enablejsapi=1" title="${esc(title)} on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
       <p class="ep-listen"><a class="h-btn" href="${watch}" target="_blank" rel="noopener">Watch on YouTube</a> <a class="ep-alt" href="${esc(spotify)}" target="_blank" rel="noopener">Spotify</a> <a class="ep-alt" href="${esc(apple)}" target="_blank" rel="noopener">Apple Podcasts</a></p>
       <div class="ep-body">
