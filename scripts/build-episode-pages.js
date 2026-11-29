@@ -555,7 +555,7 @@ ${nav('episodes')}
 ${moreEpisodes(ep, ctx)}
         <section class="ep-box ep-about" aria-labelledby="about-show">
           <h2 id="about-show">About the show</h2>
-          <p>${SHOW_LINE}. Underprepared newlyweds at Stanford GSB, learning AI out loud and sharing what we learn in plain English. New episodes every week.</p>
+          <p>${SHOW_LINE}. Underprepared newlyweds at Stanford Business School, learning AI out loud and sharing what we learn in plain English. New episodes every week.</p>
           <p><a href="/episodes">All episodes</a> <a href="/guide">Free AI from 0 to 1 study guide</a></p>
         </section>
 ${NOTES_FORM}
