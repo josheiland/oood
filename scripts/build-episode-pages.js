@@ -408,6 +408,39 @@ ${jsonLd(x)}
   </script>`).join('\n')}`;
 }
 
+// Previous and next episode (public order), and a pointer to the first episode for newcomers.
+function moreEpisodes(ep, ctx) {
+  const card = (p, label, cls) => p
+    ? `            <a class="ep-more__link ep-more__link--${cls}" href="${p.ep.page}"><span class="ep-more__k">${label} ${p.ep.number}</span><span class="ep-more__t">${esc(p.ep.title)}</span></a>`
+    : '';
+  const links = [card(ctx.prev, 'Previous episode', 'prev'), card(ctx.next, 'Next episode', 'next')].filter(Boolean).join('\n');
+  const start = ctx.starter && ctx.starter.ep.id !== ep.id
+    ? `
+          <p class="ep-start">New here? <a href="${ctx.starter.ep.page}">Start with episode ${ctx.starter.ep.number}</a></p>`
+    : '';
+  return `        <nav class="ep-more" aria-label="More episodes">
+          <div class="ep-more__row">
+${links}
+          </div>${start}
+        </nav>`;
+}
+
+// The homepage's email sign-up, unchanged: same markup and fields, so main.js wires it up the same way and
+// it posts to /api/subscribe exactly as the homepage does (without JS the API redirects to /?subscribed=1).
+const NOTES_FORM = `        <section class="ep-box ep-notes" aria-labelledby="notes-title">
+          <h2 id="notes-title">Get the notes</h2>
+          <form class="h-form" action="/api/subscribe" method="post" data-notes novalidate>
+            <div class="h-form__row">
+              <label class="visually-hidden" for="notes-email">Email address</label>
+              <input class="h-input" id="notes-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Your email" required>
+              <button class="h-btn" type="submit">Send me the notes</button>
+            </div>
+            <input class="notes__hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="h-note">Written by us, when we have something worth sharing</p>
+            <p class="notes__status" data-notes-status role="status" aria-live="polite"></p>
+          </form>
+        </section>`;
+
 function renderPage(ep, snap, ctx) {
   const url = `${ORIGIN}${ep.page}`;
   const title = ep.title;
@@ -517,11 +550,13 @@ ${nav('episodes')}
         <section class="ep-summary" aria-label="What this episode is about">
           <p>${esc(summary)}</p>
         </section>${tryBox}${chapterList}${transcript}
+${moreEpisodes(ep, ctx)}
         <section class="ep-box ep-about" aria-labelledby="about-show">
           <h2 id="about-show">About the show</h2>
           <p>${SHOW_LINE}. Underprepared newlyweds at Stanford GSB, learning AI out loud and sharing what we learn in plain English. New episodes every week.</p>
-          <p><a href="/episodes">All episodes</a> <a href="/guide">Free AI from 0 to 1 study guide</a> <a href="${watch}" target="_blank" rel="noopener">This episode on YouTube</a></p>
+          <p><a href="/episodes">All episodes</a> <a href="/guide">Free AI from 0 to 1 study guide</a></p>
         </section>
+${NOTES_FORM}
       </div>
     </article>
   </main>
@@ -733,11 +768,13 @@ async function main() {
 
   // Pages
   const keep = new Set();
-  for (const { ep, snap, m } of pages) {
+  const ordered = pages.slice().sort((a, b) => a.ep.number.localeCompare(b.ep.number));
+  ordered.forEach(({ ep, snap, m }, i) => {
     const file = path.join(SITE, `${ep.page}.html`);
     keep.add(file);
-    writeIfChanged(file, renderPage(ep, snap, { cfg, summary: m.summary, takeaways: loadTakeaways(ep.id, snap) }), 'page');
-  }
+    const ctx = { cfg, summary: m.summary, takeaways: loadTakeaways(ep.id, snap), prev: ordered[i - 1], next: ordered[i + 1], starter: ordered[0] };
+    writeIfChanged(file, renderPage(ep, snap, ctx), 'page');
+  });
   if (fs.existsSync(PAGES)) {
     for (const name of fs.readdirSync(PAGES)) {
       const file = path.join(PAGES, name);

@@ -107,3 +107,25 @@ a.ep-time:hover { text-decoration: underline; }
   .ep-index .ep { padding: 0; border-top: 0; gap: 10px; }
   .ep-index .ep .ep__thumb { display: block; }
 }
+
+/* End of an episode page: previous and next episode, then the notes sign-up (the homepage form) */
+.ep-more { margin-top: 56px; }
+.ep-more__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.ep-more__link { display: flex; flex-direction: column; gap: 8px; padding: 22px 24px; border-radius: 20px; background: var(--foam); color: var(--navy); text-decoration: none; transition: transform .2s ease; }
+.ep-more__link:hover { transform: translateY(-2px); }
+.ep-more__link:hover .ep-more__t { color: var(--ink); }
+.ep-more__link--next { grid-column: 2; text-align: right; }
+.ep-more__k { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); }
+.ep-more__t { font-weight: 700; font-size: 18px; line-height: 1.3; text-wrap: pretty; }
+.ep-start { margin: 18px 0 0; font-size: 17px; text-align: center; }
+.ep-start a { color: var(--navy); font-weight: 700; text-decoration: underline; text-decoration-color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.ep-notes { text-align: center; }
+.ep-notes .h-form { margin: 0 auto; }
+.ep-notes .h-note { margin-top: 12px; }
+
+@media (max-width: 640px) {
+  .ep-more__row { grid-template-columns: 1fr; gap: 12px; }
+  .ep-more__link--next { grid-column: auto; text-align: left; }
+  .ep-more__link { padding: 18px 20px; }
+  .ep-more__t { font-size: 17px; }
+}

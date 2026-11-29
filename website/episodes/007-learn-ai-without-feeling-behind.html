@@ -197,10 +197,30 @@
             <p><a class="ep-time" href="https://www.youtube.com/watch?v=82qlgC3QcEw&amp;t=2020" target="_blank" rel="noopener" data-seek="2020">33:40</a> Yeah, so drop an upvote on any of the topics you want us to spend more time on in a future episode and if there's a topic that's not already on the list, you can drop it in this little area at the bottom of the page. It sits at outofourdepth.com/learning. We'll link to it in the show notes, but check it out. Let us know if you have any ideas for ways we can improve it. Like Mary said, we'll continue to build it out over time, but hopefully this is helpful for you all and for us. Catch you on the flip. Bye guys. Miss you. Can't wait to see you in the next epi.</p>
           </details>
         </section>
+        <nav class="ep-more" aria-label="More episodes">
+          <div class="ep-more__row">
+            <a class="ep-more__link ep-more__link--prev" href="/episodes/006-ai-planned-our-wedding"><span class="ep-more__k">Previous episode 006</span><span class="ep-more__t">AI Planned Our Wedding</span></a>
+            <a class="ep-more__link ep-more__link--next" href="/episodes/008-will-ai-take-our-jobs-agi"><span class="ep-more__k">Next episode 008</span><span class="ep-more__t">Will AI Take Our Jobs? What AGI Actually Means</span></a>
+          </div>
+          <p class="ep-start">New here? <a href="/episodes/000-we-cant-keep-up-with-ai-either">Start with episode 000</a></p>
+        </nav>
         <section class="ep-box ep-about" aria-labelledby="about-show">
           <h2 id="about-show">About the show</h2>
           <p>Out of Our Depth: AI for Normal People with Josh Eiland and Mary Blankemeier. Underprepared newlyweds at Stanford GSB, learning AI out loud and sharing what we learn in plain English. New episodes every week.</p>
-          <p><a href="/episodes">All episodes</a> <a href="/guide">Free AI from 0 to 1 study guide</a> <a href="https://www.youtube.com/watch?v=82qlgC3QcEw" target="_blank" rel="noopener">This episode on YouTube</a></p>
+          <p><a href="/episodes">All episodes</a> <a href="/guide">Free AI from 0 to 1 study guide</a></p>
+        </section>
+        <section class="ep-box ep-notes" aria-labelledby="notes-title">
+          <h2 id="notes-title">Get the notes</h2>
+          <form class="h-form" action="/api/subscribe" method="post" data-notes novalidate>
+            <div class="h-form__row">
+              <label class="visually-hidden" for="notes-email">Email address</label>
+              <input class="h-input" id="notes-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Your email" required>
+              <button class="h-btn" type="submit">Send me the notes</button>
+            </div>
+            <input class="notes__hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="h-note">Written by us, when we have something worth sharing</p>
+            <p class="notes__status" data-notes-status role="status" aria-live="polite"></p>
+          </form>
         </section>
       </div>
     </article>
