@@ -300,7 +300,8 @@ const FOOTER = `  <footer class="h-foot">
     </div>
   </footer>
   <script src="/config.js"></script>
-  <script src="/main.js"></script>`;
+  <script src="/main.js"></script>
+  <script src="/episode.js"></script>`;
 
 function renderPage(ep, snap, ctx) {
   const url = `${ORIGIN}${ep.page}`;
@@ -349,21 +350,25 @@ function renderPage(ep, snap, ctx) {
           <ol class="ep-chapters">
 ${chapters.map((c) => {
     const inTranscript = sections.some((s) => s.start === c.start);
-    const href = inTranscript ? `#t-${c.start}` : at(c.start);
-    const ext = inTranscript ? '' : ' target="_blank" rel="noopener"';
-    return `            <li><a href="${href}"${ext}><span class="ep-time">${clock(c.start)}</span> ${esc(c.title)}</a></li>`;
+    const read = inTranscript ? ` <a class="ep-read" href="#t-${c.start}" data-read aria-label="Read the transcript of ${esc(c.title)}">Read</a>` : '';
+    return `            <li><a class="ep-ch" href="${at(c.start)}" target="_blank" rel="noopener"><span class="ep-time">${clock(c.start)}</span> ${esc(c.title)}</a>${read}</li>`;
   }).join('\n')}
           </ol>
         </section>`
     : '';
 
+  // The transcript sits in a closed <details>, so the page stays short, but its text is in the HTML for
+  // search engines, AI tools and find-in-page. episode.js opens it when a chapter's "Read" link is used.
   const transcript = sections.length
     ? `
         <section class="ep-transcript" aria-labelledby="transcript-title">
           <h2 id="transcript-title">Transcript</h2>
-          <p class="ep-note">Made from our captions for the version on YouTube, so a few words may be off. Each time links to that moment in the video.</p>
-${sections.map((s) => `          <h3 id="t-${s.start}">${esc(s.title)}</h3>
-${s.paragraphs.map((p) => `          <p><a class="ep-time" href="${at(p.start)}" target="_blank" rel="noopener">${clock(p.start)}</a> ${esc(p.text)}</p>`).join('\n')}`).join('\n')}
+          <details class="ep-tx" id="transcript" data-transcript>
+            <summary>Read the full transcript</summary>
+            <p class="ep-note">Made from our captions for the version on YouTube, so a few words may be off. Each time links to that moment in the video.</p>
+${sections.map((s) => `            <h3 id="t-${s.start}">${esc(s.title)}</h3>
+${s.paragraphs.map((p) => `            <p><a class="ep-time" href="${at(p.start)}" target="_blank" rel="noopener">${clock(p.start)}</a> ${esc(p.text)}</p>`).join('\n')}`).join('\n')}
+          </details>
         </section>`
     : `
         <section class="ep-transcript" aria-labelledby="transcript-title">

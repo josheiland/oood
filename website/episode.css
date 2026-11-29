@@ -25,9 +25,12 @@
 .ep-box { margin-top: 32px; padding: 28px 32px; border-radius: 24px; background: var(--foam); }
 .ep-box h2, .ep-transcript h2 { margin: 0 0 14px; font-weight: 800; font-size: 30px; line-height: 1; letter-spacing: -.01em; text-transform: uppercase; }
 .ep-chapters { margin: 0; padding: 0; list-style: none; }
-.ep-chapters a { display: flex; gap: 14px; padding: 6px 0; color: var(--navy); font-size: 17px; line-height: 1.4; text-decoration: none; }
-.ep-chapters a:hover { color: var(--ink); }
-.ep-chapters a:hover .ep-time { text-decoration: underline; }
+.ep-chapters li { display: flex; align-items: baseline; gap: 16px; }
+.ep-ch { flex: 1; display: flex; gap: 14px; padding: 6px 0; color: var(--navy); font-size: 17px; line-height: 1.4; text-decoration: none; }
+.ep-ch:hover { color: var(--ink); }
+.ep-ch:hover .ep-time { text-decoration: underline; }
+.ep-read { flex: none; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); text-decoration: underline; text-decoration-color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.ep-read:hover { color: var(--navy); }
 
 .ep-time { flex: none; min-width: 4.6em; padding-top: .2em; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
 a.ep-time:hover { text-decoration: underline; }
@@ -35,6 +38,13 @@ a.ep-time:hover { text-decoration: underline; }
 .ep-transcript { margin-top: 56px; }
 .ep-transcript h2 { font-size: 40px; }
 .ep-note { margin: 0 0 8px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.ep-tx > summary { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 10px; background: var(--foam); color: var(--navy); font-weight: 700; font-size: 17px; cursor: pointer; list-style: none; }
+.ep-tx > summary::-webkit-details-marker { display: none; }
+.ep-tx > summary::before { content: '+'; display: inline-block; width: 1em; font-family: var(--mono); font-weight: 700; color: var(--ink); text-align: center; }
+.ep-tx[open] > summary::before { content: '\2212'; }
+.ep-tx > summary:hover { color: var(--ink); }
+.ep-tx > summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.ep-tx[open] > summary { margin-bottom: 20px; }
 .ep-transcript h3 { margin: 36px 0 12px; font-weight: 800; font-size: 22px; line-height: 1.1; text-transform: uppercase; scroll-margin-top: 24px; }
 .ep-transcript p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 .ep-transcript p .ep-time { display: inline-block; min-width: 0; margin-right: 8px; padding-top: 0; }
@@ -52,5 +62,5 @@ a.ep-time:hover { text-decoration: underline; }
   .ep-summary p { font-size: 19px; }
   .ep-box { padding: 22px 20px; border-radius: 20px; }
   .ep-transcript h2 { font-size: 32px; }
-  .ep-chapters a { font-size: 16px; }
+  .ep-ch { font-size: 16px; }
 }
