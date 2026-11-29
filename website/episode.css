@@ -24,6 +24,23 @@
 
 .ep-box { margin-top: 32px; padding: 28px 32px; border-radius: 24px; background: var(--foam); }
 .ep-box h2, .ep-transcript h2 { margin: 0 0 14px; font-weight: 800; font-size: 30px; line-height: 1; letter-spacing: -.01em; text-transform: uppercase; }
+/* Try this: takeaways and prompts from the episode, drafted from the transcript for host review */
+.ep-try h2 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ep-draft { display: inline-block; padding: 5px 9px 4px; border-radius: 6px; background: var(--navy); color: var(--cream); font-family: var(--mono); font-weight: 700; font-size: 11px; line-height: 1; letter-spacing: .12em; text-transform: uppercase; }
+.ep-try__list { margin: 0; padding: 0; list-style: none; }
+.ep-try__list li { position: relative; padding: 7px 0 7px 26px; font-size: 18px; line-height: 1.45; }
+.ep-try__list li::before { content: ''; position: absolute; left: 4px; top: .95em; width: 9px; height: 9px; border-radius: 50%; background: var(--blue); }
+.ep-try__list .ep-time, .ep-prompt__k .ep-time { display: inline; min-width: 0; padding: 0 0 0 4px; color: var(--muted); white-space: nowrap; }
+.ep-try h3 { margin: 22px 0 10px; font-weight: 800; font-size: 18px; line-height: 1.1; text-transform: uppercase; }
+.ep-prompt { margin-top: 12px; padding: 18px 20px; border-radius: 16px; background: var(--cream); }
+.ep-prompt__k { margin: 0 0 6px; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); }
+.ep-prompt__k .ep-time { letter-spacing: .04em; }
+.ep-prompt__text { margin: 0; font-size: 17px; line-height: 1.5; }
+.ep-copy { margin-top: 14px; height: 38px; padding: 0 14px; border: 0; border-radius: 8px; background: var(--navy); color: var(--cream); cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+.ep-copy:hover { background: var(--blue); color: var(--navy); }
+.ep-copy:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.ep-copy[hidden] { display: none; }
+
 .ep-chapters { margin: 0; padding: 0; list-style: none; }
 .ep-chapters li { display: flex; align-items: baseline; gap: 16px; }
 .ep-ch { flex: 1; display: flex; gap: 14px; padding: 6px 0; color: var(--navy); font-size: 17px; line-height: 1.4; text-decoration: none; }
@@ -63,4 +80,6 @@ a.ep-time:hover { text-decoration: underline; }
   .ep-box { padding: 22px 20px; border-radius: 20px; }
   .ep-transcript h2 { font-size: 32px; }
   .ep-ch { font-size: 16px; }
+  .ep-try__list li { font-size: 17px; }
+  .ep-prompt { padding: 16px; }
 }

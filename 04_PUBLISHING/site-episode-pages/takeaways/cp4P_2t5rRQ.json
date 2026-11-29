@@ -1,0 +1,22 @@
+{
+  "videoId": "cp4P_2t5rRQ",
+  "episode": "002",
+  "title": "ChatGPT vs Claude vs Gemini: What's the Difference?",
+  "status": "draft",
+  "source": "01_EPISODES/E002-ai-basics/captions.srt (the 2026-10-03 no-pop-up re-upload; same timing as the original, so one caption file covers both (E002 README))",
+  "takeaways": [
+    { "text": "Use a basic model for quick lookups and save the top model for complex thinking.", "t": 851.5, "quote": "Is this a task that really requires complex thinking or analysis? Or is it, if I'm asking what time does the gas station close tonight, then I can probably use a basic model because it's just going to do a basic web search." },
+    { "text": "Not sure how to use a tool? Ask the AI itself, and send it screenshots.", "t": 1193.2, "quote": "Just ask it, how do I talk through, how do I do this? Send screenshots, ask it, I've never used Claude Code, how do I do that? And it will walk you through." },
+    { "text": "Hit an error you don't understand? Take a screenshot or paste it into the AI.", "t": 1344.1, "quote": "when I get this bug in a website, I have no idea what it means, but to your point, take a screenshot or copy and paste it, put it in the Claude Code" },
+    { "text": "If you're new, learn one tool well and get comfortable before trying others.", "t": 1748.4, "quote": "especially as a beginner, it makes sense to just learn one tool and learn how to use it well, and get comfortable with it." }
+  ],
+  "prompts": [
+    { "label": "Ask how to get started", "text": "I've never used Claude Code, how do I do that?", "t": 1196.2, "quote": "Send screenshots, ask it, I've never used Claude Code, how do I do that?" }
+  ],
+  "left_out": [
+    "Downloading your info to switch tools (1721.6): it's unclear what you download or from where, so we couldn't state it accurately.",
+    "Giving the AI full access so it learns you: Mary says she wouldn't suggest it to others, only does it herself.",
+    "Mary's petition prompt (Canvas, Times New Roman, send to her coordinator): the captions are garbled (\"in fillers all out\", \"make it time. New Roman\") and she sent it without checking first, which isn't advice.",
+    "Investing in human skills like communication and public speaking: shared as a personal bet and opinion, not a concrete step."
+  ]
+}

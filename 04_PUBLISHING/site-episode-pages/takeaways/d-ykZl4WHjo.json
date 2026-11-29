@@ -1,0 +1,23 @@
+{
+  "videoId": "d-ykZl4WHjo",
+  "episode": "001",
+  "title": "Claude/ChatGPT Skills, Projects & Connectors, Explained Simply",
+  "status": "draft",
+  "source": "01_EPISODES/E001-make-ai-useful/captions.srt (v3, the published cut (E001 README))",
+  "takeaways": [
+    { "text": "Tell your project to pull numbers that change from your website instead of typing them into its instructions.", "t": 279.8, "quote": "Or if we know that certain numbers are going to be changing a lot over time, we'll just direct it to pull the latest from our website or whatever other source instead of hard coding those numbers into the instructions." },
+    { "text": "Set up a project for each part of your life you keep coming back to, like a class or a group.", "t": 342.8, "quote": "I set up projects for my different classes for like an organization I'm involved with any sort of area of my life that I'm going to be repeatedly going back to, I want to have a project" },
+    { "text": "Using an app to record meetings? Get everyone's consent first. Some states require it.", "t": 441.3, "quote": "Obviously, you want to make sure you have the consent of anybody that you're recording. That's like a legal requirement in some states and just like the right thing to do in general" },
+    { "text": "Pick a task you do over and over and turn it into a skill.", "t": 644, "quote": "So any kind of repetitive process, I think of as a great use case for building out a skill." },
+    { "text": "Expect to spend some time giving feedback and tuning a setup before it really saves you time.", "t": 1903.8, "quote": "for a lot of these use cases, it takes a little bit of investment upfront to like go back and forth, give it the feedback, tune it up before it's going to really be useful." }
+  ],
+  "prompts": [
+    { "label": "Start a new skill", "text": "I want to build a new skill to do this, help me set it up.", "t": 603.5, "quote": "Hey, I want to build a new skill to do this, help me set it up." },
+    { "label": "Teach it by showing", "text": "Watch me do this process once and learn how to do it. So you can do it going forward.", "t": 619.9, "quote": "So I told it, Hey, watch me do this process once and learn how to do it. So you can do it going forward." },
+    { "label": "Suggest useful skills", "text": "We're starting this new podcast. There's some things that we're going to be doing each time with the episode production. Can you just create a set of skills that will be useful going forward.", "t": 1063.6, "quote": "we're starting this new podcast. Um, there's some things that we're going to be doing each time with the episode production. Can you just like create a set of skills that will be useful, uh, going forward." }
+  ],
+  "left_out": [
+    "Prompt for turning meeting notes into follow-ups (468.6): the captions read \"call out\" and \"drop the follow up emails\", which look like errors for \"Claude\" and \"draft\", so we couldn't quote it cleanly.",
+    "Using Composio to connect several email and Slack accounts: Josh recommends it, but the reason (Claude allowing only one Gmail) is \"the latest that I checked\" and may have changed."
+  ]
+}

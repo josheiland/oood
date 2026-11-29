@@ -1,0 +1,20 @@
+{
+  "videoId": "NKtHzD6y60s",
+  "episode": "012",
+  "title": "How Bad Is AI for the Environment?",
+  "status": "draft",
+  "source": "01_EPISODES/E012-ai-environment/captions.srt (v8, the published cut (E012 README))",
+  "takeaways": [
+    { "text": "Before leaving AI agents (tools that keep working on their own) running, ask if the task is worth the energy.", "t": 1468.3, "quote": "thinking through for different use cases, is it worth the cost, environmental impact, et cetera, to be having ongoing agents running on different things," },
+    { "text": "Use AI to find what in your day affects the environment most, then work on cutting that.", "t": 1586.7, "quote": "use AI to really understand how you are affecting the environment and what is affecting the environment the most in your day to day and try to decrease that" },
+    { "text": "Try what-uses-more.com to compare AI tasks with things like an hour of Netflix or scrolling TikTok.", "t": 1658.7, "quote": "What-uses-more.com. I'll include it in the show notes. It's super interesting because what it does is it lets you look across you know carbon equivalent or you know watt hours different energy units and then compare different tasks so like a hundred lines of AI code or watching one hour Netflix or scrolling TikTok for 30 minutes" }
+  ],
+  "prompts": [],
+  "left_out": [
+    "'If you care about the environment, you should be tinkering with AI' (1255.6) is the episode's main message, but Mary flags it on air as 'a little bit more opinion'.",
+    "'Travel, flying, driving and food matter more than personal AI use' (1144.1) is a host view with no source in the episode, and there is no step to take.",
+    "The per-prompt comparisons (seconds of TV, drops of water, images at 2 to 5 times a text reply, the 33x drop) are numbers, not actions, and the description says several need context.",
+    "Josh's monthly token figure comes from Claude analysing its own use; the description calls it a rough estimate, and the episode gives no prompt for it.",
+    "Making tech companies cover grid and water costs is a policy debate, with no concrete step for viewers."
+  ]
+}

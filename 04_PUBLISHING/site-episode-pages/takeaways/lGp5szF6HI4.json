@@ -1,0 +1,20 @@
+{
+  "videoId": "lGp5szF6HI4",
+  "episode": "008",
+  "title": "Will AI Take Our Jobs? What AGI Actually Means",
+  "status": "draft",
+  "source": "01_EPISODES/E008-agi/ready/captions-draft.srt (v8 / vFINAL, the cut Josh approved (E008 ready/README: four uncertain word groups remain))",
+  "takeaways": [
+    { "text": "If a first try comes out bad, tell it to keep checking and improving its own output against best practices.", "t": 812.9, "quote": "keep evaluating your own output, improving it, looking at best practices that exist elsewhere." },
+    { "text": "Don't take its answer as a given. Have it check its own work, then verify it, maybe with another tool.", "t": 1481.7, "quote": "you can't just take its answer for a given. You need to build into it, having it iteratively check its own work and improve it, and then you need to validate it, and maybe you check it with another tool." },
+    { "text": "Go the extra mile on the wording and formatting so your work doesn't read like raw AI output.", "t": 1505.5, "quote": "It is so obvious now when people don't do the extra mile after on the words or the formatting," }
+  ],
+  "prompts": [],
+  "left_out": [
+    "The description's 'Try this' (test an AI tool against end-to-end help on a task you know well) is not said on air, so it has no transcript source.",
+    "The jagged frontier (great at some tasks, bad at similar ones, like counting the R's in strawberry) is explained as a fact, with no action attached.",
+    "'Learn these tools to make yourself indispensable' and 'design your own systems' are too general; no concrete steps are given.",
+    "The one-year test (an AI replica of a best friend on FaceTime) is a show challenge, not something viewers are told to do.",
+    "Mary's 'the task has to be so defined and clear' comes from a complaint about a website attempt and is followed by Josh's counterpoint, so it was not used as standalone advice."
+  ]
+}

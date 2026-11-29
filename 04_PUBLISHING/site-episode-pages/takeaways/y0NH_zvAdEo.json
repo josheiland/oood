@@ -1,0 +1,16 @@
+{
+  "videoId": "y0NH_zvAdEo",
+  "episode": "000",
+  "title": "We Can’t Keep Up with AI Either (So We Started a Podcast!)",
+  "status": "draft",
+  "source": "01_EPISODES/E000-why-were-here/captions.srt (v11, the published cut (E000 README: captions.srt is the sidecar for the published cut))",
+  "takeaways": [
+    { "text": "Learn the basics of AI even if you're skeptical. It helps you critique it better.", "t": 450.9, "quote": "I think you're doing yourself a disservice to not at least learn about it. Right. And even if it's learning about it, so you can be more educated and effective in critiquing it." }
+  ],
+  "prompts": [],
+  "left_out": [
+    "Josh's honeymoon AI family photos: a story, not a how-to, and we were mixed on it (\"I kind of loved it. I kind of hated it\").",
+    "Following Claire Vo to keep up: Mary mentions it but says she still hasn't found a fun way to stay up to date, so it isn't a clear recommendation.",
+    "Emailing hi@outofourdepth.com with ideas: a request to viewers about the show, not an AI takeaway."
+  ]
+}

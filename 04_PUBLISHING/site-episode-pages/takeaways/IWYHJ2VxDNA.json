@@ -1,0 +1,17 @@
+{
+  "videoId": "IWYHJ2VxDNA",
+  "episode": "013",
+  "title": "The Jensen Huang Scandal, Explained Simply",
+  "status": "draft",
+  "source": "01_EPISODES/E013-nvidia-jensen/captions.srt (v3, the published master (E013 README))",
+  "takeaways": [
+    { "text": "When lots of headlines say something dramatic, check whether it has actually been confirmed.", "t": 123.9, "quote": "So many of the news articles say Chinese spy. Yeah, yeah, yeah. But that's unconfirmed as of now." }
+  ],
+  "prompts": [],
+  "left_out": [
+    "Customers need a backup supplier (21:47): about chip buyers and AI labs, not something a viewer can act on.",
+    "Plan who takes over before you hand something off (18:23): Mary's nonprofit comparison is an observation about NVIDIA, not advice.",
+    "Pick an employer whose leader and mission you believe in (26:35): framed as how companies keep talent, not as advice to job seekers.",
+    "Anything about NVIDIA stock or the AI market: speculation, and the description says it is not investment advice."
+  ]
+}

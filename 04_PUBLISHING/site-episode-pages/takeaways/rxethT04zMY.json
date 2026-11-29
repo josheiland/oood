@@ -1,0 +1,49 @@
+{
+  "videoId": "rxethT04zMY",
+  "episode": "003",
+  "title": "What the Heck is an AI Agent?",
+  "status": "draft",
+  "source": "01_EPISODES/E003-ai-agents/captions.srt (R05, the published upload (E003 README: captions match R04/R05))",
+  "takeaways": [
+    {
+      "text": "Only give an agent your card details if you're fine with it buying things.",
+      "t": 193.8,
+      "quote": "whether I tell it to make a purchase or not, like if it can, if it has access to my credit card information, like it might make one, right"
+    },
+    {
+      "text": "For big purchases, let the agent fill the cart and do the final check yourself.",
+      "t": 928.6,
+      "quote": "I ended up, I didn't give it the credit card information, but it kind of went through and added it to the cart and got me through to the final stage where then I could spot check it"
+    },
+    {
+      "text": "Start with one agent set up well. Most tasks don't need a team of agents.",
+      "t": 1197.2,
+      "quote": "I honestly think that most things that you might want an agent to do can be handled by one agent if given the right instructions and set up the right way."
+    },
+    {
+      "text": "Give an agent one chunk of work at a time instead of a long list all at once.",
+      "t": 1255.9,
+      "quote": "if you asked them to do a million things all at once, it's probably gonna come back worse quality than taking it one bucket at a time or one chunk at a time."
+    }
+  ],
+  "prompts": [
+    {
+      "label": "Share meeting follow-ups",
+      "text": "Use that summary and forward on to Josh on Slack and outline the takeaways and the updates and book a calendar hold for the next time that we need to have a board meeting.",
+      "t": 395.4,
+      "quote": "okay, use that summary and forward on to Josh on Slack and outline the takeaways and the updates and book a calendar hold for the next time that we need to have a board meeting."
+    },
+    {
+      "label": "Email your TA",
+      "text": "I got an interview. Can you find my TA for this class later and send him an email saying, I got an interview, so I'll have to leave 15 minutes early, but I'm really excited.",
+      "t": 774.7,
+      "quote": "hey, I got an interview. Can you find my TA for this class later and send him an email saying, I got an interview, so I'll have to leave 15 minutes early, but I'm really excited."
+    }
+  ],
+  "left_out": [
+    "Josh's bike-search prompt to Dottie: only partly quoted, with placeholders (\"this tall\", \"within this price range\"), so it isn't a usable prompt.",
+    "\"Be as specific as you can in the ask\" (988.3): the surrounding sentence is jumbled in the captions, so we couldn't quote it cleanly.",
+    "Keeping soft-boiled eggs in the fridge: a joke, and on air we say we can't condone it.",
+    "jtan review: dropped the \"Can you send me voice memos?\" prompt. Without naming the agent it was said to, it means little on the page."
+  ]
+}

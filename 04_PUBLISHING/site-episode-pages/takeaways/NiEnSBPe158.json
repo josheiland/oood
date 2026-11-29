@@ -1,0 +1,47 @@
+{
+  "videoId": "NiEnSBPe158",
+  "episode": "006",
+  "title": "AI Planned Our Wedding",
+  "status": "draft",
+  "source": "01_EPISODES/E006-wedding-planning/captions.srt (v7, the published final (E006 README: captions are retimed v7 backups))",
+  "takeaways": [
+    {
+      "text": "Upload long pricing packages and have AI dig out the details buried in them.",
+      "t": 258.4,
+      "quote": "And then you would upload all these like 30 page. You would basically go and you ask, okay, this venue, can I have your wedding package? And they send you like a 30 page thing and all the details are. So confusing. Yeah. Like, can you imagine if you didn't use that? No, there's so much buried in there."
+    },
+    {
+      "text": "Keep tasks in one shared sheet and ask it what is due this week for each person.",
+      "t": 639,
+      "quote": "And it could say, okay, here's what we have coming up due this week tied to each person."
+    },
+    {
+      "text": "Before it builds a plan, have it interview you about what else it needs to know.",
+      "t": 712.4,
+      "quote": "And again, this is the type of thing where before asking it to build this out, we had it kind of like... Interview us almost of like what other info do you need from us?"
+    },
+    {
+      "text": "Torn between options you can't picture? Share photos and ask to see them side by side.",
+      "t": 1172.2,
+      "quote": "Here's one of it all done up. Here's you know our menu that we've designed on Canva. And we're deciding between these three different whatever four different colors of tablecloth. Because it's the tablecloth. It's the napkin. Help me see the side by side so I can decide which one I want and then it would just generate images."
+    }
+  ],
+  "prompts": [
+    {
+      "label": "Organize a brain dump",
+      "text": "Pull out from me a list of what are all the memories that I mentioned? What are all the qualities? Organize my brain dump.",
+      "t": 1908.8,
+      "quote": "okay, pull out from me a list of what are all the memories that I mentioned? What are all the qualities? Like, organize my brain dump?"
+    }
+  ],
+  "left_out": [
+    "Ask AI what questions to ask on a venue tour (371.2): cut to stay at five takeaways.",
+    "When a decision changes, tell it to update every affected row in the tracker (804.7): cut to stay at five.",
+    "Record meetings so AI can update the tracker (853.5): the nearby line about consent is unclear in the transcript.",
+    "Mary's linen prompt to show the table with beige, butter yellow and olive green linens (1127.9): recalled from memory, so the exact wording isn't certain.",
+    "Use ChatGPT over Claude or Gemini for realistic images (1190): a tool comparison tied to which plans we pay for, not a clean tip.",
+    "Try hair and makeup looks on a photo of yourself (1305): more personal story than steps, cut for length.",
+    "Negotiate with venues using competing offers (351.5): not an AI step.",
+    "jtan review: dropped the brain-dump takeaway because the prompt at the same moment says the same thing."
+  ]
+}

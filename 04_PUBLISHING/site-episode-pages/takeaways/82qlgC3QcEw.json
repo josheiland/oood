@@ -1,0 +1,24 @@
+{
+  "videoId": "82qlgC3QcEw",
+  "episode": "007",
+  "title": "How to Learn AI Without Feeling Behind",
+  "status": "draft",
+  "source": "01_EPISODES/E007-ai-learning/captions.srt (v10, the launch cut (E007 README: ASR-assisted backup with five unclear phrases))",
+  "takeaways": [
+    { "text": "Set up a daily scheduled task that reads your newsletters and sends you one short summary.", "t": 519.9, "quote": "a scheduled task that once a day, read through all my newsletters and summarizes them into one really short bite sized one with just the most critical information." },
+    { "text": "Starting out? Follow just a few people instead of signing up for every newsletter.", "t": 604.4, "quote": "especially for folks that are earlier on is choosing just a select few folks to follow." },
+    { "text": "Ask it to explain AI terms using something you love, like baseball.", "t": 745.7, "quote": "into a voice agent and say, Hey, I really love baseball. Can you teach me these terms with like baseball analogies" },
+    { "text": "Stuck on an error? Take a screenshot, send it to the AI and ask how to fix it.", "t": 1072.9, "quote": "Like you can literally just take a screenshot, send it to Claude and ask how do I fix this?" },
+    { "text": "Build one small thing a week to get your reps in.", "t": 1121.1, "quote": "Um, yeah, I love the idea of like build one thing a week." }
+  ],
+  "prompts": [
+    { "label": "Make your digest fun", "text": "Give me the tea, make it juicy, make it dramatic, deliver it to me.", "t": 707.3, "quote": "give me the tea, make it juicy, make it dramatic, deliver it to me." },
+    { "label": "Learn terms your way", "text": "Hey, I really love baseball. Can you teach me these terms with baseball analogies?", "t": 747.4, "quote": "Hey, I really love baseball. Can you teach me these terms with like baseball analogies" }
+  ],
+  "left_out": [
+    "Check Ethan Mollick's quarterly guide to which AI models and tools to use (630): cut to stay at five; easy to add back.",
+    "Before building an app, ask whether a simpler solution would do (999): said as something we want to get better at, not a tested step.",
+    "Ask it which tool can turn notes into a drawing, which led to tldraw (1165.3): the wording is too loose to use as a prompt.",
+    "Fact-check strong claims and ask what is at stake for the people making them (1832.7): a goal more than a concrete step."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "videoId": "gq_7Z7tkadc",
+  "episode": "015",
+  "title": "How to Use ChatGPT & Claude to HACK Cyber Monday",
+  "status": "draft",
+  "source": "01_EPISODES/E015-cyber-monday/captions.srt (v3d, the live re-upload (E015 README: local records are the v3d versions))",
+  "takeaways": [
+    {
+      "text": "Before you buy, check it's the exact model you wanted and a real store, not a copycat site.",
+      "t": 824,
+      "quote": "so like check the model and the details, make sure it's a real sale at this current date and time. Um, is it a real store and not a fraudulent copycat of a website?"
+    },
+    {
+      "text": "Ask your AI to check the price history so you know whether a discount is real.",
+      "t": 1113.4,
+      "quote": "you should give guidance to your AI to make sure that it's checking the pricing trends to validate. Is this actually a real discount or is this the shop being clever and kind of fabricating a promo here?"
+    },
+    {
+      "text": "Tell it to flag what it isn't sure of, like whether a site is legit or a price is the best.",
+      "t": 1249.1,
+      "quote": "I feel like flagging its own uncertainty or lack of confidence, whether it's, Hey, I'm not sure if this site is legit or I'm not sure if this price is actually, you know, the best"
+    },
+    {
+      "text": "Have a business or website? Search for what you offer in an AI chatbot and see if you show up.",
+      "t": 2360.5,
+      "quote": "So almost like beta testing your own visibility by checking and seeing, do you pop up in the top results?"
+    }
+  ],
+  "prompts": [
+    {
+      "label": "Brainstorm gift ideas",
+      "text": "This person has this hobby, find me some ideas within this price range.",
+      "t": 92.6,
+      "quote": "I'll tell it, this person has this hobby, find me some ideas within this price range"
+    },
+    {
+      "label": "Refill my cart",
+      "text": "Hey, Claude, look at my past orders and refill my cart with everything there.",
+      "t": 261.4,
+      "quote": "\"Hey, Claude, look at my past orders and refill my cart with everything there.\""
+    },
+    {
+      "label": "Cheapest options in cart",
+      "text": "Hey, this is what I want to get, put the cheapest options into my cart.",
+      "t": 308.4,
+      "quote": "I will say, \"Hey, this is what I want to get, put the cheapest options into my cart.\""
+    },
+    {
+      "label": "Compare a sale to my discount",
+      "text": "Hey, look at what they're saying and make sure that it's not providing a better deal in any way than my student discount.",
+      "t": 1148.9,
+      "quote": "Hey, look at what they're saying and make sure that it's not providing a better deal in any way than my student discount."
+    },
+    {
+      "label": "Compare models and deals",
+      "text": "I don't know which model I want, do the analysis for me and figure out what are the current deals for the different ones. And let me know what's the best buy for me?",
+      "t": 1273.3,
+      "quote": "Like, I don't know which model I want, do the analysis for me and figure out what are the current deals for the different ones. And let me know, like, what's the best buy for me?"
+    },
+    {
+      "label": "Check its confidence",
+      "text": "How confident are you? Is there anything I should go verify?",
+      "t": 1546.2,
+      "quote": "What if you asked it, how confident are you? Is there anything I should go verify?"
+    }
+  ],
+  "left_out": [
+    "Check that shipping or tax doesn't eat the savings (14:06): solid, dropped only for the 5-item cap.",
+    "Make sure your site's robots.txt (the file that tells bots to stay out) isn't blocking AI (34:34): solid but niche; dropped for the cap.",
+    "Tell your agent to use the browser on sites that block AI (22:12): hosts flag the risk of getting flagged and Claude reads out that Amazon's terms ban robots, so not turned into advice.",
+    "Use Amazon's Rufus to search (16:31): Claude later says on air that Rufus won't help with detection and is weak at comparing sellers.",
+    "Pair Claude or ChatGPT with Perplexity to catch fake sites and old prices (27:03): only floated as 'I wonder if', not tried.",
+    "The live Alani prompt (23:37): has a spoken aside in the middle and asks for the browser workaround above.",
+    "'Strip all these links and let me see them' (12:27): only makes sense alongside the influencer post it referred to.",
+    "The 40% Amazon figure (03:14): the description corrects it to online sales only.",
+    "jtan review: dropped the student-discount takeaway because the prompt at the same moment says the same thing."
+  ]
+}

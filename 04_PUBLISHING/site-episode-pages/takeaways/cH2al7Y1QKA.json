@@ -1,0 +1,29 @@
+{
+  "videoId": "cH2al7Y1QKA",
+  "episode": "011",
+  "title": "How to Use AI as a Student Without Getting Dumber",
+  "status": "draft",
+  "source": "01_EPISODES/E010-ai-for-busy-students/captions.srt (vf (byte-identical to v3.2), the published master (E010 README: machine draft with 63 flagged spots))",
+  "takeaways": [
+    { "text": "If you can't record a meeting, record a quick voice memo right after and upload that instead.", "t": 824.7, "quote": "if you can't record the meeting itself right after just do a voice recording and then ramble, like spit out everything that was relevant," },
+    { "text": "Once a week, have AI review what you've been asking it and where you should do the thinking.", "t": 1017.1, "quote": "every week I'll just have my AI do an analysis of like, what am I asking for? And one, are there things that I should actually stop and do more of the thinking myself?" },
+    { "text": "Before handing off a task, ask yourself: do I care about doing the thinking, or only the output?", "t": 1110.3, "quote": "do I care about doing the thinking for this task or just the output?" },
+    { "text": "Ask it to point out your draft's weakest areas, then decide for yourself what to change.", "t": 1223.4, "quote": "a paper and saying, make it better. Yeah. I do prefer to say, point out the areas that are weakest. And then I actually, you know, am using my own brain to think through, okay, is this valid or not?" }
+  ],
+  "prompts": [
+    { "label": "Find to-dos in notes", "text": "Look through my class notes and tell me if there's anything I had noted down to do.", "t": 881, "quote": "And so I'll tell it, look through my class notes and tell me if there's anything I had noted down to do." },
+    { "label": "Practice cold calls", "text": "Can you cold call me?", "t": 946.4, "quote": "almost asking it like, \"Can you cold call me?\"" },
+    { "label": "Review my AI use", "text": "Look at how I've been using you. Is it in line with my goals? Are there ways that I could be more thoughtful?", "t": 1054.7, "quote": "Hey, look at how I've been using you. Is it in line with my goals? Are there ways that I could be more thoughtful?" },
+    { "label": "Goal-first instruction", "text": "Before you build, ask me what my goal is.", "t": 1162.8, "quote": "I've added it to my instruction in Claude of before you build, ask me what my goal is." },
+    { "label": "Poke holes in a draft", "text": "Here's my draft, poke holes in it. Tell me where my professor might have issues or questions.", "t": 1207.2, "quote": "here's my draft, poke holes in it. Tell me, you know, where my professor might have issues or questions," }
+  ],
+  "left_out": [
+    "The math tutor study figures (50% and 130% better, then test results) are statistics, not actions, and the machine draft is rough around them.",
+    "Rehearsing a presentation in voice mode and asking it to grill you (652.9) is the right idea, but the caption wording is garbled.",
+    "The nightly class-prep routines (Canvas scheduled task, Gemini Notebook long audio, the Speechify primer folder) are personal setups, and the captions garble tool names ('speech of five').",
+    "'I want to make a point in class on this subject, this question. Can I practice it with you?' (963.3) is clean; dropped to keep this rough-draft episode lean.",
+    "Asking a class project what you should want to get out of each class (488.4): the wording is a loose recollection, not a clear prompt.",
+    "Having it flag readings it can't access behind a login is something Mary says she should add, not something she does yet.",
+    "The cake mix analogy is a framing for the thinking-or-output question, which is already covered."
+  ]
+}

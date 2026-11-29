@@ -9,6 +9,9 @@
 //   website/config.js                                      saved public episodes (scripts/sync-site-episodes.js)
 //   04_PUBLISHING/site-episode-pages/manifest.json         slug, and the caption file of the uploaded version
 //   04_PUBLISHING/site-episode-pages/sources/<id>.json     one snapshot per episode, made by --import
+//   04_PUBLISHING/site-episode-pages/takeaways/<id>.json   optional "Try this" box (takeaways and prompts
+//                                                          from the transcript). "status": "draft" shows a
+//                                                          DRAFT tag; only "approved" boxes go in the JSON-LD
 //
 // node scripts/build-episode-pages.js
 //     Builds from the snapshots. No network, safe to rerun, writes only files whose content changed.
@@ -31,6 +34,7 @@ const SITE = path.join(ROOT, 'website');
 const DATA = path.join(ROOT, '04_PUBLISHING', 'site-episode-pages');
 const MANIFEST = path.join(DATA, 'manifest.json');
 const SOURCES = path.join(DATA, 'sources');
+const TAKEAWAYS = path.join(DATA, 'takeaways');
 const PAGES = path.join(SITE, 'episodes');
 const ORIGIN = 'https://outofourdepth.com';
 const GENERATOR = 'scripts/build-episode-pages.js';
@@ -267,6 +271,72 @@ async function importSnapshots(manifest, savedById) {
   }
 }
 
+// ---------- "Try this" box ----------
+
+// Each item names the transcript moment it came from (`t`, a cue start in seconds) and the words said there
+// (`quote`). The build checks every quote against the snapshot's transcript, so a box can't drift from what
+// was said on air.
+function loadTakeaways(id, snap) {
+  const file = path.join(TAKEAWAYS, `${id}.json`);
+  if (!fs.existsSync(file)) return null;
+  const box = readJson(file);
+  if (box.videoId !== id) fail(`${file}: videoId is not ${id}`);
+  if (!['draft', 'approved'].includes(box.status)) fail(`${file}: status must be "draft" or "approved"`);
+  const cues = snap.transcript?.cues || [];
+  const key = (x) => String(x).toLowerCase().replace(/[^a-z0-9]+/g, '');
+  const check = (item, kind) => {
+    if (!item.text || typeof item.t !== 'number' || !item.quote) fail(`${file}: a ${kind} needs text, t and quote`);
+    const i = cues.findIndex((c) => c[0] === item.t);
+    const window = i < 0 ? '' : key(cues.slice(i, i + 30).map((c) => c[1]).join(' '));
+    if (!window.includes(key(item.quote))) fail(`${file}: the quote for "${item.text.slice(0, 40)}" is not in the transcript at ${item.t}s`);
+  };
+  (box.takeaways || []).forEach((x) => check(x, 'takeaway'));
+  (box.prompts || []).forEach((x) => check(x, 'prompt'));
+  if (!(box.takeaways || []).length && !(box.prompts || []).length) return null;
+  return box;
+}
+
+function renderTry(box, at) {
+  const time = (t) => `<a class="ep-time" href="${at(t)}" target="_blank" rel="noopener" data-seek="${Math.floor(t)}" aria-label="Play from ${clock(t)}">${clock(t)}</a>`;
+  const draft = box.status === 'draft'
+    ? ' <span class="ep-draft" title="Drafted from the transcript, waiting for Josh and Mary to check it">Draft</span>'
+    : '';
+  const takeaways = (box.takeaways || []).length
+    ? `
+          <ul class="ep-try__list">
+${box.takeaways.map((x) => `            <li><span>${esc(x.text)}</span> ${time(x.t)}</li>`).join('\n')}
+          </ul>`
+    : '';
+  const prompts = (box.prompts || []).length
+    ? `
+          <h3>Prompts to copy</h3>
+${box.prompts.map((x, i) => `          <div class="ep-prompt">
+            <p class="ep-prompt__k">${esc(x.label || `Prompt ${i + 1}`)} ${time(x.t)}</p>
+            <p class="ep-prompt__text" id="prompt-${i + 1}">${esc(x.text)}</p>
+            <button class="ep-copy" type="button" data-copy="prompt-${i + 1}" hidden>Copy prompt</button>
+          </div>`).join('\n')}`
+    : '';
+  return `
+        <section class="ep-box ep-try${box.status === 'draft' ? ' ep-try--draft' : ''}" aria-labelledby="try-title">
+          <h2 id="try-title">Try this${draft}</h2>${takeaways}${prompts}
+        </section>`;
+}
+
+// Only approved boxes go in the structured data.
+function tryLd(box, url, title) {
+  if (!box || box.status !== 'approved') return null;
+  const items = [...(box.takeaways || []).map((x) => x.text), ...(box.prompts || []).map((x) => `Prompt: ${x.text}`)];
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    '@id': `${url}#try-this`,
+    name: `Try this: takeaways from ${title}`,
+    about: { '@id': `${url}#episode` },
+    numberOfItems: items.length,
+    itemListElement: items.map((name, i) => ({ '@type': 'ListItem', position: i + 1, name })),
+  };
+}
+
 // ---------- page ----------
 
 const PEOPLE = [
@@ -317,6 +387,9 @@ function renderPage(ep, snap, ctx) {
   const spotify = snap.spotify || ctx.cfg.spotify;
   const apple = snap.apple || ctx.cfg.applePodcasts;
   const sections = snap.transcript ? transcriptSections(snap.transcript.cues, chapters) : [];
+  const box = ctx.takeaways || null;
+  const tryBox = box ? renderTry(box, at) : '';
+  const tryData = tryLd(box, url, title);
 
   const ld = {
     '@context': 'https://schema.org',
@@ -406,7 +479,10 @@ ${s.paragraphs.map((p) => `            <p><a class="ep-time" href="${at(p.start)
   <link rel="stylesheet" href="/episode.css">
   <script type="application/ld+json">
 ${jsonLd(ld)}
-  </script>
+  </script>${tryData ? `
+  <script type="application/ld+json">
+${jsonLd(tryData)}
+  </script>` : ''}
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -428,7 +504,7 @@ ${nav(true)}
       <div class="ep-body">
         <section class="ep-summary" aria-label="What this episode is about">
           <p>${esc(summary)}</p>
-        </section>${chapterList}${transcript}
+        </section>${tryBox}${chapterList}${transcript}
         <section class="ep-box ep-about" aria-labelledby="about-show">
           <h2 id="about-show">About the show</h2>
           <p>${SHOW_LINE}. Underprepared newlyweds at Stanford GSB, learning AI out loud and sharing what we learn in plain English. New episodes every week.</p>
@@ -567,7 +643,7 @@ async function main() {
   for (const { ep, snap, m } of pages) {
     const file = path.join(SITE, `${ep.page}.html`);
     keep.add(file);
-    writeIfChanged(file, renderPage(ep, snap, { cfg, summary: m.summary }), 'page');
+    writeIfChanged(file, renderPage(ep, snap, { cfg, summary: m.summary, takeaways: loadTakeaways(ep.id, snap) }), 'page');
   }
   if (fs.existsSync(PAGES)) {
     for (const name of fs.readdirSync(PAGES)) {
@@ -604,4 +680,5 @@ async function main() {
   if (DRY_RUN && written.length) console.log('  (dry run: nothing written)');
 }
 
-main().catch((err) => fail(err.stack || String(err)));
+if (require.main === module) main().catch((err) => fail(err.stack || String(err)));
+module.exports = { renderPage, loadTakeaways, tryLd };

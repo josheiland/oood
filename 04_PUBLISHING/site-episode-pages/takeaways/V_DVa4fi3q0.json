@@ -1,0 +1,28 @@
+{
+  "videoId": "V_DVa4fi3q0",
+  "episode": "010",
+  "title": "Claude Skills Tutorial: Teach AI Your Voice and Style",
+  "status": "draft",
+  "source": "01_EPISODES/E009-personalization-tutorial/captions.srt (v8, the published final (E009 README). The folder number differs from the public number because the bonus went out first)",
+  "takeaways": [
+    { "text": "Ask for three versions so you can see what you like and what you don't.", "t": 638.8, "quote": "Then I always, always, always ask for three examples. 'Cause then I can see, what do I like, what I don't." },
+    { "text": "Show it examples of text or photos you like instead of only describing your taste.", "t": 1286.9, "quote": "You're giving AI so many more data points by showing examples of text, of photos, than describing it." },
+    { "text": "Mark up a PDF of your draft by hand, upload it back, and ask it to make the fixes.", "t": 1343.7, "quote": "So you re upload that PDF that's marked up and just say like make all these fixes." },
+    { "text": "When you correct it, also update the skill (its saved instructions) so you don't have to repeat yourself.", "t": 1381.9, "quote": "Like just make sure that as you're making improvements, they get baked into the skill too. So you don't have to keep telling it" },
+    { "text": "Use connectors (links to your email or Drive) so it can read lots of your past writing.", "t": 1809.2, "quote": "using your connectors to actually pull a large sample of your past writing. So rather than manually copying and pasting specific examples" }
+  ],
+  "prompts": [
+    { "label": "Build a voice skill", "text": "Build me a skill. Here's some examples of what I wrote. Here's the vibe I want it to be like. Here's the things that I do not want you to include.", "t": 590.3, "quote": "You say, build me a skill. Here's some examples of what I wrote. Here's the vibe I want it to be like. Here's the things that I do not want you to include." },
+    { "label": "Plan before building", "text": "Ask me if I know the goal before you start building, and outline the steps or the skeleton before doing it.", "t": 1202, "quote": "ask me if I know the goal before you start building, ask me if I know the goal. and outline the steps or the skeleton before doing it." },
+    { "label": "Sketch your plan", "text": "This is my goal and these are the steps, help me visualize.", "t": 1244.8, "quote": "so I can say in Claude, hey, this is my goal and these are the steps, help me visualize," }
+  ],
+  "left_out": [
+    "'Only make a skill if you'll keep updating it' (826.8) is well sourced; cut to stay at five takeaways.",
+    "Josh's tip to give it two websites you like for a design skill (1835.7) is well sourced; cut to stay at five.",
+    "Split skills that don't travel together, and keep a skill's context lean (the intern's desk); clear on air but more advanced, cut for length.",
+    "Asking ChatGPT for Claude's design tells and Claude for ChatGPT's: a fun aside, but no exact wording given.",
+    "'Update the skill' and 'make all these fixes' are too short or paraphrased to stand as copyable prompts.",
+    "The 'build a nonprofit website for a youth sports nonprofit' prompt was shown as the generic bad example, so it is not recommended.",
+    "The tldraw mention around the 'help me visualize' prompt is unclear in the captions ('a fun little ad is tldraw'), so the prompt's label does not name the tool."
+  ]
+}

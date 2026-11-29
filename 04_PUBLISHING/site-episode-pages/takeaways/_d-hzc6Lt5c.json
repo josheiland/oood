@@ -1,0 +1,28 @@
+{
+  "videoId": "_d-hzc6Lt5c",
+  "episode": "005",
+  "title": "How to Make AI Actually Sound Like You",
+  "status": "draft",
+  "source": "01_EPISODES/E005-personalization/captions.srt (v3, the exact upload (E005 README))",
+  "takeaways": [
+    { "text": "Ask it to show a sample sentence in several fonts, then pick the one you like best.", "t": 210.5, "quote": "So like you'll have it visually show you an example sentence in... in Six different fonts and you'll say, I like this one the best." },
+    { "text": "Pick a few designs you love and ask it to combine them so you can see the result.", "t": 988.8, "quote": "But if I can say, hey, I really loved these three things. And even if I'm not sure exactly what I loved about them, like, you know. Put them all together for me and show me what that looks like." },
+    { "text": "Tell it exactly who will read a document and ask it to adjust the draft for them.", "t": 1071.5, "quote": "okay, adjust this. This is an internal document. Adjust this for a team on the ground in Nigeria." },
+    { "text": "Teach it your writing voice with old emails you know you wrote without AI.", "t": 1329.9, "quote": "I went back like two or three years and I looked at my personal email and I was like, I know that there was no AI involved in this process." },
+    { "text": "Ask for three possible replies to an email, then say why each one misses.", "t": 1360.4, "quote": "ask it, you know, if I need to respond to this email in my inbox, give me three different potential answers and you can either tell it, yeah, like this one, or you can say. Here's my feedback on why each of these is bad." }
+  ],
+  "prompts": [
+    { "label": "Check what it learned", "text": "Okay, I gave you a couple of emails. Tell me, read it back to me. What are you picking up about my preferences?", "t": 1385, "quote": "okay, I gave you a couple of emails. Tell me, you know, read it back to me. What are you picking up about my preferences?" },
+    { "label": "Test it on a real email", "text": "Based on all this now draft an email response to whatever is the last email in my inbox.", "t": 1416, "quote": "okay, based on all this now draft an email response to whatever is the last email in my inbox." },
+    { "label": "Learn from my edits", "text": "Look at what I actually ended up sending versus what you initially drafted and learn from the differences so that going forward, you can be more effective.", "t": 1433.6, "quote": "look at what I actually ended up sending versus what you initially drafted and learn from the differences so that going forward, you can be more effective." },
+    { "label": "Build a writing skill", "text": "Hey, I want to build out a skill to help you better represent my writing preferences, thinking about both different formats as well as different audiences or whatever areas of my life, et cetera.", "t": 1573, "quote": "Hey, I want to build out, you know, a skill to help you better represent my writing preferences, thinking about both different formats as well as different audiences or whatever areas of my life, et cetera." }
+  ],
+  "left_out": [
+    "Ask for three to six versions of a design (198.2): the line is partly garbled, so we used the cleaner fonts example instead.",
+    "Design rules like no em dashes and less punctuation (341.4): described as part of one brand's design system, not as a general step.",
+    "Start from shared writing skills such as Winning Writing and Humanizer (1171.2): cut to stay at five; links are already in the description.",
+    "Write a couple of strong grant applications yourself, then feed them in as models (1784): cut to stay at five, and specific to grant writing.",
+    "Keep a person reviewing AI output before it is sent (1946.6): cut to stay at five.",
+    "Previewing a painting change with ChatGPT (784.1): a personal story, not framed as advice."
+  ]
+}

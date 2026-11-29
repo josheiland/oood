@@ -1,0 +1,29 @@
+{
+  "videoId": "B7CdxJTgh_0",
+  "episode": "014",
+  "title": "How We Use ChatGPT, Claude & Instinct as Personal Assistants",
+  "status": "draft",
+  "source": "01_EPISODES/E014-personal-agents/captions.srt (v9, the published cut (E014 README: the captions are the v9 package files))",
+  "takeaways": [
+    { "text": "If your agent gets sloppy after a long session, restart it. Too much context confuses it.", "t": 179.8, "quote": "I went back to it later after using for a while, and it was trash, and what I found out is with at least Dottie, you gotta reboot it sometimes, it can get overflowed with the context," },
+    { "text": "When judging time saved, add up your briefing, babysitting, feedback and final review time.", "t": 380.7, "quote": "briefing context plus babysitting plus feedback and final review is all of that time together, more efficient than if you were to build it out alone." },
+    { "text": "Start by handing off quick, repetitive tasks that don't need much thinking.", "t": 479.7, "quote": "With like the quick things that are repetitive that aren't requiring that much thinking, I think that is an easy handoff," },
+    { "text": "Let it go ahead on things you can undo. Make it ask before anything final, like sending an email.", "t": 913.7, "quote": "it's things like reversible means do it, irreversible means ask." },
+    { "text": "Ask it to tie every number it gives you to a source, so you can check it.", "t": 959.4, "quote": "every time there's a number that's quoted for anything, it has to have a source tied to it." }
+  ],
+  "prompts": [
+    { "label": "Learn from my feedback", "text": "Look at all my chats, I'm interacting with you and propose or just immediately implement what I am giving you as feedback so I don't have to repeat that every time.", "t": 1130.8, "quote": "hey, look at all my chats, I'm interacting with you and propose or just immediately implement what I am giving you as feedback so I don't have to repeat that every time." },
+    { "label": "Keep the call moving", "text": "Use my time as efficiently as possible.", "t": 1604.6, "quote": "And I was like, use my time as efficiently as possible." },
+    { "label": "Birthday reminders", "text": "Can you make sure that I remember birthdays of the people close to me?", "t": 1962.4, "quote": "And can you make sure that I remember birthdays of the people close to me" }
+  ],
+  "left_out": [
+    "Turn off the setting that lets the company train on your data (24:07): good advice, but Mary pushes back on air and the description says the opt-out has exceptions; left for host review. Also over the 5-item cap.",
+    "Be clear on the end goal before asking an agent to build a deck or strategy (09:05): solid, dropped only for the 5-item cap.",
+    "Push back when it says it can't do something (16:27): solid, dropped only for the 5-item cap.",
+    "Tell it to change how it works when it gets something wrong (18:32): overlaps with the nightly feedback prompt, dropped for the cap.",
+    "Use it by voice while doing chores (24:58): specific to calling an agent like ChatGPT dots; dropped for the cap.",
+    "The METR study numbers (06:31): spoken as 20% while the description says 19%, so not used.",
+    "'Use the undyslexify skill that I have, outline my presentation' (10:16): a real prompt but depends on Mary's own custom skill.",
+    "'Go figure out how to sign up for these office hours and put it on my calendar' (20:30): sounds like a paraphrase of what you'd ask, not words actually typed."
+  ]
+}
