@@ -22,6 +22,7 @@
 //     (falls back to the saved description file), the Apple Podcasts episode link, and the transcript
 //     from each manifest caption file under DIR (default: this repo's 01_EPISODES). A snapshot whose
 //     caption file is missing keeps its old transcript.
+// A manifest entry with "hideTranscript" keeps that transcript off its page ("Transcript coming soon").
 // Add --dry-run to report changes without writing.
 
 const crypto = require('crypto');
@@ -454,7 +455,8 @@ function renderPage(ep, snap, ctx) {
   const thumb = `https://i.ytimg.com/vi/${ep.id}/maxresdefault.jpg`;
   const spotify = snap.spotify || ctx.cfg.spotify;
   const apple = snap.apple || ctx.cfg.applePodcasts;
-  const sections = snap.transcript ? transcriptSections(snap.transcript.cues, chapters) : [];
+  const hidden = Boolean(ctx.hideTranscript);
+  const sections = snap.transcript && !hidden ? transcriptSections(snap.transcript.cues, chapters) : [];
   const box = ctx.takeaways || null;
   const tryBox = box ? renderTry(box, at) : '';
   const tryData = tryLd(box, url, title);
@@ -514,7 +516,7 @@ ${s.paragraphs.map((p) => `            <p><a class="ep-time" href="${at(p.start)
     : `
         <section class="ep-transcript" aria-labelledby="transcript-title">
           <h2 id="transcript-title">Transcript</h2>
-          <p class="ep-note">No transcript for this one yet. Turn on captions in the YouTube player.</p>
+          <p class="ep-note">${hidden ? 'Transcript coming soon. We&#x27;re cleaning it up. Until then, turn on captions in the YouTube player.' : 'No transcript for this one yet. Turn on captions in the YouTube player.'}</p>
         </section>`;
 
   return `${pageHead({
@@ -772,7 +774,7 @@ async function main() {
   ordered.forEach(({ ep, snap, m }, i) => {
     const file = path.join(SITE, `${ep.page}.html`);
     keep.add(file);
-    const ctx = { cfg, summary: m.summary, takeaways: loadTakeaways(ep.id, snap), prev: ordered[i - 1], next: ordered[i + 1], starter: ordered[0] };
+    const ctx = { cfg, summary: m.summary, hideTranscript: m.hideTranscript, takeaways: loadTakeaways(ep.id, snap), prev: ordered[i - 1], next: ordered[i + 1], starter: ordered[0] };
     writeIfChanged(file, renderPage(ep, snap, ctx), 'page');
   });
   if (fs.existsSync(PAGES)) {
@@ -803,9 +805,11 @@ async function main() {
   writeIfChanged(path.join(SITE, 'llms.txt'), llms(pages), 'llms.txt');
 
   const noTranscript = pages.filter((p) => !p.snap.transcript).map((p) => p.ep.number);
+  const hiddenTranscript = pages.filter((p) => p.snap.transcript && p.m.hideTranscript).map((p) => p.ep.number);
   const noPage = saved.filter((ep) => !ep.page).map((ep) => ep.number);
   console.log(`build-episode-pages: ${pages.length} episode pages` +
     (noTranscript.length ? `, no transcript for ${noTranscript.join(', ')}` : '') +
+    (hiddenTranscript.length ? `, transcript hidden for ${hiddenTranscript.join(', ')}` : '') +
     (noPage.length ? `, no page yet for ${noPage.join(', ')}` : ''));
   for (const w of written) console.log(`  ${w}`);
   if (!written.length) console.log('  no changes');

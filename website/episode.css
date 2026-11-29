@@ -75,7 +75,7 @@ a.ep-time:hover { text-decoration: underline; }
   .ep-head h1 { font-size: 34px; }
   .ep-show { font-size: 17px; }
   .ep-video { margin-top: 24px; border-radius: 14px; }
-  .ep-listen .h-btn { width: 100%; }
+  .ep-listen .h-btn { display: none; } /* the player above is already YouTube; keep Spotify and Apple */
   .ep-summary p { font-size: 19px; }
   .ep-box { padding: 22px 20px; border-radius: 20px; }
   .ep-transcript h2 { font-size: 32px; }

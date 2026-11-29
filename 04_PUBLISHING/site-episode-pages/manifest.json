@@ -1,5 +1,5 @@
 {
-  "_about": "Which published episode gets a page at /episodes/<number>-<slug> on outofourdepth.com, and which caption file is the transcript of the version actually on YouTube. Read by scripts/build-episode-pages.js. Keep slugs stable once live: they are the page URLs. 'folder' and 'captions' are relative to 01_EPISODES/. 'version' records which cut the captions match and where that was confirmed. Set 'captions' to null when the repo has no transcript for the uploaded version. Optional 'summary' overrides the automatic summary, and must be copied word for word from the published description (the build refuses anything else).",
+  "_about": "Which published episode gets a page at /episodes/<number>-<slug> on outofourdepth.com, and which caption file is the transcript of the version actually on YouTube. Read by scripts/build-episode-pages.js. Keep slugs stable once live: they are the page URLs. 'folder' and 'captions' are relative to 01_EPISODES/. 'version' records which cut the captions match and where that was confirmed. Set 'captions' to null when the repo has no transcript for the uploaded version. Optional 'summary' overrides the automatic summary, and must be copied word for word from the published description (the build refuses anything else). Optional 'hideTranscript' (a reason) keeps the transcript off the page, which then says 'Transcript coming soon'; the snapshot keeps it, so the Try this box can still be checked against it.",
   "episodes": [
     {
       "id": "y0NH_zvAdEo",
@@ -95,6 +95,7 @@
       "folder": "E010-ai-for-busy-students",
       "captions": "captions.srt",
       "version": "vf (byte-identical to v3.2), the published master (E010 README: machine draft with 63 flagged spots)",
+      "hideTranscript": "machine draft with 63 [unclear] flags; show it once it's cleaned (Josh, brief v2, 2026-11-29; see OPEN_QUESTIONS.md)",
       "spotify": "https://open.spotify.com/episode/5OdMxwFucs4JurH1XEFT04"
     },
     {
