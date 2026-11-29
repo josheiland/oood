@@ -2,7 +2,7 @@
 
 > Out of Our Depth: AI for Normal People with Josh Eiland and Mary Blankemeier. A weekly video podcast on YouTube, Spotify and Apple Podcasts. Josh and Mary are newlyweds at Stanford Business School who learn AI out loud: they dig into the hot topics in AI, test tools like ChatGPT and Claude on camera, and explain what they learn in plain English for people with no tech background.
 
-Each episode page has the summary, chapters and full transcript as plain text.
+Each episode page has the summary, chapters and, for most episodes, the full transcript as plain text. [All episodes](https://outofourdepth.com/episodes) lists them newest first.
 
 ## Episodes
 

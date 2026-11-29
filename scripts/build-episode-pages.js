@@ -353,7 +353,7 @@ function nav(current) {
   return `  <header class="h-nav">
     <div class="h-wrap h-nav__inner">
       <a class="h-wm" href="/" aria-label="Out of Our Depth home"><span class="h-wm__k">Out of our</span><span>Depth</span></a>
-      <nav class="h-links" aria-label="Main"><a href="/#episodes"${current ? ' aria-current="page"' : ''}>Episodes</a><a href="/guide">Study guide</a><a href="/builds">Builds</a><a href="/#about">About</a></nav>
+      <nav class="h-links" aria-label="Main"><a href="/episodes"${current === 'episodes' ? ' aria-current="page"' : ''}>Episodes</a><a href="/guide">Study guide</a><a href="/builds">Builds</a><a href="/#about">About</a></nav>
       <a class="h-btn h-btn--sm" href="https://www.youtube.com/@OutOfOurDepthPod" data-link="youtube" target="_blank" rel="noopener">Watch the show</a>
     </div>
   </header>`;
@@ -363,7 +363,7 @@ const FOOTER = `  <footer class="h-foot">
     <div class="h-wrap">
       <p class="h-foot__big" aria-hidden="true">AI for normal <span class="h-blue">people</span></p>
       <div class="h-foot__row">
-        <nav class="h-foot__links" aria-label="Footer"><a href="/#episodes">Episodes</a><a href="/guide">Study guide</a><a href="/builds">Builds</a><a href="/#about">About</a><a href="mailto:hi@outofourdepth.com">hi@outofourdepth.com</a></nav>
+        <nav class="h-foot__links" aria-label="Footer"><a href="/episodes">Episodes</a><a href="/guide">Study guide</a><a href="/builds">Builds</a><a href="/#about">About</a><a href="mailto:hi@outofourdepth.com">hi@outofourdepth.com</a></nav>
         <nav class="h-foot__social topbar__social" aria-label="Find us" data-socials></nav>
       </div>
       <p class="h-foot__sign">Can&#x27;t lie, Claude built this</p>
@@ -372,6 +372,41 @@ const FOOTER = `  <footer class="h-foot">
   <script src="/config.js"></script>
   <script src="/main.js"></script>
   <script src="/episode.js"></script>`;
+
+// Shared <head> for the generated pages: title, description, canonical, Open Graph, fonts, CSS, JSON-LD.
+function pageHead({ title, description, url, ogType, ogTitle, image, imageWidth, imageHeight, lds }) {
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="${GENERATOR}">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}">
+  <meta name="theme-color" content="#FBF1E5">
+  <link rel="canonical" href="${url}">
+  <meta property="og:type" content="${ogType}">
+  <meta property="og:site_name" content="${SHOW}">
+  <meta property="og:url" content="${url}">
+  <meta property="og:title" content="${esc(ogTitle)}">
+  <meta property="og:description" content="${esc(description)}">
+  <meta property="og:image" content="${image}">
+  <meta property="og:image:width" content="${imageWidth}">
+  <meta property="og:image:height" content="${imageHeight}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@OutOfOurDepthX">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Teachers:wght@400..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/home.css">
+  <link rel="stylesheet" href="/episode.css">
+${lds.filter(Boolean).map((x) => `  <script type="application/ld+json">
+${jsonLd(x)}
+  </script>`).join('\n')}`;
+}
 
 function renderPage(ep, snap, ctx) {
   const url = `${ORIGIN}${ep.page}`;
@@ -449,50 +484,27 @@ ${s.paragraphs.map((p) => `            <p><a class="ep-time" href="${at(p.start)
           <p class="ep-note">No transcript for this one yet. Turn on captions in the YouTube player.</p>
         </section>`;
 
-  return `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="generator" content="${GENERATOR}">
-  <title>${esc(title)} | ${SHOW} episode ${ep.number}</title>
-  <meta name="description" content="${esc(meta)}">
-  <meta name="theme-color" content="#FBF1E5">
-  <link rel="canonical" href="${url}">
-  <meta property="og:type" content="video.episode">
-  <meta property="og:site_name" content="${SHOW}">
-  <meta property="og:url" content="${url}">
-  <meta property="og:title" content="${esc(title)}">
-  <meta property="og:description" content="${esc(meta)}">
-  <meta property="og:image" content="${thumb}">
-  <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="720">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@OutOfOurDepthX">
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Teachers:wght@400..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/home.css">
-  <link rel="stylesheet" href="/episode.css">
-  <script type="application/ld+json">
-${jsonLd(ld)}
-  </script>${tryData ? `
-  <script type="application/ld+json">
-${jsonLd(tryData)}
-  </script>` : ''}
+  return `${pageHead({
+    title: `${title} | ${SHOW} episode ${ep.number}`,
+    description: meta,
+    url,
+    ogType: 'video.episode',
+    ogTitle: title,
+    image: thumb,
+    imageWidth: 1280,
+    imageHeight: 720,
+    lds: [ld, tryData],
+  })}
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body class="home ep-page">
   <a class="skip-link" href="#transcript-title">Skip to the transcript</a>
-${nav(true)}
+${nav('episodes')}
   <main>
     <article class="h-wrap ep-wrap">
       <header class="ep-head">
-        <p class="h-mono"><a href="/#episodes">Episode ${ep.number}</a></p>
+        <p class="h-mono"><a href="/episodes">Episode ${ep.number}</a></p>
         <h1>${esc(title)}</h1>
         <p class="ep-show"><a href="/">${SHOW}</a>: AI for Normal People with Josh Eiland and Mary Blankemeier</p>
         <p class="ep-date">Published <time datetime="${ep.published}">${date}</time>${snap.lengthSeconds ? `, ${Math.round(snap.lengthSeconds / 60)} minutes` : ''}</p>
@@ -508,10 +520,90 @@ ${nav(true)}
         <section class="ep-box ep-about" aria-labelledby="about-show">
           <h2 id="about-show">About the show</h2>
           <p>${SHOW_LINE}. Underprepared newlyweds at Stanford GSB, learning AI out loud and sharing what we learn in plain English. New episodes every week.</p>
-          <p><a href="/">All episodes</a> <a href="/guide">Free AI from 0 to 1 study guide</a> <a href="${watch}" target="_blank" rel="noopener">This episode on YouTube</a></p>
+          <p><a href="/episodes">All episodes</a> <a href="/guide">Free AI from 0 to 1 study guide</a> <a href="${watch}" target="_blank" rel="noopener">This episode on YouTube</a></p>
         </section>
       </div>
     </article>
+  </main>
+
+${FOOTER}
+</body>
+</html>
+`;
+}
+
+// ---------- /episodes: every public episode, newest first ----------
+
+// One line for a card: the summary's first sentence, plus the next when the first is a short opener.
+function oneLine(summary) {
+  const [first, second] = sentences(summary);
+  return first.length < 60 && second ? `${first} ${second}` : first;
+}
+
+function shortDate(iso) {
+  return new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', year: 'numeric', month: 'short', day: 'numeric' }).format(new Date(iso));
+}
+
+function renderEpisodesPage(pages) {
+  const url = `${ORIGIN}/episodes`;
+  const list = pages.slice().sort((a, b) => b.ep.number.localeCompare(a.ep.number));
+  const description = `Every episode of ${SHOW}, the AI for Normal People podcast with Josh Eiland and Mary Blankemeier, newest first. Each page has a summary, chapters and a way to try it yourself.`;
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${url}#page`,
+    url,
+    name: `All episodes of ${SHOW}`,
+    description,
+    isPartOf: { '@type': 'PodcastSeries', '@id': `${ORIGIN}/#podcast`, name: SHOW, url: `${ORIGIN}/` },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: list.length,
+      itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${ORIGIN}${p.ep.page}`, name: p.ep.title })),
+    },
+  };
+  const cards = list.map(({ ep, snap, summary }, i) => {
+    const minutes = snap.lengthSeconds ? `, ${Math.round(snap.lengthSeconds / 60)} min` : '';
+    return `        <a class="ep ep-card" href="${ep.page}">
+          <span class="ep__thumb"><img src="https://i.ytimg.com/vi/${ep.id}/maxresdefault.jpg" alt="" width="1280" height="720"${i > 2 ? ' loading="lazy"' : ''}></span>
+          <span class="ep__meta label">Episode ${ep.number}</span>
+          <h2 class="ep__title">${esc(ep.title)}</h2>
+          <span class="ep-card__date"><time datetime="${ep.published}">${shortDate(ep.published)}</time>${minutes}</span>
+          <span class="ep-card__sum">${esc(oneLine(summary))}</span>
+        </a>`;
+  }).join('\n');
+  return `${pageHead({
+    title: `All episodes | ${SHOW}: AI for Normal People`,
+    description,
+    url,
+    ogType: 'website',
+    ogTitle: `All episodes of ${SHOW}`,
+    image: `${ORIGIN}/images/og-v7.png`,
+    imageWidth: 1200,
+    imageHeight: 630,
+    lds: [ld],
+  })}
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="home ep-page ep-index">
+  <a class="skip-link" href="#all-episodes">Skip to the episodes</a>
+${nav('episodes')}
+  <main>
+    <section class="h-sec ep-index__sec" aria-labelledby="all-episodes">
+      <div class="h-wrap">
+        <div class="h-head ep-index__head">
+          <div>
+            <h1 id="all-episodes">All <span class="h-blue">episodes</span></h1>
+            <p class="ep-index__intro"><a href="/">${SHOW}</a>: AI for Normal People with Josh Eiland and Mary Blankemeier. ${list.length} episodes, newest first.</p>
+          </div>
+          <a class="h-mono h-head__all" href="https://www.youtube.com/@OutOfOurDepthPod/videos" data-link="youtube-videos" target="_blank" rel="noopener">All on YouTube <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="ep-grid">
+${cards}
+        </div>
+      </div>
+    </section>
   </main>
 
 ${FOOTER}
@@ -548,6 +640,7 @@ function sitemap(pages) {
     { loc: `${ORIGIN}/` },
     { loc: `${ORIGIN}/guide` },
     { loc: `${ORIGIN}/builds` },
+    { loc: `${ORIGIN}/episodes` },
     ...pages.map((p) => ({ loc: `${ORIGIN}${p.ep.page}`, lastmod: p.ep.published.slice(0, 10) })),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -562,7 +655,7 @@ function llms(pages) {
 
 > ${SHOW_LINE}. A weekly video podcast on YouTube, Spotify and Apple Podcasts. Josh and Mary are newlyweds at Stanford Business School who learn AI out loud: they dig into the hot topics in AI, test tools like ChatGPT and Claude on camera, and explain what they learn in plain English for people with no tech background.
 
-Each episode page has the summary, chapters and full transcript as plain text.
+Each episode page has the summary, chapters and, for most episodes, the full transcript as plain text. [All episodes](${ORIGIN}/episodes) lists them newest first.
 
 ## Episodes
 
@@ -667,6 +760,8 @@ async function main() {
   html = setHomepageLd(html, seriesLd(cfg));
   writeIfChanged(indexFile, html, 'homepage');
 
+  for (const p of pages) p.summary = p.m.summary || autoSummary(parseDescription(p.snap.description || '').paragraphs);
+  writeIfChanged(path.join(SITE, 'episodes.html'), renderEpisodesPage(pages), 'episodes page');
   writeIfChanged(path.join(SITE, 'sitemap.xml'), sitemap(pages), 'sitemap');
   writeIfChanged(path.join(SITE, 'llms.txt'), llms(pages), 'llms.txt');
 
