@@ -866,3 +866,8 @@ Josh removed the starter activity list from Builds and kept the Mollick ten-hour
 Josh chose Mary's GitHub Pages site for the voice guide preview and a public Google Sheets template for the wedding tracker preview. The Sheet is a view-only copy of the published sample workbook. Josh also asked for the PDF to mirror the site. The PDF now prints the web guide with the same section order, host artwork, term cards and depth colors. It includes both follow-ups for each debate and links online for voting and newsletter sign-up. The starter activities and PDF-only glossary checklist were removed to match the web content.
 
 Josh approved a linked answer key if in-place PDF reveals lacked consistent support in browsers and macOS Preview. Each printed quiz now links to its three answers at the back, with a return link to the same quiz.
+
+### 2026-11-25 — Final brand guide and mascots (recorded 2026-11-28)
+
+Mary finalized the brand guide and the mascot pair on 25 Nov: Josh in the steel-blue submarine and Mary on the striped motor floatie, as two fixed PNG files in `03_ASSETS/mascots/`, never redrawn. The locked rules, never list, color shares, type sizes, logo and per-output rules are now the "Final guide, 2026-11-25" section of `03_ASSETS/brand-guidelines.md`, which supersedes the 21 Nov summary where they differ. `brand-tokens.json` now uses small blue `#0A6BB8` and Sky `#BDE5FF`. The oood-brand-visuals skill was updated to match and repackaged with the mascots; the other three skills' reference snapshots were refreshed. Still open: YouTube thumbnail style (Option A vs B test) and homepage mascot placement.
+

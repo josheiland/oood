@@ -13,6 +13,7 @@ As of 2026-10-03, every brand, design, font, music and channel-art asset is in G
 | Fonts: Teachers, JetBrains Mono | `03_ASSETS/brand-fonts/` | Yes | Google Fonts, OFL licences included. Needed by the card and thumbnail renderers and the brand-visuals skill package. |
 | Intro/outro cards ("Mono, Mirrored", three-digit) | `03_ASSETS/intro-outro-cards/` | Yes | SVG templates, JSON copy, renderer, 1080p PNG stills. Tagline FIGURING OUT AI TOGETHER. |
 | Thumbnail format (Mary's paired-host layout) | `03_ASSETS/thumbnail-template/` | Yes | Editable SVG, JSON, renderer, Josh's clean photo (SHA-256 `3ff8be1e751231d5c809399223c24791cb744ad79777c0d6bc96006630bc0298`). |
+| Mascots (final 25 Nov 2026) | `03_ASSETS/mascots/` (`mascot-josh-sub.png`, `mascot-mary-floatie.png`) | Yes | Two approved transparent PNGs, about 1,150 px. Never redrawn or recolored. Rules in `brand-guidelines.md`. Also bundled in the brand-visuals skill. |
 | Caption glossary and fixer | `03_ASSETS/caption-glossary/` | Yes | Fixes recurring ASR mistakes (Chad→Chat, cloud→Claude, etc.). |
 | Channel art | `03_ASSETS/channel-art/` | Yes | `Icon.jpg` (main icon), `YouTube Splash.png`, `Text Icon (old main icon).png`. Mirrored in Drive `Channel Art/`. `originals-2026-09-15/` holds the first high-res cover, banner and square icon (2560×1440 / 2000×2000). |
 | Episode thumbnails | `01_EPISODES/E00X-*/thumbnail.png` | Yes | Current 1280×720 thumbnails. Also in Drive `Channel Art/Thumbnails/` and each Final folder. Earlier thumbnails are in Drive only. |

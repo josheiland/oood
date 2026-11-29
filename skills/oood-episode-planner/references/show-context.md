@@ -57,7 +57,7 @@ The supplied brand kit is the visual source of truth; [brand-guidelines.md](bran
 - **Thumbnails:** Mary's paired-host format. [`03_ASSETS/thumbnail-template/`](../03_ASSETS/thumbnail-template/README.md) holds the editable format, and the current thumbnail for each episode is `thumbnail.png` in its folder.
 - **Channel art:** [`03_ASSETS/channel-art/`](../03_ASSETS/channel-art/README.md). The main icon is a photo of Josh and Mary.
 - **Caption glossary and fixer:** [`03_ASSETS/caption-glossary/`](../03_ASSETS/caption-glossary/README.md).
-- **Local-only assets:** the brand kit source, the fonts and the theme/sting/outro music are gitignored and kept in Drive. Josh confirmed music rights on 2026-09-28; the rights document itself is not in this repo.
+- **Brand kit, fonts and music** are in the repo (`03_ASSETS/brand-kit/`, `brand-fonts/`, `music/`). Josh confirmed music rights on 2026-09-28; the rights document itself is not in this repo.
 
 Where every asset lives: [ASSET_MANIFEST.md](../03_ASSETS/ASSET_MANIFEST.md).
 
@@ -73,8 +73,15 @@ Open questions are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). The chronological 
 
 Handles: YouTube/Instagram/TikTok @OutOfOurDepthPod (TikTok live again as of 2026-10-03), X @OutOfOurDepthX, [facebook.com/outofourdepthpod](https://facebook.com/outofourdepthpod) (live), [linkedin.com/company/outofourdepth](https://linkedin.com/company/outofourdepth).
 
-[outofourdepth.com](https://outofourdepth.com) deploys from `website/` through the Vercel project `oood-website`. As of the 2026-10-03 deploy, it features 002 at the top, with 001 and then 000 under "More episodes". It shows only Instagram, X and email icons per Josh. TikTok, LinkedIn and Facebook are commented out in `website/config.js`. Details: [website/README.md](../website/README.md).
+[outofourdepth.com](https://outofourdepth.com) deploys from `website/` through the Vercel project `oood-website`. As of the 2026-10-03 deploy, it features 002 at the top, with 001 and then 000 under "More episodes". It shows only Instagram, X and email icons per Josh. TikTok, LinkedIn and Facebook are commented out in `website/config.js`. Details: [website/README.md](../website/README.md). **Live since 2026-11-21:** Mary's C1 homepage, and the free "AI from 0 to 1" study guide at `/guide` (web page plus 12-page PDF, 39 words, eight Start building projects) replaces the Learning list; Josh is reviewing it in parallel. See the 2026-11-21 entry in `DECISIONS.md`.
 
 Josh planned a coordinated public announcement for October 3–4. The [October 1 launch primer](../04_PUBLISHING/codex-public-launch-primer-2026-10-01.md) has recommended channels and sequencing; those are recommendations, not adopted decisions.
 
 Source documents: the [launch recording primer](https://docs.google.com/document/d/1gWK3_jPo7-Y5J_zjiGggAhPWY-EtNpHh5X3jszLH6bY/edit) and the [Marketing & Episodes Brainstorm](https://docs.google.com/document/d/1AvDfSBg6xxMyGNH7D9JhbGEzm3NP46459uxMoQDLSXc/edit). The brainstorm calls the launch episodes 1/2/3.
+
+
+## Homepage and guide update — 2026-11-25
+
+The homepage follows Watch / Learn / Build, with links to each section. About keeps Stanford, AI@GSB, UVA and Bain in the shared introduction and introduces both hosts' offscreen interests. The AI from 0 to 1 cover features both host stickers in the PDF and on the homepage.
+
+The web guide has 52 words and 10 debates. Each debate choice reveals a follow-up and is tallied for future results. The PDF prints the same page with depth colors, a linked quiz answer key and both debate follow-ups. Builds has five projects with previews and collapsed prompts, plus the Mollick note. The wedding tracker preview opens a public, view-only Google Sheets template, and the voice guide preview opens Mary's personal site.
