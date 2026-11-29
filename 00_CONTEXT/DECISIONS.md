@@ -869,5 +869,9 @@ Josh approved a linked answer key if in-place PDF reveals lacked consistent supp
 
 ### 2026-11-25 — Final brand guide and mascots (recorded 2026-11-28)
 
-Mary finalized the brand guide and the mascot pair on 25 Nov: Josh in the steel-blue submarine and Mary on the striped motor floatie, as two fixed PNG files in `03_ASSETS/mascots/`, never redrawn. The locked rules, never list, color shares, type sizes, logo and per-output rules are now the "Final guide, 2026-11-25" section of `03_ASSETS/brand-guidelines.md`, which supersedes the 21 Nov summary where they differ. `brand-tokens.json` now uses small blue `#0A6BB8` and Sky `#BDE5FF`. The oood-brand-visuals skill was updated to match and repackaged with the mascots; the other three skills' reference snapshots were refreshed. Still open: YouTube thumbnail style (Option A vs B test) and homepage mascot placement.
+Mary finalized the brand guide and the mascot pair on 25 Nov: Josh in the steel-blue submarine and Mary on the striped motor floatie, as two fixed PNG files in `03_ASSETS/mascots/`, never redrawn. The locked rules, never list, color shares, type sizes, logo and per-output rules are now the "Final guide, 2026-11-25" section of `03_ASSETS/brand-guidelines.md`, which supersedes the 21 Nov summary where they differ. `brand-tokens.json` now uses small blue `#0A6BB8` and Sky `#BDE5FF`. The oood-brand-visuals skill was updated to match and repackaged with the mascots; the other three skills' reference snapshots were refreshed. Still open: YouTube thumbnail style (Option A vs B test).
+
+### 2026-11-28 — Homepage keeps the photo stickers (option A)
+
+Mary picked homepage option A: no mascot on the homepage. The two real photo stickers and their slow float stay. The mascot pair lives on other pages and as the cursor, which still needs her go before it goes live.
 

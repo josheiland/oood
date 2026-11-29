@@ -44,7 +44,7 @@ Mary finalized the mascots and the brand guide on 25 Nov. This section wins over
 - A pair: same size, Josh on the left. Solo only when the piece is about one host.
 - They may flip horizontally to face the other way. No tilt, stretch, extra shadow, second outline or box behind them.
 - One mascot moment per post, page or thumbnail.
-- Where: website cursor on computers and a small bobbing pair in a corner on phones (not live until Mary says go); Instagram covers and carousels; intro and end cards. Not on YouTube thumbnails until Mary decides.
+- Where: never on the homepage (option A, 28 Nov). Website cursor on computers and a small bobbing pair in a corner on phones, on pages other than the homepage (not live until Mary says go); Instagram covers and carousels; intro and end cards. Not on YouTube thumbnails until Mary decides.
 - The mascot faces are AI-made likenesses Mary approved. That exception covers these two files only. Every other rule stands: no AI-made photos or faces of the hosts anywhere else.
 - Rejected, do not bring back: hand-fitted accessories on photo heads, big-head caricatures, bright or striped subs, jet ski, speedboat, standing or sitting poses.
 
@@ -80,7 +80,7 @@ Teachers ExtraBold, OUT OF OUR stacked over DEPTH, same gap (about a tenth of DE
 
 ### By output
 
-- **Website:** the site is the reference. Two host stickers side by side, never overlapping, faces the same size, slow float. Foam cards, soft corners, navy buttons with a blue offset. Nav: Episodes, Builds, Study guide, About. No lines between sections, no alternating bands. Mascot placement on the homepage is still Mary's pick.
+- **Website:** the site is the reference. Two host stickers side by side, never overlapping, faces the same size, slow float. Foam cards, soft corners, navy buttons with a blue offset. Nav: Episodes, Builds, Study guide, About. No lines between sections, no alternating bands. Homepage, decided 28 Nov (option A): no mascot on the homepage. The two real photo stickers and their slow float stay; the mascot pair lives on other pages and as the cursor.
 - **Study guides and PDFs:** The Dive (0 ft `#FBF1E5`, 3 ft `#E9F3F8`, 6 ft `#CDE8F8`, 9 ft `#93D1F7`, 12 ft `#38B6FF`, deep end `#0B2A45`, flat steps never a blend). Word cards: word in caps, one or two plain sentences, "Think of it like", episode link only when captions confirm it. Three name-that-moment cards and one dare per level. Letter pages, cream margins never white. Build with `scripts/build-study-guide.py`.
 - **Shorts:** 1080x1920, hosts fill about three quarters, title and captions in the cream seam, never over a face. Captions sit still. Open with a quick-context title, end on the blue end card pointing to the full episode. One effect on screen at a time.
 - **YouTube thumbnails (open):** real photo full screen, no blur, cutout or fade, one even light. Words bottom left below the faces, white with one blue word and a navy outline, no highlight. One real object when it helps. Option A (combined) vs Option B (navy set) to be tested with YouTube Test and Compare against the current style. Build masters in Figma.

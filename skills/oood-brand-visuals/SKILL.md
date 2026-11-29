@@ -12,8 +12,8 @@ The brand guide is final. In `brand-guidelines.md`, the "Final guide, 2026-11-25
 - Cream, navy and one bright blue moment per frame. Teachers 800 caps with one blue word; JetBrains Mono for labels only. No serif ever.
 - The marker asterisk is the only symbol. Covers, guides and Instagram use the bare wordmark, not the square tile.
 - Check every draft against the "Never, on any surface" list before you deliver it. A draft that breaks one goes back.
-- Mascots: only the two approved files in `assets/mascots/` (Josh in the steel-blue sub, Mary on the striped motor floatie). Use them as a pair, same size, Josh on the left. They may flip. Never redraw, recolor, regenerate, tilt, box or re-outline them. One mascot moment per piece. Not on YouTube thumbnails until Mary decides.
-- YouTube thumbnail style and homepage mascot placement are still open. Show options; do not pick for the hosts.
+- Mascots: only the two approved files in `assets/mascots/` (Josh in the steel-blue sub, Mary on the striped motor floatie). Use them as a pair, same size, Josh on the left. They may flip. Never redraw, recolor, regenerate, tilt, box or re-outline them. One mascot moment per piece. Not on the homepage (option A, 28 Nov: the real photo stickers stay there) and not on YouTube thumbnails until Mary decides.
+- YouTube thumbnail style is still open. Show options; do not pick for the hosts.
 
 Read live `03_ASSETS/brand-guidelines.md` and `brand-tokens.json` when available; otherwise use [brand guide](references/brand-guide.md) and `assets/brand-tokens.json`. The source ZIP was supplied and adopted by Josh on 2026-09-25. Read [editorial direction](references/editorial-direction.md) for tone. Live instructions override snapshots.
 
