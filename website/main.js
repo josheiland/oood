@@ -132,7 +132,19 @@
         if (!known.published) known.published = ep.published;
       }
     }
-    (saved || []).forEach(function (ep) { add(ep, false); });
+    // A saved episode newer than the oldest one YouTube lists, but missing from that list, was deleted
+    // or replaced (e.g. a fixed re-upload), so leave it off until the sync job drops it from config.js.
+    var liveIds = {}, liveOldest = Infinity;
+    (live || []).forEach(function (ep) {
+      if (!ep || !ep.id) return;
+      liveIds[ep.id] = true;
+      var t = Date.parse(ep.published);
+      if (!isNaN(t) && t < liveOldest) liveOldest = t;
+    });
+    (saved || []).forEach(function (ep) {
+      if (ep && liveOldest !== Infinity && !liveIds[ep.id] && Date.parse(ep.published) > liveOldest) return;
+      add(ep, false);
+    });
     (live || []).forEach(function (ep) { add(ep, true); });
     // Oldest first. An episode with no date (only from the Videos-tab fallback) is new, so it goes last.
     var list = order.map(function (id, i) { return { ep: byId[id], i: i }; });
