@@ -1,0 +1,2548 @@
+{
+ "id": "NKtHzD6y60s",
+ "title": "How Bad Is AI for the Environment?",
+ "lengthSeconds": 1840,
+ "description": "Does asking ChatGPT a question use a whole bottle of water? That sent us down a rabbit hole about what it takes to run AI, and who pays when a data center moves in next door.\n\nWe talk through the difference between a quick chat and an agent working for hours, why a cheaper prompt can still mean more total demand, and what happens when a new data center needs power and water. Then Mary puts Josh in the hot seat. How would he sell her on having one next door?\n\n00:00 Does using AI make me a horrible person?\n00:41 Three ways to think about impact\n01:52 What a single prompt uses\n02:30 Why images, video and agents differ\n05:26 Training versus everyday use\n06:45 Who pays for local power?\n11:22 What happens in a real community?\n15:27 Power sources and efficiency\n16:07 What heavy use looks like\n17:16 What choices matter in practice?\n25:09 Where AI might help\n27:24 A calculator you can try\n\nA few numbers in context\n- Google's few-drops estimate is for its median Gemini text prompt and on-site cooling water. The older study behind the bottle comparison also models water used to generate electricity. The task, location, and scope change the answer.\n- Google's energy comparison covers its median Gemini Apps text prompt from May 2024 to May 2025. Its overall electricity use grew about 37% from calendar year 2024 to calendar year 2025. The periods overlap, and the total covers the company.\n- The IEA estimates data centers worldwide used about 1.5% of global electricity in 2025. That covers all data centers.\n- The Ireland and Virginia examples are rough comparisons across different years. Ireland's CSO reported 23% of metered electricity in 2025. EPRI estimated about 26% of Virginia's electricity supply in 2023. Both cover data centers as a whole.\n- The Dalles example refers to municipal water use. The city's 2024 records put Google's usage at about 434 million gallons, roughly a third of that year's city total.\n- Josh's usage figure is a rough estimate from his own Claude activity. Treat it as an example of a heavy workflow.\n\nLinks and sources\n\nUniversity of Maine, What Uses More?\nhttps://what-uses-more.com/\n\nInternational Energy Agency, Key Questions on Energy and AI\nhttps://www.iea.org/reports/key-questions-on-energy-and-ai\n\nGoogle, Measuring the Environmental Impact of Delivering AI at Google Scale\nhttps://arxiv.org/abs/2508.15734\n\nGoogle, 2026 Environmental Report\nhttps://sustainability.google/reports/google-2026-environmental-report/\n\nLi et al., Making AI Less Thirsty\nhttps://arxiv.org/abs/2304.03271\n\nIreland Central Statistics Office, Data Centres Metered Electricity Consumption 2025\nhttps://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/\n\nPew Research Center, U.S. data centers' energy use, citing EPRI\nhttps://www.pewresearch.org/short-reads/2025/10/24/what-we-know-about-energy-use-at-us-data-centers-amid-the-ai-boom/\n\nOregon Public Broadcasting, The Dalles city water records\nhttps://www.opb.org/article/2026/01/23/the-dalles-mayor-data-center-google/\n\n#AI #DataCenters #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/how-bad-is-ai-for-the-environment/id6819080935?i=1000801137882",
+ "spotify": null,
+ "transcript": {
+  "source": "01_EPISODES/E012-ai-environment/captions.srt",
+  "sha256": "ea82c548861b2ecd70eb2b30b6de6ce0b0b574a63d23546082a81a31b40592af",
+  "version": "v8, the published cut (E012 README)",
+  "cues": [
+   [
+    0,
+    "Does using AI make me a horrible person?"
+   ],
+   [
+    3.8,
+    "And what I mean by that is how bad is AI for the environment?"
+   ],
+   [
+    13.9,
+    "We're back."
+   ],
+   [
+    15.2,
+    "It's been a bit."
+   ],
+   [
+    16.3,
+    "It's been a second."
+   ],
+   [
+    17.4,
+    "And today we have a juicy one inspired by the haters."
+   ],
+   [
+    22,
+    "Yeah, there's like such a wide range of claims"
+   ],
+   [
+    24.8,
+    "that are out there on the Internet."
+   ],
+   [
+    26,
+    "People saying that one text prompt on"
+   ],
+   [
+    29.4,
+    "ChatGPT uses a whole bottle of water."
+   ],
+   [
+    31.8,
+    "Other people saying it uses like a drop of water,"
+   ],
+   [
+    34.5,
+    "half a hamburger, whatever kilowatts."
+   ],
+   [
+    37.1,
+    "And I think I think in preparing for this episode,"
+   ],
+   [
+    39.6,
+    "we realize how complex it is."
+   ],
+   [
+    41.5,
+    "Definitely."
+   ],
+   [
+    41.8,
+    "I think there's definitely people that say,"
+   ],
+   [
+    43,
+    "hey, you know, more advanced AI will allow us"
+   ],
+   [
+    45.5,
+    "to develop new technologies that bring down the cost of energy"
+   ],
+   [
+    47.8,
+    "or help usher in the clean energy wave more quickly,"
+   ],
+   [
+    51.6,
+    "like breakthroughs and solar power technology or whatever it may be."
+   ],
+   [
+    56,
+    "Yeah, I think that's definitely pretty speculative."
+   ],
+   [
+    58,
+    "And we have less of a perspective on like when and how likely that is to happen."
+   ],
+   [
+    60.9,
+    "So for now, it's like, OK, based on what we're seeing today"
+   ],
+   [
+    63.8,
+    "and in terms of projections going forward,"
+   ],
+   [
+    65.7,
+    "how big is the environmental impact really of AI usage in terms of data centers"
+   ],
+   [
+    70.5,
+    "and energy and water consumption, et cetera?"
+   ],
+   [
+    73,
+    "Everything that relates to AI."
+   ],
+   [
+    74.3,
+    "OK, so then then we end the second thing that's really complicated"
+   ],
+   [
+    78.5,
+    "for having these real arguments and debates is we're not comparing the same thing."
+   ],
+   [
+    84,
+    "So there's three ways that we want to look at it."
+   ],
+   [
+    86.4,
+    "One is how is the effect of a single prompt that we write on the environment?"
+   ],
+   [
+    91.1,
+    "How much am I killing the sweet, sweet world that we live in"
+   ],
+   [
+    95.9,
+    "by asking ChatGPT something?"
+   ],
+   [
+    98.3,
+    "Yeah. Two is an aggregate view."
+   ],
+   [
+    101.5,
+    "So not just the prompt that I'm asking, but how is the usage and build"
+   ],
+   [
+    106,
+    "out of everything that supports AI affecting the environment?"
+   ],
+   [
+    109.5,
+    "Yeah. And then the last is locally."
+   ],
+   [
+    113,
+    "Take me through the impact of the environment."
+   ],
+   [
+    115.1,
+    "how guilty I should feel for asking ChatGPT a question."
+   ],
+   [
+    118.5,
+    "Totally. Yeah. So if we think about just kind of your basic text-based chat, right?"
+   ],
+   [
+    124,
+    "Like asking a basic question through a chat bot."
+   ],
+   [
+    126.8,
+    "You're saying what's the weather today?"
+   ],
+   [
+    128.3,
+    "Yeah, exactly."
+   ],
+   [
+    129.7,
+    "Or, you know, come up with a poem about Mary's puppy or something."
+   ],
+   [
+    133.9,
+    "You know, like that's very, very minuscule."
+   ],
+   [
+    136.4,
+    "Very creative of you."
+   ],
+   [
+    138.1,
+    "Very minuscule effect."
+   ],
+   [
+    139.1,
+    "So like, you know, that text-based chat and response"
+   ],
+   [
+    142.6,
+    "is like watching a couple seconds of TV or, you know,"
+   ],
+   [
+    147.1,
+    "using a microwave for one second."
+   ],
+   [
+    148.9,
+    "Exactly."
+   ],
+   [
+    149.4,
+    "A few drops of water."
+   ],
+   [
+    150.6,
+    "Where it changes, and this is becoming more and more commonplace,"
+   ],
+   [
+    153.5,
+    "is using it for long-form video generation or, you know,"
+   ],
+   [
+    158.4,
+    "agentic use where you have super involved research"
+   ],
+   [
+    162.1,
+    "or coding tasks that are, you know, running in the background."
+   ],
+   [
+    166.3,
+    "In my understanding of the reason it's it,"
+   ],
+   [
+    170.1,
+    "we just talked about a single prompt."
+   ],
+   [
+    171.8,
+    "Yeah."
+   ],
+   [
+    172.2,
+    "And when you're asking to do video generation,"
+   ],
+   [
+    174.2,
+    "when you're doing agentic workflows,"
+   ],
+   [
+    176.9,
+    "you are doing that single prompt over and over and over and over."
+   ],
+   [
+    180,
+    "But for videos by whatever it's called, screen."
+   ],
+   [
+    184.3,
+    "Yeah, I mean, like generating AI video is, yeah,"
+   ],
+   [
+    188.4,
+    "it's a much more involved process where it's coming up with,"
+   ],
+   [
+    191.5,
+    "yeah, it's your point, like individual screens."
+   ],
+   [
+    193,
+    "Is that fair to think about?"
+   ],
+   [
+    193.4,
+    "Like some of these more complex things,"
+   ],
+   [
+    195.5,
+    "it's all a simple directional text prompt,"
+   ],
+   [
+    199.6,
+    "because AI is all like rooted in text,"
+   ],
+   [
+    202.3,
+    "but it's just done many, many, many, many more times"
+   ],
+   [
+    205.9,
+    "than a text, or is that kind of a--"
+   ],
+   [
+    209,
+    "I mean, I think image and video generation"
+   ],
+   [
+    210.7,
+    "are a little bit like fundamentally different,"
+   ],
+   [
+    212.4,
+    "where instead of just, you know,"
+   ],
+   [
+    213.5,
+    "predicting the next token, it's actually, you know,"
+   ],
+   [
+    216.4,
+    "generating media, and that's like a different kind"
+   ],
+   [
+    219.6,
+    "of output process."
+   ],
+   [
+    221.1,
+    "But yeah, I think like generating one image is,"
+   ],
+   [
+    225,
+    "I think I've seen figures of like two to five times the,"
+   ],
+   [
+    229.5,
+    "energy use."
+   ],
+   [
+    230.1,
+    "or impact of a basic text-based response."
+   ],
+   [
+    232.3,
+    "But to your point, a video is essentially"
+   ],
+   [
+    234.5,
+    "a sequence of thousands or millions of individual frames."
+   ],
+   [
+    237.7,
+    "And so that can add up depending on the duration of the video"
+   ],
+   [
+    241.1,
+    "and are you building out different versions"
+   ],
+   [
+    243.9,
+    "or whatever."
+   ],
+   [
+    244.7,
+    "But long way of saying, the actual impact"
+   ],
+   [
+    248.1,
+    "of a basic text-based response is small and also decreasing."
+   ],
+   [
+    252.7,
+    "What I found really interesting and useful"
+   ],
+   [
+    254.3,
+    "was this study from Google last year"
+   ],
+   [
+    255.7,
+    "that their essentially energy usage or impact"
+   ],
+   [
+    260.6,
+    "of one text-based response went down 33x."
+   ],
+   [
+    264.4,
+    "But in that same time period, Google's overall electricity usage"
+   ],
+   [
+    267.3,
+    "went up thirty-something percent."
+   ],
+   [
+    269.5,
+    "And so I think that's these two forces working—"
+   ],
+   [
+    271.9,
+    "Jevons paradox."
+   ],
+   [
+    273.2,
+    "I saw that in my research."
+   ],
+   [
+    274.2,
+    "And basically, I forget what it's from."
+   ],
+   [
+    275.9,
+    "You might remember where it's from."
+   ],
+   [
+    277.2,
+    "Your memory is amazing."
+   ],
+   [
+    278.1,
+    "It's from Jevons."
+   ],
+   [
+    278.9,
+    "I don't remember."
+   ],
+   [
+    279.5,
+    "Big Jevons."
+   ],
+   [
+    279.9,
+    "I think it was coal."
+   ],
+   [
+    281.1,
+    "I think it was from coal where the cost of coal--"
+   ],
+   [
+    283.3,
+    "Oh, yeah."
+   ],
+   [
+    283.5,
+    "British guy and throwing the coal."
+   ],
+   [
+    284.8,
+    "Oh, my gosh, I need to just move that out."
+   ],
+   [
+    285.8,
+    "Sometimes I guess they need pressure to use my memory."
+   ],
+   [
+    288.9,
+    "So when the price of coal went down,"
+   ],
+   [
+    291.6,
+    "people used coal a lot more."
+   ],
+   [
+    293.6,
+    "And it's a very similar situation right now"
+   ],
+   [
+    297.5,
+    "when the cost in terms of using AI goes down."
+   ],
+   [
+    302.2,
+    "People are using it a lot more."
+   ],
+   [
+    303.4,
+    "I think also it's becoming more normalized and easier"
+   ],
+   [
+    306.5,
+    "for people to use, but that's a separate side."
+   ],
+   [
+    308.5,
+    "And therefore, we have to not just look at a single prompt,"
+   ],
+   [
+    312.4,
+    "but we have to look at an aggregate."
+   ],
+   [
+    314.7,
+    "So let's shift from single prompt to, OK, not just"
+   ],
+   [
+    319.3,
+    "the prompt, but also everything that is built to allow you"
+   ],
+   [
+    324.6,
+    "to make that prompt happen."
+   ],
+   [
+    326.4,
+    "OK, so when we talk about the global impact of AI,"
+   ],
+   [
+    329.4,
+    "we're not just talking about me writing a single prompt"
+   ],
+   [
+    332.3,
+    "into chat."
+   ],
+   [
+    332.9,
+    "What are we talking about?"
+   ],
+   [
+    334.1,
+    "Yeah, so in addition to actually running that one chat response somewhere."
+   ],
+   [
+    338.2,
+    "in a data center where it's ingesting your question,"
+   ],
+   [
+    341.7,
+    "computing, spitting back out the answer."
+   ],
+   [
+    344,
+    "There's the process that needs to happen"
+   ],
+   [
+    345.6,
+    "of building that model in the first place that's usable."
+   ],
+   [
+    348.1,
+    "And so that's the training process of these models."
+   ],
+   [
+    350,
+    "And as these models have gotten way bigger and more complex,"
+   ],
+   [
+    353.1,
+    "that's increasingly really expensive in terms of cost"
+   ],
+   [
+    356.7,
+    "financially, but also environmentally."
+   ],
+   [
+    358.6,
+    "And that's really what inspired this whole build-out race."
+   ],
+   [
+    361.6,
+    "In addition to the fact that just people are using them more now"
+   ],
+   [
+    363.9,
+    "and for more complex tasks."
+   ],
+   [
+    365.1,
+    "And so both the upfront training and the ongoing usage"
+   ],
+   [
+    368.1,
+    "just require a lot more data centers, which is essentially"
+   ],
+   [
+    371.4,
+    "just racks of servers and processors that take in these training runs"
+   ],
+   [
+    376.6,
+    "or take in the response or the questions, the prompts from users,"
+   ],
+   [
+    380.8,
+    "run it on the model, send back the response."
+   ],
+   [
+    382.9,
+    "Like there's so many more of these data centers built out"
+   ],
+   [
+    385.7,
+    "to serve that demand now and of course anticipating it going forward"
+   ],
+   [
+    388.6,
+    "because it takes a while to build out these data centers"
+   ],
+   [
+    390.5,
+    "and get them online and operational."
+   ],
+   [
+    392,
+    "Totally."
+   ],
+   [
+    392.6,
+    "And so all across the US and globally,"
+   ],
+   [
+    396,
+    "there's a lot of tech companies going into individual communities."
+   ],
+   [
+    400.1,
+    "And this is where I think a lot of the backlash happens,"
+   ],
+   [
+    402.6,
+    "is how the back and forth works with local politicians."
+   ],
+   [
+    405.1,
+    "Ireland and Virginia are really good examples, country, state,"
+   ],
+   [
+    409.5,
+    "but of how they both have 25% of their electricity"
+   ],
+   [
+    417.3,
+    "going to these data centers."
+   ],
+   [
+    418.7,
+    "And that does have severe consequences on people living nearby,"
+   ],
+   [
+    425.8,
+    "whether that's humming of the data centers,"
+   ],
+   [
+    428,
+    "whether that has to do with water."
+   ],
+   [
+    430.5,
+    "And the kind of interesting back and forth,"
+   ],
+   [
+    435.3,
+    "even in the-- especially in the US,"
+   ],
+   [
+    436.9,
+    "is these data centers are getting insane tax breaks."
+   ],
+   [
+    440.6,
+    "Politicians want to bring them in because it brings in money."
+   ],
+   [
+    443.5,
+    "But the people on the ground, if you're"
+   ],
+   [
+    445.2,
+    "living right next to a humming data center,"
+   ],
+   [
+    447.4,
+    "not all of them are humming."
+   ],
+   [
+    448.9,
+    "But you're not going to want that."
+   ],
+   [
+    450.8,
+    "And the overall sentiment has drastically increased."
+   ],
+   [
+    453.5,
+    "as people learn more and more about data centers of not wanting it."
+   ],
+   [
+    456.3,
+    "I mean, so then it's gotten worse, yeah."
+   ],
+   [
+    456.9,
+    "Yeah, yeah, of really not wanting it nearby."
+   ],
+   [
+    459.1,
+    "And it's becoming a very polarizing debate between the people who want to bring in"
+   ],
+   [
+    464.4,
+    "money"
+   ],
+   [
+    464.7,
+    "to the area and people who don't want that in the place that they live."
+   ],
+   [
+    468.6,
+    "Yeah, and a lot of that local opposition is because when you bring in these data"
+   ],
+   [
+    472,
+    "centers"
+   ],
+   [
+    472.3,
+    "that have a lot of need for power, it then puts pressure on the local grid,"
+   ],
+   [
+    476.7,
+    "and that can lead to increased costs for like an average consumer,"
+   ],
+   [
+    479.4,
+    "where their electricity bill is going up."
+   ],
+   [
+    481,
+    "Right."
+   ],
+   [
+    481.5,
+    "Because these utilities or companies have a finite amount of supply of electricity or"
+   ],
+   [
+    487.8,
+    "power."
+   ],
+   [
+    488.3,
+    "And so if the data centers are requiring more of that,"
+   ],
+   [
+    491.9,
+    "it can lead to higher costs for consumers."
+   ],
+   [
+    493.5,
+    "And so a lot of the discussion now is around, OK,"
+   ],
+   [
+    497.6,
+    "are there going to be policies that require these tech companies to actually be fully"
+   ],
+   [
+    501.9,
+    "covering"
+   ],
+   [
+    502.3,
+    "the costs of that impact on the grid so that your average consumer doesn't have"
+   ],
+   [
+    507,
+    "their bill going up?"
+   ],
+   [
+    508.2,
+    "OK, yeah."
+   ],
+   [
+    508.4,
+    "Similar with water usage as well as electricity,"
+   ],
+   [
+    510.7,
+    "but power and electricity is really the biggest lever in most places."
+   ],
+   [
+    513.4,
+    "So if I bring this to life, if a data center started or is being built really"
+   ],
+   [
+    517.8,
+    "close by,"
+   ],
+   [
+    520.1,
+    "I could guess-- and this doesn't always happen-- but that my electricity bill will"
+   ],
+   [
+    525.1,
+    "go up a bit."
+   ],
+   [
+    525.8,
+    "And the reason is because I think of it as like a dinner if someone orders like a"
+   ],
+   [
+    530.5,
+    "lobster,"
+   ],
+   [
+    531,
+    "but we split the check evenly, I have to pay a little bit more."
+   ],
+   [
+    534.9,
+    "That's like the finite energy and power that's locally around us."
+   ],
+   [
+    539.9,
+    "If the data center is using a lot more, my energy goes up."
+   ],
+   [
+    544.7,
+    "There has to be some sort of balance that like modify some of that or else like,"
+   ],
+   [
+    550.9,
+    "how do politicians want to bring in that money but also continue to get the support"
+   ],
+   [
+    556.4,
+    "of their"
+   ],
+   [
+    557,
+    "people to like stay in office? I would imagine I'd be like, there's no way."
+   ],
+   [
+    561.4,
+    "So if you're a politician, talk to me, like convince me as someone living here that"
+   ],
+   [
+    567.7,
+    "that I should be supportive of data centers being built out"
+   ],
+   [
+    570.6,
+    "right next door."
+   ],
+   [
+    571.5,
+    "Yeah, I mean, I think it would be, hey,"
+   ],
+   [
+    573.2,
+    "this is going to bring in a lot of economic opportunity"
+   ],
+   [
+    576.2,
+    "locally during the build out."
+   ],
+   [
+    578.1,
+    "It's also going to provide us with ongoing local sales tax"
+   ],
+   [
+    583.4,
+    "revenue that we're bringing in."
+   ],
+   [
+    585.1,
+    "And in most places, there is enough ability"
+   ],
+   [
+    589.9,
+    "to build out the power infrastructure, the water"
+   ],
+   [
+    591.9,
+    "infrastructure."
+   ],
+   [
+    592.9,
+    "And increasingly, politicians are saying,"
+   ],
+   [
+    594.9,
+    "I'm going to hold the tech company accountable for covering"
+   ],
+   [
+    596.8,
+    "those costs."
+   ],
+   [
+    597.3,
+    "So it's not going to affect your bill."
+   ],
+   [
+    598.9,
+    "It's going to bring in more money for the local, county,"
+   ],
+   [
+    602.5,
+    "city, et cetera."
+   ],
+   [
+    603.9,
+    "And so if we can shield consumers"
+   ],
+   [
+    607.9,
+    "from getting affected by the costs,"
+   ],
+   [
+    609.4,
+    "then it's net positive in terms of the financial impact."
+   ],
+   [
+    612.5,
+    "I mean, funny thing that you brought up, what is Chat"
+   ],
+   [
+    615.4,
+    "reclaiming their data centers to be called?"
+   ],
+   [
+    617.3,
+    "Oh, yes."
+   ],
+   [
+    617.8,
+    "OpenAI is no longer calling."
+   ],
+   [
+    619.7,
+    "They just announced recently, instead of data centers,"
+   ],
+   [
+    621.9,
+    "they're now calling these facilities compute campuses"
+   ],
+   [
+    625.9,
+    "to try to encourage, I guess, local jurisdictions to think"
+   ],
+   [
+    629.3,
+    "about the long-term opportunity, that kind of thing."
+   ],
+   [
+    632,
+    "I think it's obviously just a branding switch-up,"
+   ],
+   [
+    635.2,
+    "because they've essentially become really unpopular as a concept,"
+   ],
+   [
+    637.9,
+    "as a term, nationally."
+   ],
+   [
+    640.8,
+    "But it is a valid question of, in order for these models"
+   ],
+   [
+    645.2,
+    "to continue getting stronger, more powerful, and more widely"
+   ],
+   [
+    648.9,
+    "usable, we do need to build the infrastructure to enable it."
+   ],
+   [
+    651.4,
+    "And so I think the tough part is that a lot of the local areas"
+   ],
+   [
+    655.4,
+    "that have been targeted for these data centers"
+   ],
+   [
+    658.9,
+    "are already ones that are strained in terms of their power"
+   ],
+   [
+    662.1,
+    "systems or what our system is."
+   ],
+   [
+    663.5,
+    "It's a lot of rural areas that don't have a lot of water access."
+   ],
+   [
+    666.7,
+    "The grid is already--"
+   ],
+   [
+    668.7,
+    "it's not like there's a huge excess of supply"
+   ],
+   [
+    670.5,
+    "in a lot of these areas."
+   ],
+   [
+    671.3,
+    "And so I think that's the big question,"
+   ],
+   [
+    673.3,
+    "is how do we make sure that the infrastructure and the buildout"
+   ],
+   [
+    676.1,
+    "is distributed in places that can handle the increased demands?"
+   ],
+   [
+    680.1,
+    "Right, right."
+   ],
+   [
+    680.7,
+    "No, that makes a lot of sense."
+   ],
+   [
+    682.6,
+    "What I'm trying to figure out is what is the extreme versus the average"
+   ],
+   [
+    685,
+    "of building these data centers, and should we"
+   ],
+   [
+    687.6,
+    "be wanting to do it in the US or not?"
+   ],
+   [
+    689.7,
+    "Yeah, I mean, I think it goes back to--"
+   ],
+   [
+    692.5,
+    "it just depends, like, the local power and water infrastructure."
+   ],
+   [
+    696.4,
+    "Like, right now--"
+   ],
+   [
+    698,
+    "let me look up."
+   ],
+   [
+    698.5,
+    "There's some town in Oregon--"
+   ],
+   [
+    701.8,
+    "I don't know how you say it--"
+   ],
+   [
+    702.9,
+    "The Dalles, the Dalles?"
+   ],
+   [
+    704.4,
+    "I don't know."
+   ],
+   [
+    705,
+    "This town in Oregon that I was looking at,"
+   ],
+   [
+    706.9,
+    "Google built a couple of data centers there back in 2006"
+   ],
+   [
+    711.5,
+    "and was using roughly 10% of the local water supply."
+   ],
+   [
+    715.1,
+    "And now they've been increasingly adding more and more"
+   ],
+   [
+    717.2,
+    "data centers."
+   ],
+   [
+    717.7,
+    "And now it's up to a third of all the water."
+   ],
+   [
+    719.8,
+    "And so locally, people have been saying, hey,"
+   ],
+   [
+    722.5,
+    "this is bad for the local fish and wildlife"
+   ],
+   [
+    724.7,
+    "to have all this water getting sucked up and used"
+   ],
+   [
+    726.5,
+    "by the tech company, as well as is it"
+   ],
+   [
+    728.3,
+    "going to lead to increased costs for consumers on their water"
+   ],
+   [
+    730.3,
+    "bills or just water shortages in general."
+   ],
+   [
+    732.5,
+    "And so that's a place where a third of all the water"
+   ],
+   [
+    735.1,
+    "going to these data centers and increasing is concerning."
+   ],
+   [
+    739.5,
+    "Similarly, if there's a power constraint in Florida,"
+   ],
+   [
+    742.9,
+    "electricity bills have been going up a lot,"
+   ],
+   [
+    744.7,
+    "because there were big storms a couple of years ago,"
+   ],
+   [
+    747.1,
+    "and the infrastructure was damaged by that."
+   ],
+   [
+    748.8,
+    "And so there's a lot of questions"
+   ],
+   [
+    751.8,
+    "of politicians in Florida right now of,"
+   ],
+   [
+    754.1,
+    "are we going to allow more data centers to come in?"
+   ],
+   [
+    756.7,
+    "If so, how do we make sure that, again, they're"
+   ],
+   [
+    758.9,
+    "the ones footing the bill."
+   ],
+   [
+    759.9,
+    "They're the ones paying to expand the amount of energy"
+   ],
+   [
+    762.5,
+    "that's available and absorb any additional costs"
+   ],
+   [
+    765.8,
+    "so that consumers don't continue to have their electricity"
+   ],
+   [
+    768,
+    "bills going up and up."
+   ],
+   [
+    769.1,
+    "Yeah."
+   ],
+   [
+    769.6,
+    "So I think it depends a lot on the local context of,"
+   ],
+   [
+    771.9,
+    "is there excess supply of energy and water,"
+   ],
+   [
+    773.9,
+    "or is it already an issue where it's constrained and expensive"
+   ],
+   [
+    777.3,
+    "for consumers currently?"
+   ],
+   [
+    778.9,
+    "The issue is that a lot of these data centers"
+   ],
+   [
+    781.3,
+    "are going to big wide open areas, which are more common,"
+   ],
+   [
+    784.4,
+    "like rural, or whatever places that might not"
+   ],
+   [
+    787.4,
+    "have extensive infrastructure, or might not"
+   ],
+   [
+    791.1,
+    "be as easily able to quickly respond to this big change"
+   ],
+   [
+    794.6,
+    "in how much energy and water is needed."
+   ],
+   [
+    796.4,
+    "And I think this is a really good example."
+   ],
+   [
+    797.6,
+    "And then I want to get to the US versus international before we go to next thing"
+   ],
+   [
+    801.5,
+    "But I think this is a really good example of how complex it is and I think in the"
+   ],
+   [
+    805.7,
+    "media one example"
+   ],
+   [
+    807.2,
+    "Really sticks with someone and I think we're not talking about"
+   ],
+   [
+    811.8,
+    "Having a data center versus not we're talking about"
+   ],
+   [
+    815.6,
+    "It's so much more complex in terms of what is the effect of having the data center"
+   ],
+   [
+    819.9,
+    "both positively and negatively"
+   ],
+   [
+    822.5,
+    "And how does that change by area and I think that's when even when we go to water"
+   ],
+   [
+    827.7,
+    "water"
+   ],
+   [
+    830.1,
+    "Removal versus"
+   ],
+   [
+    832.2,
+    "Recycling where some of the water is literally removed versus sometimes the"
+   ],
+   [
+    836.9,
+    "water and I forget how it was kind of split"
+   ],
+   [
+    839.7,
+    "Yeah, and in like all these nuances make it really hard to I mean it took us so long to"
+   ],
+   [
+    845.6,
+    "kind of prepare for this because"
+   ],
+   [
+    848.3,
+    "They're just not a clear dry"
+   ],
+   [
+    852,
+    "Answer to easily sum up. I think the tldr of local"
+   ],
+   [
+    859.2,
+    "AI impact in the environment locally is"
+   ],
+   [
+    862.3,
+    "It's uneven right like"
+   ],
+   [
+    864.4,
+    "The effect of building a data center in one place is different than effective building"
+   ],
+   [
+    868.7,
+    "in another place and that goes to US versus"
+   ],
+   [
+    871,
+    "International the effect of having that"
+   ],
+   [
+    874.7,
+    "In the US and in contribute to the economy and all that stuff is different than"
+   ],
+   [
+    878.6,
+    "internationally and and"
+   ],
+   [
+    881.1,
+    "It's just not as simple as people and I really really fundamentally agree that AI"
+   ],
+   [
+    886.9,
+    "is horrible for the environment"
+   ],
+   [
+    889.1,
+    "I think that in the learning that we've done"
+   ],
+   [
+    894.9,
+    "using AI"
+   ],
+   [
+    896.2,
+    "And especially like prompts there are so so small globally. It's still very very small."
+   ],
+   [
+    903,
+    "It is growing it quite a bit"
+   ],
+   [
+    906.9,
+    "Still I'm less worried about that what I what I felt like coming out of this"
+   ],
+   [
+    912,
+    "research"
+   ],
+   [
+    912.8,
+    "I was the most worried about is where it's being built"
+   ],
+   [
+    917.3,
+    "and how it affects the local communities."
+   ],
+   [
+    920,
+    "Yeah."
+   ],
+   [
+    920.5,
+    "Yeah, I mean, really trying to be thoughtful on--"
+   ],
+   [
+    924.3,
+    "it's not yes or no, but it's like how and why."
+   ],
+   [
+    927.7,
+    "Yeah."
+   ],
+   [
+    928.4,
+    "Increasingly, people are starting"
+   ],
+   [
+    929.4,
+    "to look into nuclear energy or solar wind."
+   ],
+   [
+    932.3,
+    "And if, in theory, we could power these with clean energy,"
+   ],
+   [
+    935.2,
+    "that totally changes the picture here."
+   ],
+   [
+    937.1,
+    "So the question is, one, can we continue to see efficiency gains"
+   ],
+   [
+    941.5,
+    "in how energy efficient and compute-intensive,"
+   ],
+   [
+    944.8,
+    "et cetera, these models are to help cancel it out?"
+   ],
+   [
+    947.1,
+    "And then is there a world where we can transition more of it"
+   ],
+   [
+    950,
+    "to clean energy as well so that the effects in the environment"
+   ],
+   [
+    953.4,
+    "are less negative and we're able to power it in cleaner ways?"
+   ],
+   [
+    957.6,
+    "I love it."
+   ],
+   [
+    958.1,
+    "I love it."
+   ],
+   [
+    959.1,
+    "To close this out, talk to us."
+   ],
+   [
+    961.4,
+    "We did a little bit of a deep dive of your specific impact"
+   ],
+   [
+    964.6,
+    "on the environment."
+   ],
+   [
+    965.4,
+    "Yeah."
+   ],
+   [
+    966.4,
+    "You are kind of a super user."
+   ],
+   [
+    967.9,
+    "Yeah."
+   ],
+   [
+    968.5,
+    "I mean, Claude did some self-analysis, some self-reflection,"
+   ],
+   [
+    972.3,
+    "and figured out that I'm definitely"
+   ],
+   [
+    974.1,
+    "a little bit worse for the environment"
+   ],
+   [
+    975.5,
+    "than your average user."
+   ],
+   [
+    976.9,
+    "So I'll just kind of spit out some numbers."
+   ],
+   [
+    979.3,
+    "These didn't even make sense to me at first,"
+   ],
+   [
+    980.9,
+    "but I think it's interesting."
+   ],
+   [
+    981.9,
+    "So over the last month or so, I've"
+   ],
+   [
+    984.1,
+    "used about six billion tokens."
+   ],
+   [
+    985.7,
+    "And we've talked about tokens that are"
+   ],
+   [
+    987.2,
+    "kind of a portion of a word, kind of the unit of AI usage."
+   ],
+   [
+    991.6,
+    "And that is a lot."
+   ],
+   [
+    994.9,
+    "So that's a lot."
+   ],
+   [
+    996.2,
+    "And to give context, you are using different models."
+   ],
+   [
+    1000.2,
+    "You are using personal agents."
+   ],
+   [
+    1001.7,
+    "You are telling Claude to oversee and have"
+   ],
+   [
+    1007.6,
+    "ChatGPT and Gemini work."
+   ],
+   [
+    1011.6,
+    "You are having models run at night while we're asleep."
+   ],
+   [
+    1015.9,
+    "You are really, really-- you are editing."
+   ],
+   [
+    1018.5,
+    "And one of our episodes, we should"
+   ],
+   [
+    1020.3,
+    "go through kind of what our episode process is"
+   ],
+   [
+    1022.7,
+    "once we finalize it."
+   ],
+   [
+    1023.7,
+    "But you are editing all of our YouTube videos on Claude."
+   ],
+   [
+    1027.8,
+    "So I just want to kind of contextualize how much you're using AI before you jump in."
+   ],
+   [
+    1032.9,
+    "Yeah, exactly."
+   ],
+   [
+    1033.9,
+    "So I'm definitely a power user using this pretty aggressively."
+   ],
+   [
+    1036.9,
+    "I think the thing I struggle with is"
+   ],
+   [
+    1039.4,
+    "it's not also like zero or AI."
+   ],
+   [
+    1044.2,
+    "It's, what are you doing instead?"
+   ],
+   [
+    1045.7,
+    "Are you like driving?"
+   ],
+   [
+    1046.7,
+    "Are you watching TV?"
+   ],
+   [
+    1047.7,
+    "Are you, there's so many things that are bad for the environment."
+   ],
+   [
+    1049.9,
+    "And when we look at that, I think the thing that I really struggle with to have"
+   ],
+   [
+    1053.2,
+    "arguments"
+   ],
+   [
+    1053.6,
+    "about the environment more generally is great."
+   ],
+   [
+    1058,
+    "Let's not use straws and save the turtles, but like what's actually driving the impact"
+   ],
+   [
+    1063,
+    "of the environment is not straws."
+   ],
+   [
+    1065.1,
+    "And I think some things really resonate for our minds in the media."
+   ],
+   [
+    1068.6,
+    "I'm so, I mean, you're talking to someone who loves it and like, it's very like"
+   ],
+   [
+    1073.6,
+    "things"
+   ],
+   [
+    1074,
+    "like that really stick in my brain."
+   ],
+   [
+    1077,
+    "But like, this isn't that and I don't understand the extreme views on at least"
+   ],
+   [
+    1088.1,
+    "the prompt for"
+   ],
+   [
+    1090.1,
+    "personal use of AI."
+   ],
+   [
+    1092.1,
+    "I really don't think it's founded."
+   ],
+   [
+    1093.9,
+    "Yeah, I think it definitely gets blown out of proportion in the media."
+   ],
+   [
+    1096.3,
+    "I mean, 100% like I'm using a lot of AI and like I should and will, you know, be"
+   ],
+   [
+    1102.7,
+    "thoughtful"
+   ],
+   [
+    1103.5,
+    "about are there ways to cut it down where it's not actually worth the squeeze?"
+   ],
+   [
+    1107.1,
+    "Like we'll talk in the next episode about personal agents and like where it's"
+   ],
+   [
+    1110.9,
+    "actually"
+   ],
+   [
+    1111.3,
+    "helpful versus not."
+   ],
+   [
+    1112.3,
+    "And like 100% right now I'm experimenting a lot and there are ways that I could be more"
+   ],
+   [
+    1116.1,
+    "conservative and efficient."
+   ],
+   [
+    1118.7,
+    "And I think that will come partially from people figuring out like where's the juice"
+   ],
+   [
+    1122,
+    "worth the squeeze and also as the models get better and more efficient at different"
+   ],
+   [
+    1125.9,
+    "tasks."
+   ],
+   [
+    1126.2,
+    "But totally agree like there are absolutely local real impacts that are important to"
+   ],
+   [
+    1133.4,
+    "look"
+   ],
+   [
+    1133.7,
+    "at but in the grand scheme of things for personal AI usage I think for the vast"
+   ],
+   [
+    1139.1,
+    "majority of"
+   ],
+   [
+    1139.8,
+    "users that's not going to be the thing that's driving their impact on the"
+   ],
+   [
+    1143.5,
+    "environment."
+   ],
+   [
+    1144.1,
+    "It's going to be other decisions on how much are you traveling, flying, driving,"
+   ],
+   [
+    1147.5,
+    "what kind"
+   ],
+   [
+    1147.9,
+    "of food are you eating, et cetera."
+   ],
+   [
+    1149.3,
+    "But in terms of--"
+   ],
+   [
+    1150.6,
+    "even for someone aggressively using AI like me,"
+   ],
+   [
+    1153.6,
+    "it's a small portion of my overall impact"
+   ],
+   [
+    1156.6,
+    "on the environment."
+   ],
+   [
+    1157.4,
+    "- And I would argue on top of that,"
+   ],
+   [
+    1160.5,
+    "this goes a little bit farther from our conversation,"
+   ],
+   [
+    1165.6,
+    "but we now have access to so much information"
+   ],
+   [
+    1169.8,
+    "that we never had access to building on,"
+   ],
+   [
+    1173.1,
+    "to asking more questions,"
+   ],
+   [
+    1174.5,
+    "and for people not in the AI space,"
+   ],
+   [
+    1178.1,
+    "not tinkering, not experimenting,"
+   ],
+   [
+    1180.7,
+    "not almost using prompts and AI recklessly,"
+   ],
+   [
+    1185.9,
+    "I would argue that's worse for our society."
+   ],
+   [
+    1188.3,
+    "And the reason is,"
+   ],
+   [
+    1189.4,
+    "is because I think we need so many different people,"
+   ],
+   [
+    1192.3,
+    "not just people who don't care about the environment."
+   ],
+   [
+    1195.8,
+    "We need so many different people to really understand"
+   ],
+   [
+    1200.1,
+    "and how to harness this insane new tool in intelligence."
+   ],
+   [
+    1205.5,
+    "And I think one of the things that is challenging"
+   ],
+   [
+    1208.3,
+    "is when you look at biases of men versus women"
+   ],
+   [
+    1212.6,
+    "on wanting to do things like support the environment"
+   ],
+   [
+    1216.3,
+    "or across different socioeconomic or racial groups."
+   ],
+   [
+    1221,
+    "I think the danger of this kind of point of view"
+   ],
+   [
+    1227.5,
+    "of all AI usage is horrible for the environment"
+   ],
+   [
+    1231.2,
+    "will automatically exclude people"
+   ],
+   [
+    1233.6,
+    "who I think need to be in the room"
+   ],
+   [
+    1235.1,
+    "and saying, \"Hey, it matters that we're building data centers"
+   ],
+   [
+    1237.8,
+    "with clean energy versus not.\""
+   ],
+   [
+    1239.2,
+    "Or, \"Hey, it matters that we have regulation here"
+   ],
+   [
+    1241.8,
+    "to make sure that the local drag is not too extreme.\""
+   ],
+   [
+    1246,
+    "And I think that's what I really want people"
+   ],
+   [
+    1248,
+    "to take away from this episode is,"
+   ],
+   [
+    1250.2,
+    "no, you shouldn't feel guilty."
+   ],
+   [
+    1251.7,
+    "And if you care about the environment,"
+   ],
+   [
+    1253.6,
+    "I believe, and this is a little bit more opinion,"
+   ],
+   [
+    1255.6,
+    "that you should be tinkering and figuring out how to learn"
+   ],
+   [
+    1259,
+    "and really harness this because we need more feelers"
+   ],
+   [
+    1262,
+    "people who really care about the impact of this."
+   ],
+   [
+    1265.6,
+    "new technology to be involved in using it."
+   ],
+   [
+    1268.8,
+    "Yeah, 100%."
+   ],
+   [
+    1270.6,
+    "And I think that this will continue"
+   ],
+   [
+    1274.1,
+    "to be a dynamic question."
+   ],
+   [
+    1276.2,
+    "It is real as we think about how much potential there"
+   ],
+   [
+    1278.5,
+    "is to use AI across different industries"
+   ],
+   [
+    1280.3,
+    "and use it for more complex use cases."
+   ],
+   [
+    1282.2,
+    "The energy impact will absolutely continue to increase."
+   ],
+   [
+    1284.7,
+    "So I think it's all about how do we"
+   ],
+   [
+    1286.2,
+    "make sure that it's done in a responsible way?"
+   ],
+   [
+    1288.1,
+    "And the reality is that where these tools are being used"
+   ],
+   [
+    1291.6,
+    "super aggressively is in the big labs and in technology use"
+   ],
+   [
+    1294.4,
+    "cases where there's coding agents, hundreds of them"
+   ],
+   [
+    1297.6,
+    "working all day."
+   ],
+   [
+    1298.3,
+    "And so the average consumer, the impact"
+   ],
+   [
+    1301.4,
+    "is going to be so tiny and miniscule in comparison."
+   ],
+   [
+    1304.2,
+    "And we need more of those people."
+   ],
+   [
+    1305.7,
+    "To be using it, to be in the room."
+   ],
+   [
+    1307.8,
+    "I almost think of it as like--"
+   ],
+   [
+    1310.6,
+    "I was vegetarian for like six, seven years."
+   ],
+   [
+    1313.4,
+    "And I remember one time at dinner, my brother said,"
+   ],
+   [
+    1316.3,
+    "it doesn't matter."
+   ],
+   [
+    1317.2,
+    "Like what you're doing, it has--"
+   ],
+   [
+    1318.5,
+    "and it's like years in."
+   ],
+   [
+    1319.6,
+    "And he was like, you know it has no impact on the environment."
+   ],
+   [
+    1322.1,
+    "And his argument-- and it was a little simplistic"
+   ],
+   [
+    1325.6,
+    "of what he was saying, but he was rooted"
+   ],
+   [
+    1328.4,
+    "and he did some research and he wanted to prove this point."
+   ],
+   [
+    1332,
+    "And what he was trying to say was,"
+   ],
+   [
+    1335.4,
+    "your impact on not having that burger"
+   ],
+   [
+    1339,
+    "doesn't impact the meat industry and environment"
+   ],
+   [
+    1346.6,
+    "like you think it does."
+   ],
+   [
+    1347.6,
+    "And I think it's a way over simplification."
+   ],
+   [
+    1351.5,
+    "I really-- I don't think he really felt that."
+   ],
+   [
+    1354.4,
+    "I feel like he really just wanted to argue."
+   ],
+   [
+    1356.2,
+    "But I think the point that I want to make"
+   ],
+   [
+    1360.1,
+    "is if you care about the environment,"
+   ],
+   [
+    1363,
+    "we need you in the room."
+   ],
+   [
+    1364.1,
+    "We don't just want people to use AI that don't care"
+   ],
+   [
+    1367.4,
+    "about the environment."
+   ],
+   [
+    1368.7,
+    "And you personally using it, that effect is not--"
+   ],
+   [
+    1374.1,
+    "Yeah, it's minuscule."
+   ],
+   [
+    1375,
+    "It's minuscule."
+   ],
+   [
+    1375.8,
+    "And so therefore, to make impact on the environment"
+   ],
+   [
+    1379,
+    "and to drive this forward."
+   ],
+   [
+    1380.6,
+    "You need to know how to use it and how it works and how to talk the AI language and"
+   ],
+   [
+    1385.2,
+    "to connect and figure out where those drains are so we can use your passion to"
+   ],
+   [
+    1390.5,
+    "drive this"
+   ],
+   [
+    1391.2,
+    "forward because what it looks like in the next 10 years will evolve both in terms of"
+   ],
+   [
+    1396.6,
+    "the growth but also in how it's being built and how the infrastructure is being built."
+   ],
+   [
+    1400.9,
+    "And I just, I really want people to feel fired up and not guilty about using AI."
+   ],
+   [
+    1406.1,
+    "And I think a lot of people that respond to some of our content that say, \"Hey, I care"
+   ],
+   [
+    1413.1,
+    "about the environment."
+   ],
+   [
+    1414.1,
+    "I can't believe you're doing this.\""
+   ],
+   [
+    1415.9,
+    "I want to have that conversation."
+   ],
+   [
+    1418,
+    "We should be having the conversation and this episode was probably the hardest for"
+   ],
+   [
+    1423.7,
+    "us to"
+   ],
+   [
+    1424.1,
+    "do because it's so complicated."
+   ],
+   [
+    1426.5,
+    "If I asked you, \"How do I improve the environment and what is it doing?"
+   ],
+   [
+    1432.3,
+    "How bad is the environment right now?\""
+   ],
+   [
+    1433.8,
+    "There are so many different ways to think about it and to tap into that and I think"
+   ],
+   [
+    1440.1,
+    "the unsexy answer is it's complicated right now, your personal use, not that big"
+   ],
+   [
+    1447,
+    "globally,"
+   ],
+   [
+    1447.7,
+    "still not that big, but growing, but locally, it does matter and it does affect"
+   ],
+   [
+    1452,
+    "people."
+   ],
+   [
+    1452.4,
+    "I agree completely."
+   ],
+   [
+    1453.8,
+    "It'll be interesting to see how it all unfolds."
+   ],
+   [
+    1457.8,
+    "I think it's become a really hot topic in politics and I think, yeah, to your point,"
+   ],
+   [
+    1463.5,
+    "it's just important that people are informed and thoughtful about, I think, how"
+   ],
+   [
+    1467.9,
+    "you use"
+   ],
+   [
+    1468.3,
+    "these tools and as they do get more advanced, thinking through for different"
+   ],
+   [
+    1473.2,
+    "use cases,"
+   ],
+   [
+    1473.8,
+    "is it worth the cost, environmental impact, et cetera, to be having ongoing agents"
+   ],
+   [
+    1479.6,
+    "running"
+   ],
+   [
+    1480.1,
+    "on different things, making sure that it's used responsibly like any other technology"
+   ],
+   [
+    1483.6,
+    "or anything else that uses power."
+   ],
+   [
+    1487.8,
+    "But yeah, I think it was definitely a refreshing perspective for me going through"
+   ],
+   [
+    1491.4,
+    "the research"
+   ],
+   [
+    1492,
+    "process of figuring out, okay, in the grand scheme of things."
+   ],
+   [
+    1495.7,
+    "I think there's a lot more benefit to learning how to use these tools and use"
+   ],
+   [
+    1500,
+    "them in impactful"
+   ],
+   [
+    1500.9,
+    "ways and I feel much more reassured that the environmental impact on a personal"
+   ],
+   [
+    1505.3,
+    "level is"
+   ],
+   [
+    1505.7,
+    "not you know a super major concern at this point."
+   ],
+   [
+    1509.2,
+    "Yes, it's growing."
+   ],
+   [
+    1510.2,
+    "We should be thoughtful on how these systems are built and what we can do with"
+   ],
+   [
+    1514,
+    "this new"
+   ],
+   [
+    1514.4,
+    "information in this new kind of frontier of understanding like is done in the farmer's"
+   ],
+   [
+    1522.1,
+    "space where we're you know discovering these like really really exciting new"
+   ],
+   [
+    1527.5,
+    "innovations"
+   ],
+   [
+    1528.3,
+    "like is done in the math's math space or you know solving these new equations."
+   ],
+   [
+    1533.4,
+    "How do we do that for the environment and not have people who are really passionate"
+   ],
+   [
+    1539.3,
+    "about the environment not using this to make a new frontier?"
+   ],
+   [
+    1542.5,
+    "Totally yeah like there's such a big opportunity for the people who are really"
+   ],
+   [
+    1545.7,
+    "passionate and"
+   ],
+   [
+    1546.3,
+    "informed and deep in the environmental space to be thinking creatively about how"
+   ],
+   [
+    1550.8,
+    "to use"
+   ],
+   [
+    1551.1,
+    "these models to actually help improve energy efficiency, build out clean energy,"
+   ],
+   [
+    1557,
+    "etc."
+   ],
+   [
+    1557.3,
+    "We've seen very clearly that this technology is capable of helping advance"
+   ],
+   [
+    1560.8,
+    "scientific breakthroughs"
+   ],
+   [
+    1562,
+    "and so we need those people engaged in the conversation."
+   ],
+   [
+    1565.5,
+    "Totally and then down to the personal level, let's be creative on how we can"
+   ],
+   [
+    1569.4,
+    "better understand"
+   ],
+   [
+    1570.3,
+    "the environment to act on it."
+   ],
+   [
+    1573.7,
+    "I think that can look like people do these incredible visualizations and anyone can do"
+   ],
+   [
+    1580.5,
+    "it, you can go online, pull down data and visualize the environment impact as it"
+   ],
+   [
+    1586.2,
+    "relates"
+   ],
+   [
+    1586.7,
+    "to cars or trucks or you eating a hamburger or like under use AI to really understand"
+   ],
+   [
+    1594.5,
+    "how you are affecting the environment and what is affecting the environment the most"
+   ],
+   [
+    1599.4,
+    "in your day to day and try to decrease that like use AI to decrease your impact on the"
+   ],
+   [
+    1605.3,
+    "environment."
+   ],
+   [
+    1606.3,
+    "I think that would be an incredible,"
+   ],
+   [
+    1608.7,
+    "if we all did that, that would be an incredible."
+   ],
+   [
+    1610.6,
+    "impact coming out of it and we would have people who care about that in the"
+   ],
+   [
+    1615,
+    "space. Also for me personally with the environment I think I really struggled"
+   ],
+   [
+    1619.9,
+    "to push that forward because I feel like everything I do and everything I learned"
+   ],
+   [
+    1626.6,
+    "about the environment makes me more and more depressed and feel like I can't"
+   ],
+   [
+    1630.7,
+    "action that like passion. AI is a solve for that and so how do we use that new"
+   ],
+   [
+    1636.8,
+    "knowledge and understanding to say okay this is what I do now and this is what"
+   ],
+   [
+    1640.5,
+    "I can do right now to really change that. Totally agree. Yeah so there's this"
+   ],
+   [
+    1646.3,
+    "there's a cool website that a professor I was speaking at speaking with at"
+   ],
+   [
+    1650.6,
+    "Kennesaw State University in Georgia sent me that's developed by some folks"
+   ],
+   [
+    1653.8,
+    "at the University of Maine, and it's called What Uses More?"
+   ],
+   [
+    1658.7,
+    "What-uses-more.com. I'll include it in the show notes. It's super interesting because"
+   ],
+   [
+    1661.3,
+    "what it does"
+   ],
+   [
+    1661.7,
+    "is it lets you look across you know carbon equivalent or you know watt hours"
+   ],
+   [
+    1668.2,
+    "different energy units and then compare different tasks so like a hundred lines"
+   ],
+   [
+    1672.8,
+    "of AI code or watching one hour Netflix or scrolling TikTok for 30 minutes and"
+   ],
+   [
+    1678,
+    "comparing side-by-side the environmental impact and you can go in depth on like"
+   ],
+   [
+    1682.7,
+    "is it powered with solar or coal is that you know the data center in a warm or"
+   ],
+   [
+    1688.1,
+    "cold location like all these different dimensions and be able to compare side"
+   ],
+   [
+    1691.2,
+    "by side what is the actual environmental impact and so to your point looking at"
+   ],
+   [
+    1695.4,
+    "your own actual behavior day-to-day and looking at the numbers and being a"
+   ],
+   [
+    1699.8,
+    "little bit more data-driven and rational about okay what is my personal net"
+   ],
+   [
+    1705.5,
+    "impact on the environment today and like where the levers that are most worth"
+   ],
+   [
+    1708.2,
+    "and I think the cool thing is then okay what is your personal impact and then"
+   ],
+   [
+    1712.5,
+    "what levers do you have both on your personal impact and across the US"
+   ],
+   [
+    1718,
+    "globally you can look at the data of what has actually moved the needle on"
+   ],
+   [
+    1722.3,
+    "on regulation or like you can be."
+   ],
+   [
+    1725.6,
+    "so much more data driven on what you're passionate about in a space that I feel"
+   ],
+   [
+    1730.2,
+    "like a lot of times"
+   ],
+   [
+    1731.2,
+    "can what hits the news like everything else is kind of irrational claims or yeah, yeah,"
+   ],
+   [
+    1739.1,
+    "I love it."
+   ],
+   [
+    1740,
+    "Totally agreed. So interested to hear what folks think after looking at their own, you"
+   ],
+   [
+    1744.6,
+    "know,"
+   ],
+   [
+    1744.8,
+    "kind of personal behavior is where they're feeling inspired to change their AI usage,"
+   ],
+   [
+    1749,
+    "change the parts of their life, how they're thinking about this a little bit more"
+   ],
+   [
+    1752.2,
+    "informed"
+   ],
+   [
+    1752.5,
+    "perspective. Obviously, this is always evolving. There's new research coming out."
+   ],
+   [
+    1756.4,
+    "So we're curious"
+   ],
+   [
+    1757.2,
+    "to keep up with it. Very happy to continue engaging in conversation, but hopefully"
+   ],
+   [
+    1760.7,
+    "brings a little bit more, you know, clear information, helps dispel some of the myths"
+   ],
+   [
+    1768,
+    "that are flying around for folks. I know it did for us going through the process."
+   ],
+   [
+    1770.8,
+    "Yeah, I would totally echo that. I think this has been so fun. Thank you to Larry,"
+   ],
+   [
+    1777,
+    "haters in the comments that really like very separate. Larry and my mom love"
+   ],
+   [
+    1783,
+    "wanting to"
+   ],
+   [
+    1783.8,
+    "understand the impact. Haters in the comments love. Feedback is an absolute"
+   ],
+   [
+    1788.7,
+    "gift, especially"
+   ],
+   [
+    1789.7,
+    "when it's mean. But I think keep asking questions on what is top of mind for you"
+   ],
+   [
+    1796.9,
+    "because I think"
+   ],
+   [
+    1798.3,
+    "this has led to probably the hardest episode to build, but the one that I found"
+   ],
+   [
+    1803.8,
+    "most interesting"
+   ],
+   [
+    1804.9,
+    "and have a perspective now and I feel like I'm able to have really discussion on my"
+   ],
+   [
+    1811.5,
+    "impact, AI's"
+   ],
+   [
+    1812.4,
+    "impact more generally and the impact locally on AI. And I think that's what we"
+   ],
+   [
+    1817,
+    "need to do,"
+   ],
+   [
+    1817.6,
+    "especially as it relates to this space is how do we really route what we're doing in"
+   ],
+   [
+    1821.9,
+    "data now that"
+   ],
+   [
+    1822.6,
+    "we have a tool to actually help us do that really efficiently."
+   ],
+   [
+    1826.1,
+    "Love it."
+   ],
+   [
+    1827.1,
+    "Peace."
+   ],
+   [
+    1827.9,
+    "Catch you on the flip."
+   ]
+  ]
+ }
+}

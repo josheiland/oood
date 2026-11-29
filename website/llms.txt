@@ -1,0 +1,31 @@
+# Out of Our Depth
+
+> Out of Our Depth: AI for Normal People with Josh and Mary Eiland. A weekly video podcast on YouTube, Spotify and Apple Podcasts. Josh and Mary are newlyweds at Stanford Business School who learn AI out loud: they dig into the hot topics in AI, test tools like ChatGPT and Claude on camera, and explain what they learn in plain English for people with no tech background.
+
+Each episode page has the summary, chapters and full transcript as plain text.
+
+## Episodes
+
+- [015: How to Use ChatGPT & Claude to HACK Cyber Monday](https://outofourdepth.com/episodes/015-hack-cyber-monday-with-ai)
+- [014: How We Use ChatGPT, Claude & Instinct as Personal Assistants](https://outofourdepth.com/episodes/014-ai-personal-assistants)
+- [013: The Jensen Huang Scandal, Explained Simply](https://outofourdepth.com/episodes/013-jensen-huang-scandal)
+- [012: How Bad Is AI for the Environment?](https://outofourdepth.com/episodes/012-ai-environment)
+- [011: How to Use AI as a Student Without Getting Dumber](https://outofourdepth.com/episodes/011-ai-for-students)
+- [010: Claude Skills Tutorial: Teach AI Your Voice and Style](https://outofourdepth.com/episodes/010-claude-skills-tutorial)
+- [009: [BONUS EPISODE] The Art of Personalization: Teaching AI YOUR voice & style](https://outofourdepth.com/episodes/009-art-of-personalization-workshop)
+- [008: Will AI Take Our Jobs? What AGI Actually Means](https://outofourdepth.com/episodes/008-will-ai-take-our-jobs-agi)
+- [007: How to Learn AI Without Feeling Behind](https://outofourdepth.com/episodes/007-learn-ai-without-feeling-behind)
+- [006: AI Planned Our Wedding](https://outofourdepth.com/episodes/006-ai-planned-our-wedding)
+- [005: How to Make AI Actually Sound Like You](https://outofourdepth.com/episodes/005-make-ai-sound-like-you)
+- [004: ChatGPT as Our Running Coach: What We Had to Fix](https://outofourdepth.com/episodes/004-chatgpt-running-coach)
+- [003: What the Heck is an AI Agent?](https://outofourdepth.com/episodes/003-what-is-an-ai-agent)
+- [002: ChatGPT vs Claude vs Gemini: What's the Difference?](https://outofourdepth.com/episodes/002-chatgpt-vs-claude-vs-gemini)
+- [001: Claude/ChatGPT Skills, Projects & Connectors, Explained Simply](https://outofourdepth.com/episodes/001-skills-projects-connectors-explained)
+- [000: We Can’t Keep Up with AI Either (So We Started a Podcast!)](https://outofourdepth.com/episodes/000-we-cant-keep-up-with-ai-either)
+
+## More
+
+- [AI from 0 to 1 study guide](https://outofourdepth.com/guide): a free plain-English guide to 52 AI words, with 10 debate questions and a PDF version
+- [Builds](https://outofourdepth.com/builds): things the hosts built with AI, with prompts to copy
+- [YouTube](https://www.youtube.com/@OutOfOurDepthPod), [Spotify](https://open.spotify.com/show/5uqWe60E7Vi3MfQtJki7b1), [Apple Podcasts](https://podcasts.apple.com/us/podcast/out-of-our-depth/id6819080935)
+- Contact: hi@outofourdepth.com

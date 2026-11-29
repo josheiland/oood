@@ -1,0 +1,3376 @@
+{
+ "id": "rxethT04zMY",
+ "title": "What the Heck is an AI Agent?",
+ "lengthSeconds": 1956,
+ "description": "Everyone keeps talking about AI agents. We wanted to understand what actually makes something an agent, so naturally we explain it with eggs. Then we give the eggs a manager. Meet Big Egg.\n\nWe break down how agents work, what they can do for us, and why asking one to do everything at once usually goes badly. Mary gives Muse about five minutes to impress her, Instinct emails about her overdue Revolve returns, and Josh uses Dottie to find Mary a bike. We also get into Anthropic's vending-machine experiment and explain outcome-based pricing with a very hypothetical Planet Fitness.\n\nWhat's your favorite personal agent, and how do you like your eggs? Drop both in the comments or email hi@outofourdepth.com. These are equally important questions.\n\nChapters\n00:00 What actually is an AI agent?\n01:59 What goes into an agent\n03:21 How an agent works through a task\n04:17 Chatbots vs. automations vs. agents\n06:12 Meeting notes that turn into follow-ups\n07:24 How agentic is it?\n08:29 Mary's five-minute test\n09:52 What can Muse actually do?\n10:53 Instinct and the overdue returns\n12:17 Voice memos and emailing Mary's TA\n13:25 Dottie, Muse and Grokbot\n14:50 Finding Mary a bike\n16:08 Stop asking it to do everything\n17:41 Big Egg and the agent team\n19:13 Do you need all those agents?\n20:17 Our ultramarathon planning mistake\n21:18 Project Vend: the blue blazer\n22:35 Better tools, better guardrails\n23:40 How do agents make money?\n24:32 Paying for results\n25:44 Explain it with a gym\n27:58 Recap: what the heck is an agent?\n30:17 How do you like your eggs?\n31:55 Phone a friend: the runny boil\n\nOut of Our Depth: https://outofourdepth.com\nRun Your City: https://www.runyourcity.org\nAI@GSB: https://www.gsb.stanford.edu/experience/learning/applied-ai\n\nResearch notes\nProject Vend, including the blue-blazer story: https://www.anthropic.com/research/project-vend-1\nMore on agents, workflows and when a simpler setup is enough: https://www.anthropic.com/engineering/building-effective-agents\n\nOur personal-agent reviews reflect what we tried at the time. The Slack prices and gym pricing models are examples, not actual offers.\n\n#AI #Podcast #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/what-the-heck-is-an-ai-agent/id6819080935?i=1000793140209",
+ "spotify": null,
+ "transcript": {
+  "source": "01_EPISODES/E003-ai-agents/captions.srt",
+  "sha256": "28cd038eccfc7f44692bc3c2c94c6045d077481050e5414ae246c52ded7bbf7f",
+  "version": "R05, the published upload (E003 README: captions match R04/R05)",
+  "cues": [
+   [
+    0,
+    "I have a startup and it's all me and my 400 coworkers, but"
+   ],
+   [
+    3.7,
+    "they're all agents, like"
+   ],
+   [
+    10.2,
+    "I'm fired up 'cause today we're talking agents"
+   ],
+   [
+    14.6,
+    "and to be honest, I feel like this is one of the most"
+   ],
+   [
+    18.6,
+    "used words in the world of AI."
+   ],
+   [
+    22,
+    "I think in my mind, it is way over complicated"
+   ],
+   [
+    27.6,
+    "but then there's like kind of a reason that it's complicated."
+   ],
+   [
+    31.4,
+    "Let's get into it and I'm talking eggs."
+   ],
+   [
+    33.3,
+    "but at a super high level, you set a goal."
+   ],
+   [
+    35.2,
+    "You're like, I want eggs."
+   ],
+   [
+    37,
+    "And before when we were just talking chat bots,"
+   ],
+   [
+    39.4,
+    "you would just say, hey, where can I buy eggs?"
+   ],
+   [
+    41.5,
+    "And it would come back, it would give you a recommendation."
+   ],
+   [
+    43.5,
+    "Hey, go to Whole Foods if you want to spend so much money"
+   ],
+   [
+    45.6,
+    "or Costco if you want way too many."
+   ],
+   [
+    47.3,
+    "Anyway, it would go through things."
+   ],
+   [
+    49,
+    "It would give you details."
+   ],
+   [
+    50.3,
+    "And then it would say, go have fun, enjoy the sunshine."
+   ],
+   [
+    53.3,
+    "Agents on the other hand, they can act for you."
+   ],
+   [
+    55.5,
+    "So you give it a prompt similar to what you do"
+   ],
+   [
+    58.3,
+    "to any chat bot, but then it goes through"
+   ],
+   [
+    62.1,
+    "and it almost like asks sub-questions to itself."
+   ],
+   [
+    64.5,
+    "Okay, like what are you really asking for?"
+   ],
+   [
+    66.7,
+    "You like, what do you care about?"
+   ],
+   [
+    68.1,
+    "Money, distance, like is it in stock?"
+   ],
+   [
+    71.8,
+    "All these different things."
+   ],
+   [
+    72.7,
+    "They probably goes, you know, oh, I'm an agent."
+   ],
+   [
+    75.1,
+    "I can't go into a store."
+   ],
+   [
+    76.2,
+    "I need to look at delivery options."
+   ],
+   [
+    77.8,
+    "And it goes through all these things."
+   ],
+   [
+    79.2,
+    "And in theory, what it should have is flags to say, hey,"
+   ],
+   [
+    84,
+    "I'm about to use your credit card, is that okay?"
+   ],
+   [
+    86,
+    "Or hey, they, it looks like these farm range eggs"
+   ],
+   [
+    91.2,
+    "are a lot healthier for you."
+   ],
+   [
+    92.2,
+    "But I think you would rather expired eggs"
+   ],
+   [
+    94.7,
+    "should we give you that?"
+   ],
+   [
+    95.8,
+    "Like that's what it should be doing."
+   ],
+   [
+    97.7,
+    "And I think that's what's so cool about agents."
+   ],
+   [
+    99.7,
+    "Is it like, it goes from, hey, you're chatting,"
+   ],
+   [
+    102,
+    "you're getting advice and then you have to do it"
+   ],
+   [
+    104.2,
+    "to that same process, but it acts for you"
+   ],
+   [
+    107,
+    "and it starts to make some of those decisions"
+   ],
+   [
+    108.9,
+    "and assumptions for you."
+   ],
+   [
+    110.1,
+    "- Totally, yeah."
+   ],
+   [
+    110.9,
+    "And I think that's a kind of natural transition"
+   ],
+   [
+    112.9,
+    "into like, what are actually the different components"
+   ],
+   [
+    114.7,
+    "of an agent?"
+   ],
+   [
+    115.5,
+    "- Yeah."
+   ],
+   [
+    116.4,
+    "- Whether you're trying to build one or understand one."
+   ],
+   [
+    117.7,
+    "- Yeah, give me the pieces."
+   ],
+   [
+    119.3,
+    "- All right, so components of an agent."
+   ],
+   [
+    122.2,
+    "- Mm-hmm."
+   ],
+   [
+    123,
+    "- It's the model itself, it's the engine of the car."
+   ],
+   [
+    126.7,
+    "- Yeah."
+   ],
+   [
+    127.5,
+    "- Then it's goals, what are you trying to do?"
+   ],
+   [
+    129,
+    "You're trying to get eggs."
+   ],
+   [
+    131.5,
+    "Context, who are you?"
+   ],
+   [
+    133,
+    "Joshua Hunter Eiland."
+   ],
+   [
+    136.3,
+    "[unclear]"
+   ],
+   [
+    139.5,
+    "You're married to the love of your life."
+   ],
+   [
+    141.2,
+    "You're living your best life."
+   ],
+   [
+    142.4,
+    "You just started podcasts, yada, yada."
+   ],
+   [
+    144.3,
+    "Some made it helpful for eggs, some not."
+   ],
+   [
+    146.1,
+    "The model knows you."
+   ],
+   [
+    148.1,
+    "Then you have tools."
+   ],
+   [
+    149.7,
+    "What is the model able to access?"
+   ],
+   [
+    152.5,
+    "Your Instacart or your DoorDash,"
+   ],
+   [
+    155.2,
+    "whatever, your online delivery."
+   ],
+   [
+    157.4,
+    "And then permissions,"
+   ],
+   [
+    159.1,
+    "which kind of intersects with context and goals,"
+   ],
+   [
+    161.7,
+    "but basically says, okay,"
+   ],
+   [
+    164.3,
+    "either does or doesn't give permission to complete purchases"
+   ],
+   [
+    168.4,
+    "or to make certain assumptions when you're going through"
+   ],
+   [
+    171.9,
+    "which type of eggs to get."
+   ],
+   [
+    173.1,
+    "Oh, he told me I was good with $13 eggs."
+   ],
+   [
+    176.5,
+    "Actually, I'm getting at 15."
+   ],
+   [
+    177.7,
+    "I do or don't have to ask him about the $2 change."
+   ],
+   [
+    180.9,
+    "It's where's the kind of flexibility in the assumptions."
+   ],
+   [
+    184.3,
+    "- Yeah, exactly."
+   ],
+   [
+    186.5,
+    "- Yeah, and I think it's kind of like a combination"
+   ],
+   [
+    188.4,
+    "of what you tell it that it can do,"
+   ],
+   [
+    190.7,
+    "and then like from a technical standpoint,"
+   ],
+   [
+    192.5,
+    "what it can actually do."
+   ],
+   [
+    193.8,
+    "'Cause whether I tell it to make a purchase or not,"
+   ],
+   [
+    196.1,
+    "like if it can, if it has access"
+   ],
+   [
+    198.7,
+    "to my credit card information, like it might make one, right"
+   ],
+   [
+    201.7,
+    "So those are the different kind of components of the agent."
+   ],
+   [
+    204.4,
+    "And then there's also just the process"
+   ],
+   [
+    205.9,
+    "that the agent follows,"
+   ],
+   [
+    206.9,
+    "which we typically talk about in kind of a loop, right?"
+   ],
+   [
+    209.3,
+    "Where it gets some sort of input from the user."
+   ],
+   [
+    211.9,
+    "And then like you described,"
+   ],
+   [
+    213.1,
+    "it's kind of going through an iterative thought process"
+   ],
+   [
+    214.9,
+    "on, okay, let me actually evaluate what this means."
+   ],
+   [
+    217,
+    "Let me break down this goal"
+   ],
+   [
+    218.3,
+    "and interpret it into what steps do I now need to take"
+   ],
+   [
+    220.8,
+    "to go and approach that goal."
+   ],
+   [
+    221.8,
+    "So in this case, if it's buy me the cheapest dozen eggs"
+   ],
+   [
+    225.3,
+    "within that can be delivered within 20, 30 minutes,"
+   ],
+   [
+    228.8,
+    "then it's, okay, let me figure out"
+   ],
+   [
+    230.5,
+    "what universe of sources I need to consult here."
+   ],
+   [
+    233,
+    "Do I need to look at Kroger and Instacart"
+   ],
+   [
+    237.1,
+    "or what are the different places"
+   ],
+   [
+    238.6,
+    "that I can reasonably get eggs from?"
+   ],
+   [
+    241.3,
+    "Let me check the different prices, et cetera."
+   ],
+   [
+    243,
+    "So it's going to go through those sequence of steps."
+   ],
+   [
+    245.5,
+    "And then at some point it has to decide like,"
+   ],
+   [
+    247.2,
+    "what's good enough?"
+   ],
+   [
+    248.4,
+    "When do I stop the process?"
+   ],
+   [
+    250.4,
+    "And so both, when do I stop?"
+   ],
+   [
+    253.1,
+    "And when, if at all, should I flag to the person?"
+   ],
+   [
+    257.1,
+    "- And so yeah, maybe we can talk a little bit about like,"
+   ],
+   [
+    259,
+    "what are some use cases besides buying eggs"
+   ],
+   [
+    261.2,
+    "that someone might wanna use an agent for"
+   ],
+   [
+    263.2,
+    "that you've used it for?"
+   ],
+   [
+    264.8,
+    "- Yeah, and I think it's helpful."
+   ],
+   [
+    268.2,
+    "I'll give some examples, but call me out."
+   ],
+   [
+    269.9,
+    "I think where I, it's murky, where it gets confusing."
+   ],
+   [
+    275.4,
+    "So what we just said is basically an agent just acts."
+   ],
+   [
+    277.9,
+    "And the way I think of it is chatbot chats with you,"
+   ],
+   [
+    281.7,
+    "gives your responses, agent acts on your behalf,"
+   ],
+   [
+    284.9,
+    "but it's kind of a sliding scale."
+   ],
+   [
+    286.7,
+    "Like to have chatbot, you have agent and in the middle"
+   ],
+   [
+    291.7,
+    "you kind of have this like automation"
+   ],
+   [
+    293.3,
+    "and maybe it's not in the middle,"
+   ],
+   [
+    294.5,
+    "but automation is basically I, if we use the egg example,"
+   ],
+   [
+    299.4,
+    "chatbot is, hey, ChatGPT,"
+   ],
+   [
+    303.1,
+    "where can I get the cheapest dozen eggs"
+   ],
+   [
+    304.6,
+    "within 20 mile radius?"
+   ],
+   [
+    306.2,
+    "The automation version of that is me literally going"
+   ],
+   [
+    309.7,
+    "through all the steps we just said"
+   ],
+   [
+    311,
+    "in giving it all the steps."
+   ],
+   [
+    314,
+    "So it just goes, do, do, do."
+   ],
+   [
+    315.7,
+    "It says, I say, hey, go to Kroger website, do this."
+   ],
+   [
+    320.9,
+    "Here's my address."
+   ],
+   [
+    321.7,
+    "Like I'm basically like setting out the steps"
+   ],
+   [
+    324.9,
+    "in the automation pieces, it's doing it, but I set it up."
+   ],
+   [
+    328.9,
+    "Then agent is it's doing those steps,"
+   ],
+   [
+    332.3,
+    "but I'm not giving it every single step."
+   ],
+   [
+    334.3,
+    "It's acting within ambiguity."
+   ],
+   [
+    336.3,
+    "Hey, like, you know, she said she wants the cheapest dozen."
+   ],
+   [
+    339.9,
+    "Costco has cheaper."
+   ],
+   [
+    341.3,
+    "I know that she likes healthier options."
+   ],
+   [
+    344.8,
+    "We have egg whites are like, are we interested?"
+   ],
+   [
+    347.6,
+    "She usually loves those like kind of that,"
+   ],
+   [
+    350.2,
+    "that context that we're bringing in."
+   ],
+   [
+    352.4,
+    "And I think that's what's so interesting."
+   ],
+   [
+    353.9,
+    "So, so I'll give examples,"
+   ],
+   [
+    357,
+    "but I am not great at bucketing them"
+   ],
+   [
+    362.1,
+    "because I think it can cross over."
+   ],
+   [
+    365.2,
+    "And I think for before preparing for this episode,"
+   ],
+   [
+    369.2,
+    "I was like, how do you,"
+   ],
+   [
+    370.9,
+    "like I couldn't really separate them."
+   ],
+   [
+    372.8,
+    "And what I realized when we were talking through"
+   ],
+   [
+    375,
+    "is you they're not always like sometimes I'm having,"
+   ],
+   [
+    379.2,
+    "I'm going back and forth and saying, hey,"
+   ],
+   [
+    381.3,
+    "what was the summary of the board meeting?"
+   ],
+   [
+    383.5,
+    "We just had a board meeting for a nonprofit."
+   ],
+   [
+    385.6,
+    "What is the summary? That's just me chatting."
+   ],
+   [
+    387.3,
+    "And it's pulling from my Granola transcript,"
+   ],
+   [
+    390.6,
+    "which is just recording the meeting"
+   ],
+   [
+    392.6,
+    "and summarizing the meeting."
+   ],
+   [
+    395.4,
+    "But then I say, okay, use that summary"
+   ],
+   [
+    397.3,
+    "and forward on to Josh on Slack"
+   ],
+   [
+    400.9,
+    "and outline the takeaways and the updates"
+   ],
+   [
+    403.6,
+    "and book a calendar hold for the next time"
+   ],
+   [
+    406.2,
+    "that we need to have a board meeting."
+   ],
+   [
+    408.5,
+    "And that then maybe flags to me,"
+   ],
+   [
+    411.8,
+    "wait, in the board meeting,"
+   ],
+   [
+    413.3,
+    "we are saying this was confidential, da, da, da."
+   ],
+   [
+    416.4,
+    "Are you sure? It's okay. I send it with Josh."
+   ],
+   [
+    418.6,
+    "That's like it thinking through the steps and saying flag."
+   ],
+   [
+    422,
+    "It's not just like feeding me back information"
+   ],
+   [
+    425.3,
+    "after I asked it a question and then it's doing that."
+   ],
+   [
+    427.6,
+    "I think like things like that are so valuable"
+   ],
+   [
+    429.6,
+    "and so helpful in just speeding up."
+   ],
+   [
+    432.1,
+    "You weren't in the meeting, I was in the meeting."
+   ],
+   [
+    433.8,
+    "We just kind of need something in our Slack"
+   ],
+   [
+    435.9,
+    "to remind us our follow-ups."
+   ],
+   [
+    437,
+    "And ideally we have a summary to ever"
+   ],
+   [
+    439.4,
+    "in an board meeting account or hold for next."
+   ],
+   [
+    441.2,
+    "It just like speeds it up dramatically."
+   ],
+   [
+    443.2,
+    "That's a good agentic use case."
+   ],
+   [
+    444.6,
+    "- Totally, and I think to your point,"
+   ],
+   [
+    446.7,
+    "it's really hard to make this a binary thing"
+   ],
+   [
+    448.8,
+    "of like is it or is it not agentic"
+   ],
+   [
+    450.6,
+    "because it's really a spectrum, right?"
+   ],
+   [
+    452.2,
+    "Even the example where you say,"
+   ],
+   [
+    453.1,
+    "\"Hey, find me the cheapest eggs.\""
+   ],
+   [
+    454.9,
+    "Even if it's not buying the eggs for you,"
+   ],
+   [
+    456.4,
+    "the fact that it is making decisions about"
+   ],
+   [
+    458.6,
+    "where am I gonna search for eggs?"
+   ],
+   [
+    461.2,
+    "When am I gonna stop?"
+   ],
+   [
+    462.4,
+    "Like the less, I would say when you give higher level queries"
+   ],
+   [
+    466.7,
+    "and it's having to decide what tools do I use?"
+   ],
+   [
+    468.7,
+    "How do I research this? - Queries, by queries,"
+   ],
+   [
+    470.1,
+    "you just mean-- - Questions or requests."
+   ],
+   [
+    473.1,
+    "- Yeah, like to me that's already agentic."
+   ],
+   [
+    475.4,
+    "The fact that it's having to go and decide."
+   ],
+   [
+    477.1,
+    "- [unclear]"
+   ],
+   [
+    477.9,
+    "- Yeah, and it's using tools."
+   ],
+   [
+    479.4,
+    "A web research tool might be using"
+   ],
+   [
+    482.4,
+    "some other price comparison tool"
+   ],
+   [
+    484.9,
+    "to evaluate different options."
+   ],
+   [
+    486.8,
+    "Like there's already some degree of agentic properties there."
+   ],
+   [
+    491.1,
+    "I think like when people think"
+   ],
+   [
+    492.5,
+    "of what is truly an agent now,"
+   ],
+   [
+    493.9,
+    "it's something that is able to be a little bit more proactive"
+   ],
+   [
+    497.5,
+    "or longer running where instead of you just sending it a task"
+   ],
+   [
+    503.2,
+    "and it coming back and being a back and forth,"
+   ],
+   [
+    504.8,
+    "it can go and handle more series of steps,"
+   ],
+   [
+    507.7,
+    "but it's really a spectrum."
+   ],
+   [
+    509.2,
+    "Anyways, let's get into personal agents."
+   ],
+   [
+    514.4,
+    "I love this."
+   ],
+   [
+    515.8,
+    "I love this."
+   ],
+   [
+    516.6,
+    "I downloaded Instinct in Muse."
+   ],
+   [
+    519.7,
+    "Instinct right now is just invitation only."
+   ],
+   [
+    522.2,
+    "So I don't know how the heck you got it,"
+   ],
+   [
+    523.9,
+    "but then you send it to me."
+   ],
+   [
+    525.2,
+    "Some people love Muse."
+   ],
+   [
+    526.5,
+    "I think it's so silly."
+   ],
+   [
+    529.2,
+    "So I think Muse is absolutely dumb."
+   ],
+   [
+    531.5,
+    "I think it is so useless."
+   ],
+   [
+    533.7,
+    "To be fair, I give tools like maybe five minutes"
+   ],
+   [
+    540.2,
+    "before I'm like, you better show me something good."
+   ],
+   [
+    542.8,
+    "I'm on the edge of, I'm, you're pissing me off."
+   ],
+   [
+    545.6,
+    "And so I maybe gave Muse like..."
+   ],
+   [
+    548.1,
+    "- You're a harsh critic."
+   ],
+   [
+    549.5,
+    "- Well, I'm just like, there's too many tools in this world."
+   ],
+   [
+    552.2,
+    "And like, what if I die tomorrow"
+   ],
+   [
+    554.5,
+    "and all I'm trying to do is get Muse to work?"
+   ],
+   [
+    556.2,
+    "Like I'm so uninterested,"
+   ],
+   [
+    557.6,
+    "but I will say it was kind of fun."
+   ],
+   [
+    559.4,
+    "So I called Muse, which is the personal agent that..."
+   ],
+   [
+    565.4,
+    "That, let me, Meta, yeah."
+   ],
+   [
+    567.3,
+    "Meta, which is Zuck, creative."
+   ],
+   [
+    571.5,
+    "It's a cute little emoji."
+   ],
+   [
+    572.6,
+    "It's really funny."
+   ],
+   [
+    573.4,
+    "All these personal agents are like supposed to be so cute."
+   ],
+   [
+    576.4,
+    "And the whole thing is like,"
+   ],
+   [
+    578,
+    "we will trust it so much more if it's cute."
+   ],
+   [
+    581,
+    "And this guy is cute."
+   ],
+   [
+    582.7,
+    "And I named it Bug."
+   ],
+   [
+    583.7,
+    "I call everyone Bug."
+   ],
+   [
+    585.1,
+    "So I named it Bug."
+   ],
+   [
+    586.6,
+    "And I said, I'm like, we can talk it back and forth."
+   ],
+   [
+    590.6,
+    "I'd like to call you Bug."
+   ],
+   [
+    592.2,
+    "hey, can you look on the Run Your City,"
+   ],
+   [
+    596,
+    "the nonprofit we leads social medias?"
+   ],
+   [
+    598.4,
+    "'Cause I heard it was differentially good"
+   ],
+   [
+    600.3,
+    "in kind of that ecosystem."
+   ],
+   [
+    602.8,
+    "And like, if I have post, can you post?"
+   ],
+   [
+    607.5,
+    "Can you comment in my wording?"
+   ],
+   [
+    608.9,
+    "I can't do any of that."
+   ],
+   [
+    610.7,
+    "And I was kind of like, now you're pissing me off."
+   ],
+   [
+    612.5,
+    "Like, what can you do?"
+   ],
+   [
+    614,
+    "And it's like, you know, it's just like,"
+   ],
+   [
+    617.9,
+    "I was just telling it's less helpful."
+   ],
+   [
+    620,
+    "And it was like, I can like draft messages for you"
+   ],
+   [
+    625.9,
+    "to send on your socials."
+   ],
+   [
+    627.9,
+    "And maybe it's just my socials."
+   ],
+   [
+    629.1,
+    "They have my emails and stuff covered by Instinct."
+   ],
+   [
+    631.9,
+    "But I was just getting pissed off."
+   ],
+   [
+    633.1,
+    "And it was sending me like such long responses"
+   ],
+   [
+    635.9,
+    "and I'm dyslexic, so that made me even more mad."
+   ],
+   [
+    640.5,
+    "Anyways, I'm over it."
+   ],
+   [
+    642.8,
+    "I'm anti-Muse."
+   ],
+   [
+    644.2,
+    "If someone loves it, let me know."
+   ],
+   [
+    647,
+    "But I didn't try it out that much more"
+   ],
+   [
+    649.2,
+    "because when I downloaded Instinct, I fell in love."
+   ],
+   [
+    653.2,
+    "but Instinct is just on my phone."
+   ],
+   [
+    655.1,
+    "It's like I'm texting it and it's not cute."
+   ],
+   [
+    657.8,
+    "And part of me is like, that's kinda nice."
+   ],
+   [
+    660.5,
+    "Like, don't act like you're a teddy bear"
+   ],
+   [
+    663.6,
+    "'cause you know I love cute things."
+   ],
+   [
+    665.2,
+    "Like, it just feels like it's cute."
+   ],
+   [
+    667.4,
+    "Like, how are they gonna build a viable business model here?"
+   ],
+   [
+    669.8,
+    "Are they gonna, at some point,"
+   ],
+   [
+    670.8,
+    "once they get everybody hooked, start charging a bunch or--"
+   ],
+   [
+    672.4,
+    "- Wait, okay, I wanna go down the strap hole,"
+   ],
+   [
+    674.3,
+    "but really quickly before we do, and don't let us,"
+   ],
+   [
+    677,
+    "I have a lot of thoughts 'cause I've been noodling on this."
+   ],
+   [
+    679.2,
+    "So don't let us lose this point, but really quickly"
+   ],
+   [
+    681.2,
+    "just to give a high level of how Instinct works."
+   ],
+   [
+    684.2,
+    "You text it, you go back and forth,"
+   ],
+   [
+    686.4,
+    "and it can kinda do a lot."
+   ],
+   [
+    687.8,
+    "I'm a little bit light on my privacy constraints,"
+   ],
+   [
+    690.4,
+    "so I'm like, Instinct, do your thing."
+   ],
+   [
+    692.7,
+    "And then I was like, oh shoot,"
+   ],
+   [
+    694,
+    "I passed the deadline for my Revolve returns."
+   ],
+   [
+    696.9,
+    "And I was like, can you outline my Revolve returns?"
+   ],
+   [
+    700,
+    "I wanna return some of the dresses"
+   ],
+   [
+    702,
+    "I didn't use for my honeymoon."
+   ],
+   [
+    703.8,
+    "And she, and she, 'cause she's doing so well,"
+   ],
+   [
+    706.7,
+    "she has to be a she, Muse is a he for sure,"
+   ],
+   [
+    710.2,
+    "was like pulling it up, and then it goes,"
+   ],
+   [
+    712.8,
+    "your return window is closed."
+   ],
+   [
+    715,
+    "Do you want me to send an email"
+   ],
+   [
+    716.9,
+    "and see if it's possible to extend it?"
+   ],
+   [
+    719,
+    "And I said, absolutely Instinct."
+   ],
+   [
+    720.6,
+    "And I loved that it, I asked her something,"
+   ],
+   [
+    723.2,
+    "it found something and proposed like something else"
+   ],
+   [
+    726,
+    "that I didn't even do."
+   ],
+   [
+    727.3,
+    "- And proposed an action that I could do on your behalf."
+   ],
+   [
+    729.4,
+    "- Yes. - Take the load off of you."
+   ],
+   [
+    730.3,
+    "- So it's going there, it sends the email,"
+   ],
+   [
+    732.5,
+    "and then it says, all right, I send it,"
+   ],
+   [
+    735.4,
+    "and I will keep you updated on the response."
+   ],
+   [
+    737.6,
+    "And I just, I think there's some other instances where,"
+   ],
+   [
+    741.5,
+    "hey, flag, you have an assignment due"
+   ],
+   [
+    744,
+    "and you haven't done it yet."
+   ],
+   [
+    745.5,
+    "And I asked it, hey, can you send me voice memos"
+   ],
+   [
+    748.9,
+    "because I started asking it to do a lot of things"
+   ],
+   [
+    751,
+    "and like, and then it then started responding"
+   ],
+   [
+    755.5,
+    "in voice memos, so I didn't have to read it."
+   ],
+   [
+    757.4,
+    "And the other little small thing that I love,"
+   ],
+   [
+    759.5,
+    "and used it a little bit, but I love how it used"
+   ],
+   [
+    761.9,
+    "all these emojis."
+   ],
+   [
+    762.7,
+    "Like I'll say, what's his phone number in his email,"
+   ],
+   [
+    764.9,
+    "and he'll send me like a little magnifying glass."
+   ],
+   [
+    767.9,
+    "Like, ooh, I just eat that up."
+   ],
+   [
+    769.5,
+    "So Instinct, I'm a huge fan."
+   ],
+   [
+    771.3,
+    "I really think it's so powerful."
+   ],
+   [
+    774.7,
+    "I said, hey, I got an interview."
+   ],
+   [
+    777,
+    "Can you find my TA for this class later"
+   ],
+   [
+    779.8,
+    "and send him an email saying, I got an interview,"
+   ],
+   [
+    782.3,
+    "so I'll have to leave 15 minutes early,"
+   ],
+   [
+    784,
+    "but I'm really excited."
+   ],
+   [
+    785.7,
+    "And I just sent the class and even say the TA."
+   ],
+   [
+    788.3,
+    "Found him, found your TA."
+   ],
+   [
+    790.4,
+    "This is the draft I'm about to send."
+   ],
+   [
+    793.3,
+    "I said the interview's at six."
+   ],
+   [
+    795.3,
+    "Instinct said, I put 5.45 in the email"
+   ],
+   [
+    797.9,
+    "based off the time you have to leave."
+   ],
+   [
+    799.1,
+    "Like, that is just, that's magical."
+   ],
+   [
+    801.5,
+    "I love it, I love it, I love it."
+   ],
+   [
+    803.7,
+    "I think it's brilliant."
+   ],
+   [
+    805,
+    "It's definitely been like the buzzword"
+   ],
+   [
+    806.4,
+    "or the last couple of weeks,"
+   ],
+   [
+    807.3,
+    "especially OpenAI just released their personal agent,"
+   ],
+   [
+    810,
+    "which is Dots, so my Dottie."
+   ],
+   [
+    811.8,
+    "I think I use pretty similarly to your Instinct."
+   ],
+   [
+    814.4,
+    "- But you have Dottie and Instinct."
+   ],
+   [
+    816.1,
+    "Muse right now, I hate, did you try Muse?"
+   ],
+   [
+    818.4,
+    "- I tried Muse a little bit."
+   ],
+   [
+    820.3,
+    "- It's despicable."
+   ],
+   [
+    821.2,
+    "- I tried Grokbot too."
+   ],
+   [
+    823,
+    "- Can you rank them?"
+   ],
+   [
+    824.6,
+    "- I mean, I didn't go as deep in Muse and Grokbot."
+   ],
+   [
+    829,
+    "I started hitting the usage limits at Grokbot really early."
+   ],
+   [
+    832.6,
+    "I tried it like the first weekend was out"
+   ],
+   [
+    834.2,
+    "so they may have increased it or whatever since then."
+   ],
+   [
+    837.3,
+    "- Would you put Grok Bot [unclear] Muse?"
+   ],
+   [
+    839.7,
+    "- Based on my experience, I probably would,"
+   ],
+   [
+    841.7,
+    "but it's so interesting"
+   ],
+   [
+    842.6,
+    "'cause some people love Grokbots and people love Muse."
+   ],
+   [
+    844.9,
+    "I feel like honestly, for me,"
+   ],
+   [
+    847.1,
+    "the capabilities of them all are relatively similar,"
+   ],
+   [
+    849.6,
+    "at least from my experience."
+   ],
+   [
+    850.5,
+    "I think it's really just whichever one"
+   ],
+   [
+    852,
+    "you can get working for you,"
+   ],
+   [
+    854.2,
+    "then it's just so much more delightful to use that one,"
+   ],
+   [
+    857,
+    "that's gonna get these right."
+   ],
+   [
+    859,
+    "- It's so delightful."
+   ],
+   [
+    859.8,
+    "- So like for me,"
+   ],
+   [
+    860.9,
+    "it's nice that it's integrated into OpenAI and connected"
+   ],
+   [
+    863.9,
+    "'cause it has like Dottie knows about me"
+   ],
+   [
+    867.2,
+    "because Dottie's able to pull from other contexts"
+   ],
+   [
+    869.9,
+    "that already exist on me"
+   ],
+   [
+    871.4,
+    "I would say it's more similar"
+   ],
+   [
+    872.2,
+    "to a Grok Bot or Muse than Instinct"
+   ],
+   [
+    873.7,
+    "in the sense that you go in,"
+   ],
+   [
+    875.1,
+    "you choose your cute little--"
+   ],
+   [
+    876.8,
+    "- Avatar character."
+   ],
+   [
+    877.6,
+    "- Yeah, animated character, you give it a name,"
+   ],
+   [
+    880.3,
+    "you kind of go back and forth and tell it what you want."
+   ],
+   [
+    882.6,
+    "And then Instinct is the same way we're at,"
+   ],
+   [
+    884.8,
+    "once you're configuring it,"
+   ],
+   [
+    885.7,
+    "you give it access to whatever tools,"
+   ],
+   [
+    887.7,
+    "you can give it account logins and that kind of thing."
+   ],
+   [
+    890.5,
+    "So we were actually looking,"
+   ],
+   [
+    891.6,
+    "I was using Dottie to help us look for a bike for you"
+   ],
+   [
+    894.2,
+    "the other day. - Dottie?"
+   ],
+   [
+    895.4,
+    "- And I told Dottie, “Hey, Mary’s this tall.”"
+   ],
+   [
+    898.7,
+    "- And it got me a bike."
+   ],
+   [
+    899.6,
+    "- And she wants a tri-bike,"
+   ],
+   [
+    901.2,
+    "something used within this price range"
+   ],
+   [
+    903.3,
+    "and it went on Craigslist, went on Facebook Marketplace."
+   ],
+   [
+    905.8,
+    "I didn't tell it, it just--"
+   ],
+   [
+    906.6,
+    "- I didn't realize it was Dottie."
+   ],
+   [
+    908,
+    "- Yeah, and Dottie came back with a couple options"
+   ],
+   [
+    910.8,
+    "and said, here's kind of the trade-offs."
+   ],
+   [
+    912.2,
+    "And then I told it, okay, go ahead and buy it,"
+   ],
+   [
+    914.5,
+    "which is like a big purchase. - It bought it."
+   ],
+   [
+    917.6,
+    "- And it had to do some kind of verification"
+   ],
+   [
+    920.1,
+    "to sign into Facebook Marketplace or whatever,"
+   ],
+   [
+    921.7,
+    "but it would ask me for that and then we would log in"
+   ],
+   [
+    924.1,
+    "and it would now have that access going forward."
+   ],
+   [
+    926.2,
+    "And then I think I--"
+   ],
+   [
+    927.1,
+    "- So it had your credit card information?"
+   ],
+   [
+    928.6,
+    "- I ended up, I didn't give it the credit card information,"
+   ],
+   [
+    930.6,
+    "but it kind of went through and added it to the cart"
+   ],
+   [
+    933.1,
+    "and got me through to the final stage"
+   ],
+   [
+    935.1,
+    "where then I could spot check it and put in the--"
+   ],
+   [
+    937.4,
+    "If it was a smaller purchase,"
+   ],
+   [
+    938.4,
+    "I would have maybe given it the full info"
+   ],
+   [
+    941.8,
+    "to go and buy it too."
+   ],
+   [
+    942.8,
+    "But in this one, I wanted to give it an eye over myself."
+   ],
+   [
+    947.7,
+    "But yeah, it was, and I think part of it was because"
+   ],
+   [
+    950.6,
+    "it actually knew from my past chats,"
+   ],
+   [
+    952.6,
+    "kind of like your background and like,"
+   ],
+   [
+    955.6,
+    "it was able to pick out a bike."
+   ],
+   [
+    956.7,
+    "I had to give it your height, but beyond that,"
+   ],
+   [
+    959,
+    "I think it did a really good job of picking out options."
+   ],
+   [
+    961.7,
+    "And so to me, that's why I think using a tool"
+   ],
+   [
+    964.7,
+    "within an interface where you already do a lot of your work,"
+   ],
+   [
+    967.8,
+    "it's also just nice for me."
+   ],
+   [
+    969,
+    "I think in an idea world,"
+   ],
+   [
+    972.6,
+    "like the goal of where we want to get with agents"
+   ],
+   [
+    975.9,
+    "is it can own a process end to end."
+   ],
+   [
+    978.2,
+    "Right now, in my opinion,"
+   ],
+   [
+    980.7,
+    "it is really good at some subset of tasks"
+   ],
+   [
+    984.3,
+    "at a not consistent degree"
+   ],
+   [
+    988.3,
+    "So as specific as you can be in the ask"
+   ],
+   [
+    990.5,
+    "and as you can like kind of make the ask very low"
+   ],
+   [
+    994,
+    "and then you could have an agent spin up agents and say,"
+   ],
+   [
+    997.2,
+    "all right, each one of you little agents,"
+   ],
+   [
+    999.1,
+    "you cute little agents, go run on your small little task"
+   ],
+   [
+    1001.9,
+    "and ideally then you get less of it wrong."
+   ],
+   [
+    1004.9,
+    "But I think we're not quite there at the like end to end"
+   ],
+   [
+    1008.9,
+    "context, a huge limitation, accuracy,"
+   ],
+   [
+    1012.8,
+    "and then it's definitely overused to sell"
+   ],
+   [
+    1016.7,
+    "and become competitive, people eat that up."
+   ],
+   [
+    1018.9,
+    "- Yeah, it's definitely a big buzzword"
+   ],
+   [
+    1020.6,
+    "that I feel like can mean a million different things."
+   ],
+   [
+    1022.6,
+    "And yeah, I think like to your point,"
+   ],
+   [
+    1025.2,
+    "there's so many different limitations"
+   ],
+   [
+    1027.6,
+    "and especially where we see them often failing"
+   ],
+   [
+    1029.7,
+    "is when you give it such a massive horizon,"
+   ],
+   [
+    1031.6,
+    "like go and do this huge task."
+   ],
+   [
+    1034.4,
+    "- Which I'll do 'cause I have ADHD, I'll do it to you,"
+   ],
+   [
+    1036.7,
+    "I'll say, hey, can you do this and this and this"
+   ],
+   [
+    1038.5,
+    "and this and this."
+   ],
+   [
+    1039.3,
+    "And then it does half of one, I forget the others"
+   ],
+   [
+    1042.3,
+    "and it just gets lost in the plot."
+   ],
+   [
+    1044.1,
+    "And I think what I've learned,"
+   ],
+   [
+    1047.3,
+    "similar to what I've learned with you,"
+   ],
+   [
+    1049.5,
+    "is maybe I should organize my thoughts"
+   ],
+   [
+    1051.8,
+    "and not dump at the same time."
+   ],
+   [
+    1054.4,
+    "And then I'm able to check and kind of be that moderator"
+   ],
+   [
+    1058.3,
+    "that right now the technology is just not able"
+   ],
+   [
+    1060.3,
+    "to handle complexity."
+   ],
+   [
+    1061.6,
+    "- Yeah, and like you were saying earlier,"
+   ],
+   [
+    1062.8,
+    "I think people have started to experiment"
+   ],
+   [
+    1064.2,
+    "with different structures of how do you break up these tasks"
+   ],
+   [
+    1067.2,
+    "and their sub components in different ways."
+   ],
+   [
+    1068.5,
+    "So there's the whole concept of like sub agents, right?"
+   ],
+   [
+    1071,
+    "Where I might have almost like a manager agent"
+   ],
+   [
+    1073.5,
+    "that then underneath it has different."
+   ],
+   [
+    1075.4,
+    "So if I'm doing a research project,"
+   ],
+   [
+    1077,
+    "I might have one manager agent and then different--"
+   ],
+   [
+    1080.5,
+    "- Like how would you do that for eggs?"
+   ],
+   [
+    1082.1,
+    "If we just blew up the eggs."
+   ],
+   [
+    1083.6,
+    "- Yeah, so like we could have the egg,"
+   ],
+   [
+    1087.7,
+    "I don't know what we want to call it, the egg manager."
+   ],
+   [
+    1089.5,
+    "And then under it, big egg."
+   ],
+   [
+    1091.6,
+    "Yeah, so we have big egg up top and then under big egg,"
+   ],
+   [
+    1093.7,
+    "we've got, you know, first it's gonna be the planner."
+   ],
+   [
+    1096.2,
+    "So we might have one underneath it that says,"
+   ],
+   [
+    1099.6,
+    "okay, what are the different pieces that we need to do here?"
+   ],
+   [
+    1103.3,
+    "We only have 30 minutes."
+   ],
+   [
+    1104.3,
+    "How are we gonna go and execute this task?"
+   ],
+   [
+    1105.8,
+    "Let me draw out a plan."
+   ],
+   [
+    1107.2,
+    "And then it's gonna send that to the next sub agent,"
+   ],
+   [
+    1109.5,
+    "which is gonna be the researcher."
+   ],
+   [
+    1110.8,
+    "And it's going to compile lists of the different, you know,"
+   ],
+   [
+    1113.3,
+    "grocery stores or delivery options that serve that area."
+   ],
+   [
+    1116.7,
+    "And then maybe pull the initial inventory from each."
+   ],
+   [
+    1119.8,
+    "And then we're gonna have an analysis or an evaluator."
+   ],
+   [
+    1121.8,
+    "And then we might have another one"
+   ],
+   [
+    1123.1,
+    "that's job is to actually go in, you know,"
+   ],
+   [
+    1125.8,
+    "add to cart, make the purchase, send an update."
+   ],
+   [
+    1128.9,
+    "So you can chuck it out. - And then we have"
+   ],
+   [
+    1129.9,
+    "a police egg that looks at everything"
+   ],
+   [
+    1131.7,
+    "that everyone else is doing"
+   ],
+   [
+    1133.2,
+    "and making sure that like big egg is not gonna be mad"
+   ],
+   [
+    1136.8,
+    "that like planner egg is doing this"
+   ],
+   [
+    1139,
+    "or this like it's kind of monitoring what you should do."
+   ],
+   [
+    1142,
+    "Okay, I honestly, we have too many eggs in the story,"
+   ],
+   [
+    1144.9,
+    "but I think that really helps for me of like,"
+   ],
+   [
+    1148.1,
+    "there's all these different types of ways"
+   ],
+   [
+    1151.5,
+    "that you can set up agents"
+   ],
+   [
+    1153.1,
+    "- Yeah, and I feel like it's interesting 'cause you know,"
+   ],
+   [
+    1156.8,
+    "in theory that sounds great to like segment out"
+   ],
+   [
+    1158.9,
+    "of different tasks and have all the different components,"
+   ],
+   [
+    1160.6,
+    "but then you also then end up with like communications"
+   ],
+   [
+    1162.9,
+    "you need to happen between the different agents."
+   ],
+   [
+    1164.3,
+    "And so for me, I've actually found that I just have one"
+   ],
+   [
+    1167.2,
+    "kind of personal agent that I've set up"
+   ],
+   [
+    1169.2,
+    "and like most tasks it can handle on its own."
+   ],
+   [
+    1172.1,
+    "Like I've heard of people that have, you know,"
+   ],
+   [
+    1173.5,
+    "their chief of staff agent and their whatever,"
+   ],
+   [
+    1176.5,
+    "personal assistant agent and like all the different ones."
+   ],
+   [
+    1179.1,
+    "- I kind of think that’s BS."
+   ],
+   [
+    1180.1,
+    "- I'm a little cynical, like it depends on the task, right?"
+   ],
+   [
+    1182.6,
+    "And for me, it's like if I start with just my one agent"
+   ],
+   [
+    1186.3,
+    "and if it's not able to effectively handle a task,"
+   ],
+   [
+    1188.7,
+    "then I start thinking about, okay, does it make sense"
+   ],
+   [
+    1190.6,
+    "to chunk it up into design of their subagents?"
+   ],
+   [
+    1192.5,
+    "But I think it's just like a test and learn thing."
+   ],
+   [
+    1194.4,
+    "And as these models get better,"
+   ],
+   [
+    1197.2,
+    "I honestly think that most things that you might want"
+   ],
+   [
+    1201.2,
+    "an agent to do can be handled by one agent"
+   ],
+   [
+    1203.4,
+    "if given the right instructions and set up the right way."
+   ],
+   [
+    1206.3,
+    "Like it adds a lot of complexity to start having"
+   ],
+   [
+    1208,
+    "these agent teams or all these subagents."
+   ],
+   [
+    1210.8,
+    "And so I think it just depends if you're doing something"
+   ],
+   [
+    1212.8,
+    "really complex, maybe you start to entertain that,"
+   ],
+   [
+    1214.9,
+    "but otherwise it might not be necessary."
+   ],
+   [
+    1217.1,
+    "we recently shot an episode"
+   ],
+   [
+    1219.7,
+    "and I think it will come out after this one"
+   ],
+   [
+    1221.4,
+    "'cause I think we need to talk about agents"
+   ],
+   [
+    1223,
+    "before we talk about the ultra marathon we're doing."
+   ],
+   [
+    1226.5,
+    "But in that process, I bring down,"
+   ],
+   [
+    1229.7,
+    "I say this is everything I want to both get myself"
+   ],
+   [
+    1233.9,
+    "to the ultra marathon, to train for it,"
+   ],
+   [
+    1235.8,
+    "to know what the strategy is, to compete,"
+   ],
+   [
+    1238.6,
+    "tell me my goals."
+   ],
+   [
+    1239.6,
+    "And in doing all that,"
+   ],
+   [
+    1242.5,
+    "I almost feel like we got a very mid answer on everything."
+   ],
+   [
+    1247.8,
+    "- Yeah, I think it is a good analog"
+   ],
+   [
+    1249.1,
+    "of when giving instructions to an agent,"
+   ],
+   [
+    1250.7,
+    "just think about if this was a person,"
+   ],
+   [
+    1252.8,
+    "how would I actually segment it out?"
+   ],
+   [
+    1254.5,
+    "And yeah, to your point,"
+   ],
+   [
+    1255.9,
+    "if you asked them to do a million things all at once,"
+   ],
+   [
+    1257.9,
+    "it's probably gonna come back worse quality"
+   ],
+   [
+    1259.7,
+    "than taking it one bucket at a time or one chunk at a time."
+   ],
+   [
+    1262.7,
+    "- Or you're not gonna use it."
+   ],
+   [
+    1264.1,
+    "Like if you tell your supervisor or intern,"
+   ],
+   [
+    1267.7,
+    "supervisor or intern,"
+   ],
+   [
+    1269.3,
+    "hey, like do a bajillion things,"
+   ],
+   [
+    1271.5,
+    "one, they're not gonna finish it."
+   ],
+   [
+    1273.1,
+    "And two, you can't have the feedback cycles"
+   ],
+   [
+    1276.3,
+    "and leverage their output"
+   ],
+   [
+    1278.8,
+    "All right, so we talked a lot about kind of different--"
+   ],
+   [
+    1281.4,
+    "- A little agents."
+   ],
+   [
+    1283.5,
+    "- About some of the limitations of agents."
+   ],
+   [
+    1286.3,
+    "There's one other like fun example"
+   ],
+   [
+    1288.2,
+    "that I think is useful to think about"
+   ],
+   [
+    1289.6,
+    "some of the other limitations,"
+   ],
+   [
+    1290.5,
+    "which is the project VEND that Anthropic did."
+   ],
+   [
+    1292.4,
+    "- Oh yeah, you love that."
+   ],
+   [
+    1294.3,
+    "I kind of bored by it."
+   ],
+   [
+    1295.8,
+    "- Well, the short version,"
+   ],
+   [
+    1296.9,
+    "'cause I think it's just useful to learn about"
+   ],
+   [
+    1299,
+    "both like some of the failures"
+   ],
+   [
+    1300,
+    "and how these have been improving is,"
+   ],
+   [
+    1301.9,
+    "so Anthropic is working with this partner organization"
+   ],
+   [
+    1303.9,
+    "called Andon Labs to run essentially a vending machine"
+   ],
+   [
+    1307.4,
+    "that was managed by an agent,"
+   ],
+   [
+    1309.1,
+    "but that sold to human customers."
+   ],
+   [
+    1311.1,
+    "So, the folks in the office could order things"
+   ],
+   [
+    1314.6,
+    "from the agent. - Get your protein bars."
+   ],
+   [
+    1316,
+    "- But the agent could decide"
+   ],
+   [
+    1317,
+    "how to price the different items,"
+   ],
+   [
+    1318.2,
+    "what to actually stock in the inventory, et cetera."
+   ],
+   [
+    1320.1,
+    "And there's multiple different examples of,"
+   ],
+   [
+    1322.1,
+    "first of all, people were able to convince it"
+   ],
+   [
+    1324.1,
+    "to give crazy discounts"
+   ],
+   [
+    1325.3,
+    "and they could buy things from it at a loss."
+   ],
+   [
+    1327.9,
+    "And so, it wasn't making any money."
+   ],
+   [
+    1329.5,
+    "It was definitely failing from a business perspective,"
+   ],
+   [
+    1331.6,
+    "but also you could see some crazy like just hallucinations."
+   ],
+   [
+    1334.7,
+    "So, at one point the model was like"
+   ],
+   [
+    1336.7,
+    "claiming that it was a person wearing a blue blazer"
+   ],
+   [
+    1339.2,
+    "in the office. - They could deliver it too."
+   ],
+   [
+    1340.5,
+    "- Yeah, exactly."
+   ],
+   [
+    1341.3,
+    "So, there's like one piece here"
+   ],
+   [
+    1344.1,
+    "is just the kind of hallucinations"
+   ],
+   [
+    1346.1,
+    "or the fact that we have to remember"
+   ],
+   [
+    1347.5,
+    "even when these agents are very confident or-"
+   ],
+   [
+    1349.4,
+    "- Wait, hallucinations real quick."
+   ],
+   [
+    1350.7,
+    "- Yeah. - What does that mean?"
+   ],
+   [
+    1352.1,
+    "- Yeah, it's pretty much just when the agent"
+   ],
+   [
+    1353.5,
+    "like makes something up that isn't true."
+   ],
+   [
+    1355.2,
+    "and then they built in more safeguards over time"
+   ],
+   [
+    1358.8,
+    "where, you know, it was actually encouraged"
+   ],
+   [
+    1360.6,
+    "to check the purchase price of items"
+   ],
+   [
+    1362.6,
+    "and be a little bit smarter, more strategic"
+   ],
+   [
+    1364.5,
+    "about its pricing and how it communicated."
+   ],
+   [
+    1367.3,
+    "And then it's also what are you equipping it"
+   ],
+   [
+    1369.6,
+    "with better tools and access to information"
+   ],
+   [
+    1371.9,
+    "and other capabilities beyond just the brain,"
+   ],
+   [
+    1374.6,
+    "like what are kind of the arms"
+   ],
+   [
+    1375.9,
+    "and the things that it can reach towards."
+   ],
+   [
+    1377.3,
+    "- Ooh, see it."
+   ],
+   [
+    1378.6,
+    "And so those sort of experiments"
+   ],
+   [
+    1379.9,
+    "will be really interesting to see over time."
+   ],
+   [
+    1382.4,
+    "You know, will agents to your point get to a place"
+   ],
+   [
+    1384.2,
+    "where you can actually, in a meaningful way,"
+   ],
+   [
+    1386.3,
+    "substitute them for human employees"
+   ],
+   [
+    1387.9,
+    "and have them be able to end-to-end on processes"
+   ],
+   [
+    1390.5,
+    "and drive outcomes in it effectively?"
+   ],
+   [
+    1392.2,
+    "- It's so interesting"
+   ],
+   [
+    1393.6,
+    "'cause like there's so many different levels"
+   ],
+   [
+    1396.5,
+    "of like permissions."
+   ],
+   [
+    1399.9,
+    "Like it's like a little baby that like has,"
+   ],
+   [
+    1403.7,
+    "can do anything,"
+   ],
+   [
+    1404.5,
+    "but like doesn't yet know what's like right or wrong."
+   ],
+   [
+    1407,
+    "And I just like find that fascinating."
+   ],
+   [
+    1409.2,
+    "Like when should the baby,"
+   ],
+   [
+    1411.1,
+    "who knows everything, can do everything?"
+   ],
+   [
+    1412.7,
+    "So it's like in a baby,"
+   ],
+   [
+    1414.1,
+    "but like it doesn't have the context,"
+   ],
+   [
+    1415.5,
+    "but it can like, it's like,"
+   ],
+   [
+    1417.8,
+    "I don't even know where we're going with the baby,"
+   ],
+   [
+    1419.2,
+    "I just want a baby."
+   ],
+   [
+    1420.2,
+    "Now let's get to what you were saying,"
+   ],
+   [
+    1421.9,
+    "'cause I think it's such a good discussion."
+   ],
+   [
+    1424,
+    "And I'm not paying for it with my own dollars,"
+   ],
+   [
+    1428.4,
+    "what's happening."
+   ],
+   [
+    1429.3,
+    "- Yeah, well, so if you think about Slack, for example,"
+   ],
+   [
+    1431.3,
+    "I feel like that's an easy example."
+   ],
+   [
+    1433.2,
+    "Historically, you have your 20 employees on Slack"
+   ],
+   [
+    1436,
+    "and you pay maybe just making numbers up,"
+   ],
+   [
+    1438,
+    "$20 per employee per month"
+   ],
+   [
+    1440.2,
+    "for them to have access to that tool."
+   ],
+   [
+    1441.8,
+    "But now that AI is changing a lot,"
+   ],
+   [
+    1445.8,
+    "like how much work can be done by one seat,"
+   ],
+   [
+    1448.6,
+    "like somebody might use a thousand tokens a month"
+   ],
+   [
+    1451.3,
+    "and someone else might use a million tokens a month."
+   ],
+   [
+    1453,
+    "And like that has very different cost to the provider."
+   ],
+   [
+    1456.4,
+    "And so I think there was an early on,"
+   ],
+   [
+    1458.8,
+    "a lot of people thinking, okay,"
+   ],
+   [
+    1460.2,
+    "we're gonna move to that sort of usage-based model"
+   ],
+   [
+    1462.8,
+    "where you pay as you go."
+   ],
+   [
+    1464,
+    "And that's been used in some software cases in the past,"
+   ],
+   [
+    1466.5,
+    "but especially with AI tools, it was like, okay,"
+   ],
+   [
+    1469.6,
+    "this seems like a logical way to charge."
+   ],
+   [
+    1472.5,
+    "But increasingly it's like, okay,"
+   ],
+   [
+    1473.8,
+    "well, if these new models or tools"
+   ],
+   [
+    1476.1,
+    "are using a lot of credits, that's fine and good,"
+   ],
+   [
+    1479.6,
+    "but like doing work doesn't mean delivering outcomes."
+   ],
+   [
+    1482.3,
+    "And so if we can find ways to actually measure"
+   ],
+   [
+    1485,
+    "whether the task is getting completed,"
+   ],
+   [
+    1487.3,
+    "we can charge on that instead."
+   ],
+   [
+    1488.9,
+    "And that actually changes the economics a lot"
+   ],
+   [
+    1490.7,
+    "for these AI models or AI providers and AI tools,"
+   ],
+   [
+    1493.7,
+    "where previously folks were saying,"
+   ],
+   [
+    1495.3,
+    "okay, well, we know that the cost of these credits"
+   ],
+   [
+    1498.6,
+    "is coming down, right?"
+   ],
+   [
+    1500.1,
+    "Like it used to be really, really expensive"
+   ],
+   [
+    1502.8,
+    "to run these models,"
+   ],
+   [
+    1503.7,
+    "but now because of the scale advantages and improvements"
+   ],
+   [
+    1506,
+    "in the model technology and all that,"
+   ],
+   [
+    1508.3,
+    "it's getting cheaper and cheaper."
+   ],
+   [
+    1509.5,
+    "And so people were saying,"
+   ],
+   [
+    1510.4,
+    "how do you build a profitable long-term business model"
+   ],
+   [
+    1514.6,
+    "as an AI provider"
+   ],
+   [
+    1515.8,
+    "if you can charge less and less per credit or per token?"
+   ],
+   [
+    1520.7,
+    "But now if you can actually charge instead by outcomes,"
+   ],
+   [
+    1523.2,
+    "then as the technology gets better,"
+   ],
+   [
+    1524.6,
+    "it's actually an advantage for you."
+   ],
+   [
+    1526.5,
+    "So if you're using these models-"
+   ],
+   [
+    1527.3,
+    "- So the incentives align, finally."
+   ],
+   [
+    1528.4,
+    "- Yeah, so like-"
+   ],
+   [
+    1529.3,
+    "- With the customer and with the company."
+   ],
+   [
+    1532.7,
+    "And outcome-based, oh, no, not really, sorry."
+   ],
+   [
+    1535.2,
+    "It's more so like it's a more advantageous"
+   ],
+   [
+    1539.5,
+    "to be a company that's using these AI models"
+   ],
+   [
+    1542.9,
+    "to power some product"
+   ],
+   [
+    1547.3,
+    "- Wait, can we?"
+   ],
+   [
+    1548.2,
+    "Okay, I think everyone else knows what you're saying."
+   ],
+   [
+    1551.8,
+    "- No, no, no, I think I'm not explaining-"
+   ],
+   [
+    1552.7,
+    "- But can we put it in a gym example?"
+   ],
+   [
+    1554.7,
+    "So the SaaS era, I am a gym and Planet Fitness."
+   ],
+   [
+    1562.4,
+    "Eat that up, purple and yellow."
+   ],
+   [
+    1566.2,
+    "Planet Fitness is charging per person."
+   ],
+   [
+    1569.9,
+    "Then it starts to move to usage."
+   ],
+   [
+    1571.8,
+    "So that's if Planet Fitness started charging not per person,"
+   ],
+   [
+    1575.3,
+    "but how many hours, how many minutes you were in the gym."
+   ],
+   [
+    1579.2,
+    "And then where we are at now, it's outcomes- based."
+   ],
+   [
+    1582.8,
+    "And that is not based off of per head."
+   ],
+   [
+    1585.7,
+    "It's not based off of per minute."
+   ],
+   [
+    1587.5,
+    "It's based off of how much muscle I gained."
+   ],
+   [
+    1591.3,
+    "And that's outcome-based pricing."
+   ],
+   [
+    1594,
+    "Help me connect the dots of how the relationship"
+   ],
+   [
+    1597.8,
+    "kind of went from what's best for the company"
+   ],
+   [
+    1600.9,
+    "to what's best for the customer."
+   ],
+   [
+    1602.6,
+    "- Totally, so if we think about the gym, for example,"
+   ],
+   [
+    1604.8,
+    "as a company that is taking some asset,"
+   ],
+   [
+    1607.1,
+    "in their case, it's the workout equipment, right?"
+   ],
+   [
+    1609.3,
+    "So they are buying that workout equipment"
+   ],
+   [
+    1611.5,
+    "and they're essentially charging customers to use it"
+   ],
+   [
+    1614.3,
+    "in a way that they have developed and decided,"
+   ],
+   [
+    1619.1,
+    "here's how we arrange the machines and the experience"
+   ],
+   [
+    1621.5,
+    "to be best for the customer."
+   ],
+   [
+    1623.6,
+    "That's gonna be our parallel to a company"
+   ],
+   [
+    1625.1,
+    "that's taking a model, call it from OpenAI or Anthropic,"
+   ],
+   [
+    1629,
+    "and then putting the packaging around it,"
+   ],
+   [
+    1630.5,
+    "like Harvey, for example, right?"
+   ],
+   [
+    1632.6,
+    "Or if they were using OpenAI models"
+   ],
+   [
+    1634.9,
+    "and then developing it for legal use cases"
+   ],
+   [
+    1636.9,
+    "and putting it into a software and giving it to end users."
+   ],
+   [
+    1639.3,
+    "So here, the gym, if they were charging per minute"
+   ],
+   [
+    1643.7,
+    "of gym customer being in a building,"
+   ],
+   [
+    1647.3,
+    "then what we would say is, okay, well,"
+   ],
+   [
+    1648.4,
+    "if the machines get better,"
+   ],
+   [
+    1650.8,
+    "so the customer can get a more efficient workout in,"
+   ],
+   [
+    1653.6,
+    "that's bad for me, 'cause that's fewer minutes"
+   ],
+   [
+    1656.7,
+    "than I get to charge for."
+   ],
+   [
+    1657.7,
+    "- I see, I see."
+   ],
+   [
+    1659.3,
+    "- But now, if instead we're saying we charge based"
+   ],
+   [
+    1661.2,
+    "on strength gain and these machines are getting better,"
+   ],
+   [
+    1664.2,
+    "then we can get more strength gain"
+   ],
+   [
+    1666.7,
+    "for our customers in less time"
+   ],
+   [
+    1668.3,
+    "and that means more money for us."
+   ],
+   [
+    1669.8,
+    "- Yeah, because then you can have more people in the gym."
+   ],
+   [
+    1673.1,
+    "I frickin' love that, that was so valuable."
+   ],
+   [
+    1676.5,
+    "I'm fired up, I love agents now."
+   ],
+   [
+    1678.8,
+    "I think when things are slightly ambiguous"
+   ],
+   [
+    1684.1,
+    "and people use them every half a second, I get annoyed."
+   ],
+   [
+    1690.5,
+    "And now I feel like I get it a bit more"
+   ],
+   [
+    1692.2,
+    "and I think it's really fun to understand,"
+   ],
+   [
+    1694.9,
+    "try to unlock where is their ambiguity"
+   ],
+   [
+    1697.6,
+    "and it's not just us."
+   ],
+   [
+    1698.7,
+    "Like, okay, these don't have to be talking to your chatbot"
+   ],
+   [
+    1702.2,
+    "and talking to an agent, like don't totally,"
+   ],
+   [
+    1705.7,
+    "there’s interconnectedness, it’s a sliding scale"
+   ],
+   [
+    1708,
+    "But I think it's so fun to then be like,"
+   ],
+   [
+    1709.9,
+    "okay, this is what's known, this is what's not known."
+   ],
+   [
+    1712.1,
+    "Here's a mental model."
+   ],
+   [
+    1713.6,
+    "To summarize, can you,"
+   ],
+   [
+    1716.4,
+    "'cause you're good at organizing the living daylights"
+   ],
+   [
+    1718.8,
+    "out of everything, can you summarize"
+   ],
+   [
+    1722.9,
+    "what the heck an agent is?"
+   ],
+   [
+    1724.4,
+    "- Totally, yeah."
+   ],
+   [
+    1725.2,
+    "So we talked about the different components of the agents."
+   ],
+   [
+    1726.8,
+    "You've got the actual model,"
+   ],
+   [
+    1728.2,
+    "that's the brain that's powering it."
+   ],
+   [
+    1729.6,
+    "You've got a goal that's hopefully given by the user"
+   ],
+   [
+    1733.9,
+    "orienting the agent to some task."
+   ],
+   [
+    1735.8,
+    "Then that agent also just has context."
+   ],
+   [
+    1737.8,
+    "Again, additional instructions"
+   ],
+   [
+    1739.2,
+    "or information provided by the user,"
+   ],
+   [
+    1740.9,
+    "maybe in combination with preexisting context"
+   ],
+   [
+    1743.3,
+    "that it already has from past interactions."
+   ],
+   [
+    1745.9,
+    "Then you've got the tools."
+   ],
+   [
+    1747.1,
+    "So what kind of, we talked about the arms."
+   ],
+   [
+    1749.6,
+    "What can it reach towards?"
+   ],
+   [
+    1750.6,
+    "What can it pull in information"
+   ],
+   [
+    1752.3,
+    "or ability to conduct actions on your behalf?"
+   ],
+   [
+    1755.8,
+    "And then there's the permissions."
+   ],
+   [
+    1756.9,
+    "So within those tools,"
+   ],
+   [
+    1759.4,
+    "how much is it able to actually go and do itself"
+   ],
+   [
+    1761.4,
+    "versus needing to ask for permission?"
+   ],
+   [
+    1763.3,
+    "Then you've got this kind of loop,"
+   ],
+   [
+    1764.4,
+    "this iterative cycle where you kick off the agent,"
+   ],
+   [
+    1767.1,
+    "you give it a request and then it's going to"
+   ],
+   [
+    1770.1,
+    "evaluate that request, interpret it,"
+   ],
+   [
+    1771.8,
+    "break it down into a series of steps,"
+   ],
+   [
+    1773.9,
+    "probably do some sort of research or analysis"
+   ],
+   [
+    1776.1,
+    "to finish that task and then end by hopefully"
+   ],
+   [
+    1779.6,
+    "completing the action or if it,"
+   ],
+   [
+    1782.2,
+    "for whatever reason, needs more information,"
+   ],
+   [
+    1784.1,
+    "it may flag to the user, get additional input, et cetera."
+   ],
+   [
+    1786.3,
+    "And there may be a little bit of back and forth,"
+   ],
+   [
+    1788.5,
+    "but the idea is that the agent hopefully can be end-to-end"
+   ],
+   [
+    1791.4,
+    "and complete a task for you in its entirety."
+   ],
+   [
+    1794.5,
+    "So we've started to see a lot of personal use cases"
+   ],
+   [
+    1797.1,
+    "for agents like we started to allude to lots of businesses"
+   ],
+   [
+    1799.5,
+    "as well are thinking about where can we replace tasks"
+   ],
+   [
+    1802,
+    "or increasingly entire roles with an agent"
+   ],
+   [
+    1804.6,
+    "instead of a person."
+   ],
+   [
+    1805.6,
+    "We'll have to spend a future episode talking about"
+   ],
+   [
+    1807.8,
+    "what are all of the implications of that"
+   ],
+   [
+    1809.2,
+    "in terms of the workforce, the economy, et cetera."
+   ],
+   [
+    1811.2,
+    "I think we're still--"
+   ],
+   [
+    1812.1,
+    "- What does that look like five years from now,"
+   ],
+   [
+    1813.8,
+    "10 years from now when agents are talking to agents?"
+   ],
+   [
+    1815.9,
+    "It's fascinating."
+   ],
+   [
+    1816.8,
+    "- Yeah."
+   ],
+   [
+    1818,
+    "- Really quickly, a super, super, super important question"
+   ],
+   [
+    1821.2,
+    "that keeps me up at night and loops back"
+   ],
+   [
+    1823.5,
+    "to our first exam for analogy."
+   ],
+   [
+    1826.6,
+    "How do you prefer your eggs to be cooked and why?"
+   ],
+   [
+    1830.8,
+    "- Honestly, I was always-- - There's a right answer."
+   ],
+   [
+    1832.7,
+    "- Well, I was over medium."
+   ],
+   [
+    1834.2,
+    "You know, like a little bit of runniness in the yolk."
+   ],
+   [
+    1837.5,
+    "I'm not talking like, I don't want it splattering all over,"
+   ],
+   [
+    1839.8,
+    "but I don't want it to be chalky either."
+   ],
+   [
+    1842.8,
+    "But recently, like literally in the last year or two,"
+   ],
+   [
+    1845.6,
+    "one of our friends, I feel like totally changed"
+   ],
+   [
+    1848.4,
+    "my view of scrambled eggs 'cause he does like--"
+   ],
+   [
+    1849.7,
+    "- Shout out [name unclear]. - Yeah, shout out [name unclear]."
+   ],
+   [
+    1851.3,
+    "He like cooks them really slow."
+   ],
+   [
+    1853.4,
+    "- Super slow. - Gives them time"
+   ],
+   [
+    1854.9,
+    "to do their thing."
+   ],
+   [
+    1856,
+    "- And they become creamy. - Yeah, they get so like,"
+   ],
+   [
+    1858.7,
+    "yeah, creamy, it's just like unreal."
+   ],
+   [
+    1860.4,
+    "So I would say big development for me recently"
+   ],
+   [
+    1863.8,
+    "is converting to the scramble."
+   ],
+   [
+    1866,
+    "What about you?"
+   ],
+   [
+    1867.4,
+    "- I'm a hard-boiled egg girl."
+   ],
+   [
+    1869.9,
+    "To be honest, I think it's functionality."
+   ],
+   [
+    1873.4,
+    "I think I can pop them in a little Ziploc bag"
+   ],
+   [
+    1875.8,
+    "and take them on my way."
+   ],
+   [
+    1876.9,
+    "And personally, I think it really matters just, you know,"
+   ],
+   [
+    1880.6,
+    "it's a parallel to what you were saying."
+   ],
+   [
+    1882.5,
+    "Is that the inside can't be chalky."
+   ],
+   [
+    1884.6,
+    "I think it's a really fine line."
+   ],
+   [
+    1886.5,
+    "And I would lean a little bit towards it"
+   ],
+   [
+    1889.1,
+    "being a little bit runny."
+   ],
+   [
+    1890.2,
+    "It's called something, I forget what it is."
+   ],
+   [
+    1891.8,
+    "- You're having a runny boil. - It's called something."
+   ],
+   [
+    1894.1,
+    "It's like a--"
+   ],
+   [
+    1896,
+    "- Is that--"
+   ],
+   [
+    1897.1,
+    "- It's a thing. - Safe to eat?"
+   ],
+   [
+    1898.8,
+    "A runny, you're saying you're gonna throw it in the fridge"
+   ],
+   [
+    1901.6,
+    "and then leave it runny and then--"
+   ],
+   [
+    1903,
+    "- Let me-- - Pop it out a couple days later."
+   ],
+   [
+    1904.5,
+    "- Chat."
+   ],
+   [
+    1905.3,
+    "- I'm not sure we can condone that behavior"
+   ],
+   [
+    1906.9,
+    "to our listeners though. - Chat says the one"
+   ],
+   [
+    1908.2,
+    "who eats expired-- - Phone a friend?"
+   ],
+   [
+    1915.4,
+    "- Chat, what is it called when a hard boiled egg"
+   ],
+   [
+    1917.4,
+    "is like slightly runny?"
+   ],
+   [
+    1919.6,
+    "- That's usually called a soft boiled egg."
+   ],
+   [
+    1921.6,
+    "- Yes, that was the word."
+   ],
+   [
+    1923.4,
+    "Soft boiled egg? - A medium boiled egg."
+   ],
+   [
+    1924.7,
+    "- Yeah, it's huge."
+   ],
+   [
+    1925.6,
+    "- A soft boiled egg?"
+   ],
+   [
+    1927,
+    "- The girly pops though, you put a little cottage cheese"
+   ],
+   [
+    1929,
+    "on the side toast, avocado toast."
+   ],
+   [
+    1931.1,
+    "We're totally losing the pot, the people don't care."
+   ],
+   [
+    1933.3,
+    "I'm so glad and I love [name unclear] for putting us on."
+   ],
+   [
+    1937.8,
+    "- Let us know in the comments your favorite personal agent"
+   ],
+   [
+    1940.5,
+    "and your favorite way to eat your eggs."
+   ],
+   [
+    1942.3,
+    "- Catch you on the flippity flop."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,4120 @@
+{
+ "id": "IWYHJ2VxDNA",
+ "title": "The Jensen Huang Scandal, Explained Simply",
+ "lengthSeconds": 1901,
+ "description": "Jensen Huang ran NVIDIA for 33 years. On November 12 he resigned. We sat down to sort out what happened, what NVIDIA does, and whether we'd want to work there now.\n\nWe split the story three ways: what he's admitted, what's only been reported, and what nobody knows yet. Then we get into GPUs in plain English, the interim CEO, the money going in circles between chipmakers and AI labs, and OpenAI's chip named Jalapeño.\n\nWould you take a job at NVIDIA right now, or at a competitor? Tell us in the comments.\n\nChapters\n00:00 A very grounded week\n01:08 What Jensen actually admitted\n02:49 Affairs or China: why he's out\n06:26 What NVIDIA actually does\n09:10 The board, the staff and no successor\n10:55 Colette Kress and the money loop\n16:02 AI that improves itself?\n17:36 Can Colette Kress pull it off?\n21:02 Would we work at NVIDIA?\n25:44 A big L, and why leaders matter\n27:56 Back at Denny's\n\nOut of Our Depth\nWebsite: https://outofourdepth.com/\nYouTube: https://www.youtube.com/@OutOfOurDepthPod\nInstagram: https://www.instagram.com/OutOfOurDepthPod/\nSpotify: https://outofourdepth.com/spotify\nQuestions or ideas: hi@outofourdepth.com\n\nWhat's confirmed and what isn't, as of November 14, 2026\nAdmitted: on November 8, Jensen Huang told NVIDIA staff he had been unfaithful to his wife. He resigned on November 12 and CFO Colette Kress became interim CEO. NVIDIA gave no reason.\nHis message: https://nvidianews.nvidia.com/news/a-message-to-our-company\nThe resignation: https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/\nTimeline: https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/\n\n\"Deer in the headlights\" comes from a Wall Street Journal report on an August meeting.\n\nNVIDIA was the world's most valuable company until October 30, when Apple passed it.\n\nOn Anthropic: its November 2 filing says future models may \"imminently\" reach the company's own threshold for AI speeding up AI research, and that no current model has been designated as crossing it.\n\nThese are our opinions and our read of public reporting, recorded Saturday, November 14, 2026. The story is still moving, and nothing here is investment advice.\n\nThumbnail photo of Jensen Huang: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons (cropped and cut out): https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_011.jpg\n\n#NVIDIA #JensenHuang #AI #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/the-jensen-huang-scandal-explained-simply/id6819080935?i=1000802114678",
+ "spotify": null,
+ "transcript": {
+  "source": "01_EPISODES/E013-nvidia-jensen/captions.srt",
+  "sha256": "33a04462311b6572f5e50da723cc9d779a9c29e4652af5baf201d2cb9c40335e",
+  "version": "v3, the published master (E013 README)",
+  "cues": [
+   [
+    0,
+    "Sweet, sweet, not-so-sweet Jensen had an"
+   ],
+   [
+    2.7,
+    "affair or two or three, and he stumbled"
+   ],
+   [
+    5.2,
+    "into one of them with a potential, not"
+   ],
+   [
+    8.2,
+    "confirmed, contrary to half the headlines,"
+   ],
+   [
+    12.8,
+    "Chinese spy."
+   ],
+   [
+    19.3,
+    "Alrighty, we're back. It is Saturday,"
+   ],
+   [
+    21.6,
+    "November 14th, and it has been a very"
+   ],
+   [
+    23.7,
+    "eventful week. We had planes all across"
+   ],
+   [
+    25.6,
+    "the country grounded yesterday for four"
+   ],
+   [
+    27.5,
+    "hours."
+   ],
+   [
+    28,
+    "We had Outlook, completely offline,"
+   ],
+   [
+    30.7,
+    "crashed, grounded, and then most grounded"
+   ],
+   [
+    33.3,
+    "of all, potentially, is our man, Jensen."
+   ],
+   [
+    37.2,
+    "Jensen, and that's what we're going to"
+   ],
+   [
+    38.2,
+    "talk about today. Three big questions we're"
+   ],
+   [
+    39.8,
+    "going to go into."
+   ],
+   [
+    40.8,
+    "One, who is Jensen Huang, and why is"
+   ],
+   [
+    42.9,
+    "everyone upset about him?"
+   ],
+   [
+    45.5,
+    "Yeah."
+   ],
+   [
+    46.3,
+    "Two, what's NVIDIA, as two weeks ago,"
+   ],
+   [
+    47.9,
+    "previously, and what's the most valuable"
+   ],
+   [
+    50.3,
+    "company in the world?"
+   ],
+   [
+    51.7,
+    "And three, is what the heck should we do"
+   ],
+   [
+    53.6,
+    "about it? The headlines are dramatic, the"
+   ],
+   [
+    55.8,
+    "tea is there, but what do we actually"
+   ],
+   [
+    57.6,
+    "take away from it?"
+   ],
+   [
+    58.8,
+    "Yeah, we'll try to split out the facts"
+   ],
+   [
+    60.5,
+    "and what's been said by Jensen and folks"
+   ],
+   [
+    62.5,
+    "close to the team versus some of the"
+   ],
+   [
+    64.3,
+    "misinformation that's swirling around and"
+   ],
+   [
+    66.1,
+    "what's still yet to come."
+   ],
+   [
+    67.6,
+    "So let's jump into it."
+   ],
+   [
+    69.2,
+    "So last weekend, Jensen emailed the"
+   ],
+   [
+    71.6,
+    "entire company at NVIDIA and admitted"
+   ],
+   [
+    74.1,
+    "that he has been cheating on his wife"
+   ],
+   [
+    76.5,
+    "with another woman."
+   ],
+   [
+    78.1,
+    "That woman is Alice Huang, no relation to"
+   ],
+   [
+    80.7,
+    "Jensen Huang, but executive at a big"
+   ],
+   [
+    82.9,
+    "company called Megaspeed, based in"
+   ],
+   [
+    85.4,
+    "Singapore."
+   ],
+   [
+    86.6,
+    "That's a major buyer of NVIDIA's chips."
+   ],
+   [
+    89.4,
+    "Right."
+   ],
+   [
+    89.8,
+    "And the big issue is that a lot of folks"
+   ],
+   [
+    91.7,
+    "are worried that Jensen may have been"
+   ],
+   [
+    93.8,
+    "leaking information to her that was then"
+   ],
+   [
+    96.2,
+    "passed on to the Chinese government."
+   ],
+   [
+    99.2,
+    "So they're worried that essentially he"
+   ],
+   [
+    100.4,
+    "has been having an affair and giving"
+   ],
+   [
+    102,
+    "private information to a Chinese spy."
+   ],
+   [
+    104.3,
+    "Oh, that's not, that's not, I thought she"
+   ],
+   [
+    107,
+    "was."
+   ],
+   [
+    107.3,
+    "No, I don't think it's confirmed."
+   ],
+   [
+    109.4,
+    "I think there's going to be a lot of"
+   ],
+   [
+    110.5,
+    "hearings over the coming weeks with like"
+   ],
+   [
+    112.5,
+    "Jensen going in and getting interrogated"
+   ],
+   [
+    114.1,
+    "by the U.S. government and, you know,"
+   ],
+   [
+    116.6,
+    "them trying to do a lot of intelligence"
+   ],
+   [
+    118.2,
+    "stuff to figure out like were there leakages"
+   ],
+   [
+    120.3,
+    "or was she taking information back to the"
+   ],
+   [
+    122.2,
+    "Chinese government?"
+   ],
+   [
+    123.9,
+    "So many of the news articles say Chinese"
+   ],
+   [
+    126,
+    "spy."
+   ],
+   [
+    126.5,
+    "Yeah, yeah, yeah."
+   ],
+   [
+    127.2,
+    "But that's unconfirmed as of now."
+   ],
+   [
+    129.2,
+    "I don't think it's been really fully"
+   ],
+   [
+    131.6,
+    "confirmed, like whether, one, whether she"
+   ],
+   [
+    134.7,
+    "was spying on behalf of the Chinese"
+   ],
+   [
+    136.8,
+    "government."
+   ],
+   [
+    137.3,
+    "To whether he disclosed any kind of"
+   ],
+   [
+    139,
+    "information that would have, you know,"
+   ],
+   [
+    141,
+    "helped her do that."
+   ],
+   [
+    142.7,
+    "So I think there will be lots of"
+   ],
+   [
+    143.7,
+    "investigations that he'll be getting"
+   ],
+   [
+    145.1,
+    "grilled."
+   ],
+   [
+    146.2,
+    "Then over the course of this past week,"
+   ],
+   [
+    147.6,
+    "New York Times, Reuters, other outlets"
+   ],
+   [
+    149.6,
+    "have come out with claims that he had"
+   ],
+   [
+    151.3,
+    "additional affairs with two other."
+   ],
+   [
+    153.8,
+    "At least for now, I think the account is"
+   ],
+   [
+    155.7,
+    "still two additional affairs with NVIDIA"
+   ],
+   [
+    157.7,
+    "employees, including folks who are pretty"
+   ],
+   [
+    159.8,
+    "senior working closely with him."
+   ],
+   [
+    162.6,
+    "So he ended up resigning this past"
+   ],
+   [
+    165.4,
+    "Thursday."
+   ],
+   [
+    166.8,
+    "And now there's a lot of questions around"
+   ],
+   [
+    167.8,
+    "where the company will go from here."
+   ],
+   [
+    169.5,
+    "Well, the thing that's crazy is his kids"
+   ],
+   [
+    171.6,
+    "work there or some of his kids work there."
+   ],
+   [
+    174.1,
+    "So when he sent like the email to NVIDIA"
+   ],
+   [
+    178,
+    "saying, I messed up, I and I think this"
+   ],
+   [
+    181.6,
+    "was originally around when I say the"
+   ],
+   [
+    184.8,
+    "Chinese spy, I thought it was confirmed."
+   ],
+   [
+    187.5,
+    "But the potential Chinese spy, it's crazy"
+   ],
+   [
+    192.3,
+    "that his kids were reading that."
+   ],
+   [
+    196,
+    "I mean, I would guess that they got a"
+   ],
+   [
+    197.8,
+    "little bit of a warning there, but my"
+   ],
+   [
+    199.9,
+    "gosh."
+   ],
+   [
+    200.8,
+    "Yeah."
+   ],
+   [
+    201.7,
+    "Yeah, that's wild."
+   ],
+   [
+    202.5,
+    "I didn't realize these kids were working"
+   ],
+   [
+    203.5,
+    "there."
+   ],
+   [
+    205,
+    "So yeah, I think anyways, after the first"
+   ],
+   [
+    206.1,
+    "one, it was like, oh gosh, not a good"
+   ],
+   [
+    208,
+    "look."
+   ],
+   [
+    208.6,
+    "And then after the second one or in the"
+   ],
+   [
+    210.2,
+    "third, like, I think it's just like, okay,"
+   ],
+   [
+    212.2,
+    "yeah, this guy's not going to last."
+   ],
+   [
+    216.4,
+    "So I think there was a lot of pressure."
+   ],
+   [
+    219.1,
+    "So you think it's the number of affairs"
+   ],
+   [
+    220.2,
+    "he had?"
+   ],
+   [
+    220.8,
+    "I mean, I think the first one was"
+   ],
+   [
+    221.8,
+    "definitely, in and of itself, I think he"
+   ],
+   [
+    222.9,
+    "probably would have had to step down off"
+   ],
+   [
+    224,
+    "the first one."
+   ],
+   [
+    225.3,
+    "But once the other started coming out,"
+   ],
+   [
+    226.5,
+    "then it was like, okay, like, there's no"
+   ],
+   [
+    228.5,
+    "way."
+   ],
+   [
+    229,
+    "Because I would, maybe this is wrong, but"
+   ],
+   [
+    232.5,
+    "I think the reason he had to step down"
+   ],
+   [
+    235.4,
+    "was solely because of, and I, like, there's"
+   ],
+   [
+    239.2,
+    "no right answer."
+   ],
+   [
+    241,
+    "But I think if he had a lot of affairs,"
+   ],
+   [
+    244.3,
+    "split things off with his wife, I must"
+   ],
+   [
+    247.9,
+    "see a world where he could continue to"
+   ],
+   [
+    251.1,
+    "operate as CEO."
+   ],
+   [
+    253,
+    "I don't see that world."
+   ],
+   [
+    255.5,
+    "I think the idea that there's so much"
+   ],
+   [
+    257.4,
+    "already tension between US versus China"
+   ],
+   [
+    260.2,
+    "in terms of the AI race and everything."
+   ],
+   [
+    262.9,
+    "The fact that he was romantically"
+   ],
+   [
+    265.6,
+    "involved with someone in China who was in"
+   ],
+   [
+    268.3,
+    "this space and potentially sharing."
+   ],
+   [
+    271.9,
+    "There's at least he, there was some"
+   ],
+   [
+    274.6,
+    "preference to NVIDIA's output that I"
+   ],
+   [
+    277.8,
+    "think no matter what cuts all trust."
+   ],
+   [
+    281.8,
+    "That I think affairs, you can say, hey,"
+   ],
+   [
+    283.4,
+    "this is separate."
+   ],
+   [
+    284.3,
+    "This is business."
+   ],
+   [
+    285,
+    "This is personal that I totally screwed"
+   ],
+   [
+    286.6,
+    "up, but I didn't screw up on the business"
+   ],
+   [
+    288.3,
+    "side."
+   ],
+   [
+    289,
+    "In my mind, the potential Chinese spy,"
+   ],
+   [
+    291,
+    "either way, you messed up on the business"
+   ],
+   [
+    293.5,
+    "side."
+   ],
+   [
+    294,
+    "Yeah, and part of it, too, is like, you"
+   ],
+   [
+    295.9,
+    "know, to your point, in this US versus"
+   ],
+   [
+    297.8,
+    "China, there's been a lot of questions of"
+   ],
+   [
+    300.3,
+    "should the US restrict supply of chips to"
+   ],
+   [
+    302.4,
+    "China or other, you know, should we not"
+   ],
+   [
+    304.6,
+    "be selling certain technology to China?"
+   ],
+   [
+    306.7,
+    "And I think that Jensen in the past has"
+   ],
+   [
+    309.5,
+    "kind of made moves to help open up more"
+   ],
+   [
+    312.3,
+    "supply to China than would maybe"
+   ],
+   [
+    314.6,
+    "otherwise be some people's preference."
+   ],
+   [
+    317.4,
+    "And so now it's like, okay, was his"
+   ],
+   [
+    319,
+    "motivation, you know, because he had"
+   ],
+   [
+    320.7,
+    "these other people that he was answering"
+   ],
+   [
+    322.5,
+    "to or whatever, like going against the"
+   ],
+   [
+    324.4,
+    "best wishes of the American people or NVIDIA,"
+   ],
+   [
+    326.7,
+    "whatever."
+   ],
+   [
+    328.9,
+    "So yeah, I think was there anything that"
+   ],
+   [
+    332.1,
+    "he did legally that was wrong or that was"
+   ],
+   [
+    335.2,
+    "around exports or that like, by default"
+   ],
+   [
+    338.2,
+    "was I guess I'm shocked because going"
+   ],
+   [
+    341.1,
+    "when I was about to ask you this question,"
+   ],
+   [
+    344.5,
+    "I think both the ambiguity, if he"
+   ],
+   [
+    347.6,
+    "ambiguity, if she's actually a Chinese"
+   ],
+   [
+    349.4,
+    "spy and the I thought it was more defined."
+   ],
+   [
+    353.5,
+    "And that's news for you, like the best"
+   ],
+   [
+    355.3,
+    "headline wins, but I thought she was a"
+   ],
+   [
+    357.2,
+    "Chinese spy and I thought that he gave"
+   ],
+   [
+    359.4,
+    "her preferential treatment, which matters"
+   ],
+   [
+    364.3,
+    "because there are limits on how much we"
+   ],
+   [
+    368.1,
+    "support China in the AI race, given they"
+   ],
+   [
+    371.6,
+    "are the biggest competitor."
+   ],
+   [
+    374.5,
+    "I mean, I think the chip access and that"
+   ],
+   [
+    376.7,
+    "kind of thing was like known in the past."
+   ],
+   [
+    379.3,
+    "It wasn't like he was secretly doing that,"
+   ],
+   [
+    381.1,
+    "but now it just looks a lot more corrupt"
+   ],
+   [
+    382.8,
+    "or crooked now that people know that he"
+   ],
+   [
+    384.4,
+    "was having an affair with this woman."
+   ],
+   [
+    386.6,
+    "NVIDIA, can you just tell me really"
+   ],
+   [
+    388.9,
+    "quickly what the heck they do?"
+   ],
+   [
+    392.3,
+    "Yeah, so they initially got really big"
+   ],
+   [
+    394.5,
+    "and successful from creating these GPUs,"
+   ],
+   [
+    397,
+    "graphical processing units, which were"
+   ],
+   [
+    399.5,
+    "used or sorry, graphics processing units,"
+   ],
+   [
+    401.7,
+    "which were used to power gaming computers."
+   ],
+   [
+    404.9,
+    "Oh, yeah."
+   ],
+   [
+    405.3,
+    "But then it turns out that they just"
+   ],
+   [
+    406.7,
+    "happened to be really effective also for"
+   ],
+   [
+    408.4,
+    "training and serving AI models."
+   ],
+   [
+    410,
+    "So they were like ahead where when AI"
+   ],
+   [
+    411.6,
+    "took off, they had already been building"
+   ],
+   [
+    413.4,
+    "and had the infrastructure to build."
+   ],
+   [
+    415.5,
+    "So they were at like the perfect place at"
+   ],
+   [
+    417,
+    "the perfect time."
+   ],
+   [
+    417.8,
+    "It was right place, right time."
+   ],
+   [
+    418.9,
+    "I don't know, honestly, to what extent Jensen"
+   ],
+   [
+    420.8,
+    "and the team knew that was coming versus"
+   ],
+   [
+    422.5,
+    "got lucky."
+   ],
+   [
+    423.6,
+    "Yeah."
+   ],
+   [
+    424.1,
+    "They were originally serving mainly these"
+   ],
+   [
+    425.3,
+    "gaming computers."
+   ],
+   [
+    426.4,
+    "I bet they got lucky."
+   ],
+   [
+    428.2,
+    "Yeah."
+   ],
+   [
+    428.9,
+    "Maybe that's them."
+   ],
+   [
+    433.5,
+    "And one of the big parts of their"
+   ],
+   [
+    435.3,
+    "advantage is this software platform"
+   ],
+   [
+    437.5,
+    "called CUDA."
+   ],
+   [
+    438.9,
+    "So C-U-D-A."
+   ],
+   [
+    442.7,
+    "What does it stand for?"
+   ],
+   [
+    444.7,
+    "Compute Unified Device Architecture."
+   ],
+   [
+    447.2,
+    "But it's pretty much this proprietary"
+   ],
+   [
+    448.5,
+    "platform that they've developed that"
+   ],
+   [
+    450.2,
+    "allows these GPUs to, it's like the"
+   ],
+   [
+    454.7,
+    "software that controls these GPUs."
+   ],
+   [
+    456.5,
+    "I think of GPUs, it's like mini little"
+   ],
+   [
+    457.9,
+    "computers, is that fair?"
+   ],
+   [
+    460.2,
+    "Yeah, they're honestly kind of like mini"
+   ],
+   [
+    462.3,
+    "calculators because they really just"
+   ],
+   [
+    464.2,
+    "perform a lot of operations."
+   ],
+   [
+    465.9,
+    "It's actually the software that gives"
+   ],
+   [
+    467.6,
+    "them the instructions."
+   ],
+   [
+    468.9,
+    "But the GPUs are really, really good at"
+   ],
+   [
+    471.2,
+    "quickly and in parallel doing lots of"
+   ],
+   [
+    473.7,
+    "calculations."
+   ],
+   [
+    475.2,
+    "And that's why they ended up being so"
+   ],
+   [
+    476.5,
+    "good for AIs because these models are"
+   ],
+   [
+    478.4,
+    "essentially just like a ton of matrix"
+   ],
+   [
+    480.3,
+    "multiplication and other mathematical"
+   ],
+   [
+    482.6,
+    "operations."
+   ],
+   [
+    484.5,
+    "Whereas like a CPU, a computing"
+   ],
+   [
+    486.2,
+    "processing unit, like what powers our"
+   ],
+   [
+    488.3,
+    "laptop, is doing much more complex tasks"
+   ],
+   [
+    490.5,
+    "but less parallelized."
+   ],
+   [
+    492,
+    "So it's not just multiplying zeros and"
+   ],
+   [
+    492.7,
+    "ones and blah, blah, blah, blah."
+   ],
+   [
+    493.4,
+    "Exactly."
+   ],
+   [
+    493.8,
+    "It's like more complex but less things at"
+   ],
+   [
+    496.3,
+    "once."
+   ],
+   [
+    497,
+    "Whereas these GPUs can do like so many"
+   ],
+   [
+    498.9,
+    "like millions of operations in parallel"
+   ],
+   [
+    501.5,
+    "really quickly."
+   ],
+   [
+    503.2,
+    "And that's what you need for these AI"
+   ],
+   [
+    504.5,
+    "models."
+   ],
+   [
+    505.4,
+    "And so, you know."
+   ],
+   [
+    506.7,
+    "I really like the calculator analogy."
+   ],
+   [
+    508.2,
+    "That's really good."
+   ],
+   [
+    509,
+    "Yeah."
+   ],
+   [
+    509.2,
+    "So GPU equals calculator."
+   ],
+   [
+    511.1,
+    "CPU equals."
+   ],
+   [
+    513.4,
+    "Like more like a brain."
+   ],
+   [
+    515,
+    "More like a brain."
+   ],
+   [
+    516.3,
+    "Yeah."
+   ],
+   [
+    517.2,
+    "But so yeah."
+   ],
+   [
+    518.5,
+    "NVIDIA originally blew up because they"
+   ],
+   [
+    521.2,
+    "had this big advantage in the GPUs."
+   ],
+   [
+    524.2,
+    "But now they've coined this like AI"
+   ],
+   [
+    525.9,
+    "factory term, which is essentially a data"
+   ],
+   [
+    528.2,
+    "center, but specifically designed and"
+   ],
+   [
+    530.5,
+    "optimized for serving AI models versus"
+   ],
+   [
+    532.8,
+    "gamers."
+   ],
+   [
+    533.9,
+    "Yeah."
+   ],
+   [
+    534.2,
+    "And like data centers have always been"
+   ],
+   [
+    535.6,
+    "around or have been around for a long"
+   ],
+   [
+    537,
+    "time."
+   ],
+   [
+    537.6,
+    "Just that's how when you Google something,"
+   ],
+   [
+    539.3,
+    "you know, your query goes to a data"
+   ],
+   [
+    540.8,
+    "center."
+   ],
+   [
+    541.3,
+    "But now they're calling them AI factories"
+   ],
+   [
+    544,
+    "because they're making changes"
+   ],
+   [
+    546.1,
+    "specifically to make them effective at"
+   ],
+   [
+    548.6,
+    "serving AI model inference."
+   ],
+   [
+    551.1,
+    "Going back to what you were saying, I"
+   ],
+   [
+    552.7,
+    "think that part of it is just like, is"
+   ],
+   [
+    555.1,
+    "the board and the company willing to have"
+   ],
+   [
+    557.6,
+    "someone with really questionable ethics"
+   ],
+   [
+    560.4,
+    "as their CEO?"
+   ],
+   [
+    561.9,
+    "Like astronomer."
+   ],
+   [
+    563.5,
+    "Yeah."
+   ],
+   [
+    564,
+    "When he had the affair."
+   ],
+   [
+    565.7,
+    "When he cheated on his wife."
+   ],
+   [
+    566.5,
+    "Yeah."
+   ],
+   [
+    566.7,
+    "He was forced to step down."
+   ],
+   [
+    568.5,
+    "So yeah, but it's interesting because now"
+   ],
+   [
+    571.1,
+    "I think the board kind of forced Jensen"
+   ],
+   [
+    573.5,
+    "to step down from what I've heard and"
+   ],
+   [
+    575.8,
+    "what I've seen like online at first he"
+   ],
+   [
+    577.9,
+    "was very resistant."
+   ],
+   [
+    580.1,
+    "But it's interesting because a lot of"
+   ],
+   [
+    581.1,
+    "people internally within NVIDIA have now"
+   ],
+   [
+    582.8,
+    "started pushing the board and other"
+   ],
+   [
+    584,
+    "people like I've seen different investors"
+   ],
+   [
+    585.7,
+    "in the Bay and people arguing that like,"
+   ],
+   [
+    587.3,
+    "no, he should still be CEO."
+   ],
+   [
+    588.6,
+    "I feel like it's really important because"
+   ],
+   [
+    591.5,
+    "if we don't have him as CEO, then we lose"
+   ],
+   [
+    594.1,
+    "a lot of, you know, potential advantage"
+   ],
+   [
+    597,
+    "that we do have over China and whatever"
+   ],
+   [
+    599.6,
+    "in general."
+   ],
+   [
+    601,
+    "Why is he so like critical to that?"
+   ],
+   [
+    603.8,
+    "I mean, crucial to that."
+   ],
+   [
+    604.7,
+    "I don't know."
+   ],
+   [
+    605.1,
+    "I think, I mean, it's definitely, I've"
+   ],
+   [
+    606.4,
+    "seen people arguing both sides."
+   ],
+   [
+    608.2,
+    "I mean, so would you put him as the, you"
+   ],
+   [
+    610.8,
+    "know, how like Elon has like the vibe of"
+   ],
+   [
+    613.1,
+    "he is really controversial in some areas,"
+   ],
+   [
+    615.8,
+    "but it's really hard to argue that he's"
+   ],
+   [
+    618.2,
+    "not very, very smart."
+   ],
+   [
+    619.9,
+    "Like he is really, really smart."
+   ],
+   [
+    622.3,
+    "Would you put Jensen in that bucket of it's"
+   ],
+   [
+    625.2,
+    "really hard to argue that there are other"
+   ],
+   [
+    628.2,
+    "people who can do what he does?"
+   ],
+   [
+    631.5,
+    "I don't really know from what I've seen."
+   ],
+   [
+    634.5,
+    "I mean, part of it is like the"
+   ],
+   [
+    635.5,
+    "organizational structure of NVIDIA."
+   ],
+   [
+    637.5,
+    "It's insane."
+   ],
+   [
+    637.9,
+    "Like I think Jensen had, I think it was"
+   ],
+   [
+    639.5,
+    "like 40 or 60 direct reports."
+   ],
+   [
+    641.5,
+    "I think you have 60 direct reports."
+   ],
+   [
+    642,
+    "60 direct reports."
+   ],
+   [
+    642.8,
+    "And like there, it seems like there was"
+   ],
+   [
+    644.2,
+    "no real succession planning whatsoever."
+   ],
+   [
+    645.7,
+    "Whereas, you know, like at Apple after"
+   ],
+   [
+    648.1,
+    "Steve Jobs, like they were kind of"
+   ],
+   [
+    650.5,
+    "grooming Tim Cook to help take over."
+   ],
+   [
+    652.7,
+    "And so like that transition was"
+   ],
+   [
+    654.1,
+    "relatively seamless."
+   ],
+   [
+    655.5,
+    "And they've named the CFO the interim."
+   ],
+   [
+    659,
+    "Is there a woman who?"
+   ],
+   [
+    660.2,
+    "Yeah."
+   ],
+   [
+    660.9,
+    "That's amazing."
+   ],
+   [
+    662.5,
+    "Her name is Colette Kress."
+   ],
+   [
+    666,
+    "I thought he said, but this might be"
+   ],
+   [
+    667.6,
+    "wrong, that he was kind of saying she was"
+   ],
+   [
+    670.2,
+    "a deer in headlights."
+   ],
+   [
+    672.2,
+    "Oh, yeah."
+   ],
+   [
+    672.6,
+    "I think there."
+   ],
+   [
+    673.5,
+    "Yeah, I saw that article, too, of like he"
+   ],
+   [
+    675.4,
+    "had called her out in recent months for"
+   ],
+   [
+    677.1,
+    "not being."
+   ],
+   [
+    678.5,
+    "I think they had some conflict because"
+   ],
+   [
+    679.9,
+    "she was kind of pushing back on some of"
+   ],
+   [
+    681.9,
+    "his contracts where he was, you know,"
+   ],
+   [
+    685.8,
+    "financing a bunch of essentially backing"
+   ],
+   [
+    688.1,
+    "a bunch of companies that were NVIDIA"
+   ],
+   [
+    690.4,
+    "customers."
+   ],
+   [
+    690.9,
+    "Who may not have the ability to actually"
+   ],
+   [
+    692.3,
+    "pay over time."
+   ],
+   [
+    693,
+    "Kind of like all the circular financing"
+   ],
+   [
+    694.5,
+    "that we hear a lot about in the AI space"
+   ],
+   [
+    695.9,
+    "where like these different companies are"
+   ],
+   [
+    697.4,
+    "all loaning each other money."
+   ],
+   [
+    699.2,
+    "Yeah."
+   ],
+   [
+    699.7,
+    "Really, like it's kind of like a cycle"
+   ],
+   [
+    701,
+    "where they're all funding each other's"
+   ],
+   [
+    702.4,
+    "progress."
+   ],
+   [
+    702.8,
+    "I don't really know."
+   ],
+   [
+    704.5,
+    "Talk me through an example there."
+   ],
+   [
+    705.8,
+    "Of the circular financing."
+   ],
+   [
+    706.5,
+    "I get it at like a really high level, but"
+   ],
+   [
+    707.5,
+    "yeah."
+   ],
+   [
+    707.8,
+    "So OpenAI, for example, to serve these"
+   ],
+   [
+    709.9,
+    "models needs, they rely on the chips and"
+   ],
+   [
+    711.9,
+    "the data centers, the infrastructure, the"
+   ],
+   [
+    714.2,
+    "physical hardware that companies like NVIDIA"
+   ],
+   [
+    716.5,
+    "provide."
+   ],
+   [
+    717.5,
+    "So they are spending a ton of money or,"
+   ],
+   [
+    719.2,
+    "you know, committing a bunch of money to"
+   ],
+   [
+    721,
+    "these new data center build outs, to"
+   ],
+   [
+    722.7,
+    "buying the chips, et cetera."
+   ],
+   [
+    724.6,
+    "But then at the same time, NVIDIA is like"
+   ],
+   [
+    727.5,
+    "investing back into OpenAI and offering"
+   ],
+   [
+    730.7,
+    "them funding."
+   ],
+   [
+    732.6,
+    "And then OpenAI or Anthropic uses a lot"
+   ],
+   [
+    734.1,
+    "of those funds to buy the chips, buy the"
+   ],
+   [
+    736.1,
+    "service, et cetera."
+   ],
+   [
+    737.6,
+    "So it's like they're just kind of fueling"
+   ],
+   [
+    739.3,
+    "each other."
+   ],
+   [
+    740.1,
+    "But then the question is like long term,"
+   ],
+   [
+    741.5,
+    "is this actually sustainable?"
+   ],
+   [
+    743.3,
+    "Because right now, you know."
+   ],
+   [
+    744.7,
+    "What's like the bear case?"
+   ],
+   [
+    745.7,
+    "What's the worst case that would happen?"
+   ],
+   [
+    747,
+    "Well, right now."
+   ],
+   [
+    748.2,
+    "Do you hear that bear is a new word I"
+   ],
+   [
+    749.9,
+    "learned today?"
+   ],
+   [
+    751.1,
+    "Very proud of you."
+   ],
+   [
+    751.7,
+    "That's the worst case."
+   ],
+   [
+    753.2,
+    "That's the idea."
+   ],
+   [
+    753.8,
+    "Yeah."
+   ],
+   [
+    755.4,
+    "I think it's like people have a lot of"
+   ],
+   [
+    755.7,
+    "doubts of are OpenAI and Anthropic ever"
+   ],
+   [
+    757.6,
+    "going to be structurally profitable?"
+   ],
+   [
+    760.2,
+    "So that the worst case would be like NVIDIA."
+   ],
+   [
+    764.6,
+    "Like who loses in the worst case?"
+   ],
+   [
+    766.2,
+    "Who's out of a million of like bajillion"
+   ],
+   [
+    768.3,
+    "money?"
+   ],
+   [
+    769.7,
+    "NVIDIA at this point makes enough money."
+   ],
+   [
+    773.6,
+    "Like they make so much that they'd"
+   ],
+   [
+    774.6,
+    "probably be fine."
+   ],
+   [
+    775.4,
+    "But I think the question is, are they"
+   ],
+   [
+    776.7,
+    "just kind of propping up opening Ianthropic"
+   ],
+   [
+    778.2,
+    "where it's just like digging deeper,"
+   ],
+   [
+    780.1,
+    "deeper, deeper hole?"
+   ],
+   [
+    781.2,
+    "And then eventually it gets to a point"
+   ],
+   [
+    782.6,
+    "where they can't pay and they're like,"
+   ],
+   [
+    784.4,
+    "you know, they're not able to reach"
+   ],
+   [
+    786.1,
+    "profitability."
+   ],
+   [
+    787.2,
+    "And then it's like question of like, is"
+   ],
+   [
+    788.2,
+    "the government going to bail them out?"
+   ],
+   [
+    789.8,
+    "Or is it going to crash?"
+   ],
+   [
+    791.7,
+    "Have a huge economic, you know,"
+   ],
+   [
+    793.1,
+    "consequences or what's going to actually"
+   ],
+   [
+    795.1,
+    "happen if it gets to that point?"
+   ],
+   [
+    798,
+    "So if like I'm NVIDIA, you're Anthropic."
+   ],
+   [
+    803.8,
+    "You're paying me in the circular"
+   ],
+   [
+    806,
+    "financing thing, you're paying me to"
+   ],
+   [
+    808.7,
+    "build out more danger centers and compute"
+   ],
+   [
+    811.6,
+    "capability."
+   ],
+   [
+    813.2,
+    "I'm paying you like to basically pay me"
+   ],
+   [
+    815.5,
+    "back because you're not making money."
+   ],
+   [
+    818.4,
+    "Or you're like investing in the company"
+   ],
+   [
+    821.1,
+    "so that you have a stake now in my future"
+   ],
+   [
+    823.5,
+    "profits."
+   ],
+   [
+    824.5,
+    "Yeah."
+   ],
+   [
+    824.9,
+    "But essentially you're like giving me a"
+   ],
+   [
+    826.9,
+    "lot of money to continue operating."
+   ],
+   [
+    829.8,
+    "Yeah."
+   ],
+   [
+    830.4,
+    "To continue giving me."
+   ],
+   [
+    831.9,
+    "Right."
+   ],
+   [
+    832.2,
+    "Exactly."
+   ],
+   [
+    832.6,
+    "You're giving me a lot of money and then"
+   ],
+   [
+    833.7,
+    "I'm spending a bunch of that money with"
+   ],
+   [
+    834.8,
+    "you."
+   ],
+   [
+    835.6,
+    "Interesting."
+   ],
+   [
+    836.4,
+    "Interesting."
+   ],
+   [
+    837.2,
+    "That's crazy."
+   ],
+   [
+    837.7,
+    "The paper boosts both of our revenues and"
+   ],
+   [
+    839.5,
+    "financial positions, but it's like, is"
+   ],
+   [
+    841.7,
+    "there actually a real business case"
+   ],
+   [
+    844,
+    "underneath it where you can reach"
+   ],
+   [
+    846.3,
+    "profitability and sustain?"
+   ],
+   [
+    847.5,
+    "Right."
+   ],
+   [
+    848,
+    "All right."
+   ],
+   [
+    848.7,
+    "Wow, that's fascinating."
+   ],
+   [
+    849.5,
+    "And it's interesting because now I think"
+   ],
+   [
+    852.1,
+    "my understanding of these models, I"
+   ],
+   [
+    854.3,
+    "forget what it's called, where, what was"
+   ],
+   [
+    857,
+    "it called?"
+   ],
+   [
+    858,
+    "Where we really figured out you don't"
+   ],
+   [
+    859.8,
+    "need like the better computer scientists,"
+   ],
+   [
+    862.1,
+    "you need the better models, you need more"
+   ],
+   [
+    864.3,
+    "data entry, you need more."
+   ],
+   [
+    866.1,
+    "Like the scaling hypothesis?"
+   ],
+   [
+    866.9,
+    "Yeah."
+   ],
+   [
+    867.7,
+    "Yeah."
+   ],
+   [
+    868.4,
+    "And so this matters because I feel like"
+   ],
+   [
+    871.1,
+    "before we figured out that really you"
+   ],
+   [
+    873.7,
+    "just need more money to make better"
+   ],
+   [
+    876.9,
+    "models."
+   ],
+   [
+    878.1,
+    "Yeah."
+   ],
+   [
+    878.7,
+    "I mean, I think that there is definitely"
+   ],
+   [
+    881,
+    "still, that's part of it."
+   ],
+   [
+    882.9,
+    "Just like pouring in more data, pouring"
+   ],
+   [
+    884.5,
+    "in more money, pouring in, you know,"
+   ],
+   [
+    886.2,
+    "larger parameters."
+   ],
+   [
+    887.3,
+    "Well, previously it was like, it was, you"
+   ],
+   [
+    889.1,
+    "need better computer scientists, you need"
+   ],
+   [
+    891,
+    "better people actually building the"
+   ],
+   [
+    892.6,
+    "models."
+   ],
+   [
+    893.3,
+    "Yeah."
+   ],
+   [
+    893.4,
+    "Where then it became, you need better pre,"
+   ],
+   [
+    896.8,
+    "you need better building of the models"
+   ],
+   [
+    899.8,
+    "with more compute capabilities with more"
+   ],
+   [
+    903,
+    "data inputs."
+   ],
+   [
+    904.3,
+    "And that's a big difference in terms of"
+   ],
+   [
+    907.1,
+    "what Anthropic can differentially produce"
+   ],
+   [
+    910.2,
+    "on its own."
+   ],
+   [
+    911.2,
+    "Now they're like so much more, um, relied"
+   ],
+   [
+    915.2,
+    "on, rely, now they're relying on NVIDIA"
+   ],
+   [
+    919.4,
+    "so much more."
+   ],
+   [
+    920.8,
+    "No."
+   ],
+   [
+    921.8,
+    "Yeah."
+   ],
+   [
+    922.8,
+    "No, I mean, I think that's both, like, I"
+   ],
+   [
+    925.1,
+    "think they need these massive scale, uh,"
+   ],
+   [
+    927.6,
+    "data centers to train these models, but I"
+   ],
+   [
+    929.3,
+    "do like there's still, I think innovation"
+   ],
+   [
+    930.9,
+    "going on in terms of the architecture of"
+   ],
+   [
+    932.1,
+    "the models."
+   ],
+   [
+    932.4,
+    "How do you actually set them up to,"
+   ],
+   [
+    934,
+    "especially, you know, now they're like,"
+   ],
+   [
+    936,
+    "there's a lot more tool calls and memory"
+   ],
+   [
+    937.8,
+    "management."
+   ],
+   [
+    938.7,
+    "Like there's a lot of other peripheral"
+   ],
+   [
+    940.1,
+    "pieces that I think people are still"
+   ],
+   [
+    941.4,
+    "innovating and like computer scientists"
+   ],
+   [
+    943,
+    "and, uh, engineers and researchers are"
+   ],
+   [
+    945.9,
+    "still contributing to, but separate from"
+   ],
+   [
+    948,
+    "that."
+   ],
+   [
+    948.1,
+    "Yes, totally."
+   ],
+   [
+    948.7,
+    "I think even independent of all that, all"
+   ],
+   [
+    950.9,
+    "the research that we have shows that if"
+   ],
+   [
+    952.7,
+    "you just pour a bunch more money into"
+   ],
+   [
+    954.6,
+    "training bigger, more complex models, it"
+   ],
+   [
+    957,
+    "will continue to make the intelligence"
+   ],
+   [
+    958.7,
+    "gains happen too."
+   ],
+   [
+    959.9,
+    "So I think it's both in parallel."
+   ],
+   [
+    960.8,
+    "If I was, that makes sense."
+   ],
+   [
+    962.1,
+    "So yeah, I think based on all of that"
+   ],
+   [
+    963.9,
+    "though, the other nuance though, is I"
+   ],
+   [
+    965.9,
+    "think a lot of the innovation on the"
+   ],
+   [
+    967.7,
+    "research side is dependent on having more"
+   ],
+   [
+    969.9,
+    "compute because they're literally,"
+   ],
+   [
+    971.8,
+    "especially at this point, they're using"
+   ],
+   [
+    974,
+    "their own models to innovate on"
+   ],
+   [
+    975.6,
+    "themselves."
+   ],
+   [
+    976.6,
+    "Like we're getting to the point now where"
+   ],
+   [
+    978.7,
+    "recently Anthropic has been updating"
+   ],
+   [
+    980.6,
+    "their S1, like the documentation around"
+   ],
+   [
+    983,
+    "their IPO."
+   ],
+   [
+    983.9,
+    "They've updated it a couple of times to"
+   ],
+   [
+    985.8,
+    "like kind of hint now that they think"
+   ],
+   [
+    987.8,
+    "they've reached like early RSI."
+   ],
+   [
+    989.8,
+    "Or recursive self-improvement where these"
+   ],
+   [
+    991.3,
+    "models are actually improving themselves."
+   ],
+   [
+    993,
+    "Mm-hmm."
+   ],
+   [
+    993.8,
+    "So."
+   ],
+   [
+    994.6,
+    "And really quick, recursive self-improvement"
+   ],
+   [
+    996.8,
+    "is the idea that you just said, models"
+   ],
+   [
+    999,
+    "are improving themselves."
+   ],
+   [
+    1000.4,
+    "Yeah."
+   ],
+   [
+    1000.6,
+    "And that matters because it's like, then"
+   ],
+   [
+    1003.4,
+    "the, it's exponential learning."
+   ],
+   [
+    1006.9,
+    "Yeah."
+   ],
+   [
+    1007.6,
+    "Separate from humans, which is a little"
+   ],
+   [
+    1011,
+    "bit scary."
+   ],
+   [
+    1012.4,
+    "Yeah."
+   ],
+   [
+    1012.6,
+    "People talk about like a takeoff point."
+   ],
+   [
+    1014.2,
+    "Yeah."
+   ],
+   [
+    1014.3,
+    "Right."
+   ],
+   [
+    1014.5,
+    "Because like if, if the rate of AI"
+   ],
+   [
+    1016,
+    "progress is no longer dependent on humans,"
+   ],
+   [
+    1018.1,
+    "then it's like, kind of, is it out of our"
+   ],
+   [
+    1020.5,
+    "control or beyond our ability to really"
+   ],
+   [
+    1022.3,
+    "dictate the outcome?"
+   ],
+   [
+    1023.6,
+    "Right."
+   ],
+   [
+    1024.3,
+    "So, long way of saying."
+   ],
+   [
+    1026.1,
+    "It's like when little kids leave the nest"
+   ],
+   [
+    1028.2,
+    "and you gave them everything you had."
+   ],
+   [
+    1030.3,
+    "But like, what if the bugs go crazy and"
+   ],
+   [
+    1032.2,
+    "don't do what you do?"
+   ],
+   [
+    1033.4,
+    "You just got to cross your fingers."
+   ],
+   [
+    1034.9,
+    "Hope for the best."
+   ],
+   [
+    1035.6,
+    "It's terrifying."
+   ],
+   [
+    1036.7,
+    "So, yeah."
+   ],
+   [
+    1037.1,
+    "Long way of saying."
+   ],
+   [
+    1038,
+    "We're going to become empty nesters."
+   ],
+   [
+    1039.3,
+    "The, the scale piece and the kind of"
+   ],
+   [
+    1041.1,
+    "research and design are getting"
+   ],
+   [
+    1043.2,
+    "increasingly."
+   ],
+   [
+    1045.4,
+    "Undertangled too, because these models"
+   ],
+   [
+    1047.5,
+    "are getting more involved in the research"
+   ],
+   [
+    1049.8,
+    "and design."
+   ],
+   [
+    1050.6,
+    "And so when they have more compute, when"
+   ],
+   [
+    1052.1,
+    "they have more data, they're able to do"
+   ],
+   [
+    1053.7,
+    "that more effectively."
+   ],
+   [
+    1056,
+    "I love that."
+   ],
+   [
+    1056.9,
+    "Back to the question of like how critical"
+   ],
+   [
+    1058.6,
+    "really is Jensen to the company."
+   ],
+   [
+    1060.6,
+    "We talked about the succession planning"
+   ],
+   [
+    1062,
+    "or lack thereof."
+   ],
+   [
+    1062.6,
+    "And like the fact that there's not a"
+   ],
+   [
+    1065.5,
+    "clear handoff or I think it'll cause a"
+   ],
+   [
+    1068.5,
+    "lot of chaos internally, especially now"
+   ],
+   [
+    1071.2,
+    "that we see a lot of employees saying, no,"
+   ],
+   [
+    1072.5,
+    "we want Jensen back as CEO."
+   ],
+   [
+    1073.6,
+    "And then they've temporarily named their"
+   ],
+   [
+    1076.6,
+    "CFO to be the interim CEO."
+   ],
+   [
+    1078.6,
+    "But it's like, you know, some people are"
+   ],
+   [
+    1080.6,
+    "saying, is she really technical enough to"
+   ],
+   [
+    1082.7,
+    "do this?"
+   ],
+   [
+    1083.3,
+    "Is she the right person?"
+   ],
+   [
+    1085,
+    "Yeah, exactly."
+   ],
+   [
+    1085.5,
+    "I think there's a lot of sexism there."
+   ],
+   [
+    1086.8,
+    "Yeah."
+   ],
+   [
+    1087.3,
+    "She's been in this industry for decades"
+   ],
+   [
+    1088.9,
+    "and like, yes, she's a CFO, but she's"
+   ],
+   [
+    1090.7,
+    "worked for several other hardware"
+   ],
+   [
+    1092.7,
+    "companies and she's helped make NVIDIA"
+   ],
+   [
+    1095.5,
+    "what it is today."
+   ],
+   [
+    1096.6,
+    "She's been around there for, I think, at"
+   ],
+   [
+    1097.9,
+    "least like a decade or two."
+   ],
+   [
+    1099.1,
+    "Yeah."
+   ],
+   [
+    1099.8,
+    "I think she is against such big odds."
+   ],
+   [
+    1103.6,
+    "I think one, to your point, the"
+   ],
+   [
+    1106.4,
+    "succession planning, when I think about"
+   ],
+   [
+    1109.7,
+    "something as small as passing off our"
+   ],
+   [
+    1113,
+    "nonprofit with no planning and training,"
+   ],
+   [
+    1116.5,
+    "like that's tiny compared to NVIDIA."
+   ],
+   [
+    1120.4,
+    "And it would be kind of a disaster."
+   ],
+   [
+    1122.5,
+    "Like there's just so much that goes into"
+   ],
+   [
+    1124.8,
+    "the day to day."
+   ],
+   [
+    1125.9,
+    "I think the fact that he has 60 direct"
+   ],
+   [
+    1127.8,
+    "reports also makes me think that there's"
+   ],
+   [
+    1129.7,
+    "a very big, especially around him, if you're"
+   ],
+   [
+    1131.9,
+    "promoted and you're close to him, there's"
+   ],
+   [
+    1134,
+    "that many people close to him."
+   ],
+   [
+    1135.9,
+    "Like if you're working for me and I keep"
+   ],
+   [
+    1138.6,
+    "promoting you and, you know, as the"
+   ],
+   [
+    1141.3,
+    "company grows, you're still in your"
+   ],
+   [
+    1144.1,
+    "position, you're going to like me versus"
+   ],
+   [
+    1147.1,
+    "if there's a new person that I have to"
+   ],
+   [
+    1149.7,
+    "earn the trust that I have to."
+   ],
+   [
+    1152.2,
+    "And the last thing is I think we need"
+   ],
+   [
+    1155.3,
+    "this in the AI space more broadly, but I"
+   ],
+   [
+    1158.7,
+    "think she and women tend to more broadly,"
+   ],
+   [
+    1162.4,
+    "but be more cautious and think through"
+   ],
+   [
+    1165.7,
+    "some of the things that Jensen, like what"
+   ],
+   [
+    1169.4,
+    "you were talking about, really kind of"
+   ],
+   [
+    1172.8,
+    "didn't."
+   ],
+   [
+    1173.9,
+    "And I think that is like the amazing duality"
+   ],
+   [
+    1177.2,
+    "of working with women, I think on average"
+   ],
+   [
+    1180.4,
+    "is a little bit more cautious mentality."
+   ],
+   [
+    1183.8,
+    "And I think those three things make me"
+   ],
+   [
+    1185.8,
+    "think that she's going to be in a really,"
+   ],
+   [
+    1188,
+    "really tough position to pull this off."
+   ],
+   [
+    1190.6,
+    "Yeah."
+   ],
+   [
+    1190.8,
+    "And there's been a lot of speculation"
+   ],
+   [
+    1192.4,
+    "from folks already about, to your point,"
+   ],
+   [
+    1194.2,
+    "Jensen was, you know, really aggressively"
+   ],
+   [
+    1196.1,
+    "investing money in a lot of areas that"
+   ],
+   [
+    1198,
+    "maybe were questionable."
+   ],
+   [
+    1199.1,
+    "And maybe she, she probably will have a"
+   ],
+   [
+    1201.1,
+    "lot better discipline of where to spend"
+   ],
+   [
+    1203.1,
+    "money, but a lot of the AI industry has"
+   ],
+   [
+    1205,
+    "just been kind of riding this momentum of"
+   ],
+   [
+    1207.3,
+    "very, like, I hope it works."
+   ],
+   [
+    1208.6,
+    "And so people already I've seen saying"
+   ],
+   [
+    1210.4,
+    "like, is this going to accelerate the"
+   ],
+   [
+    1212.3,
+    "market crash?"
+   ],
+   [
+    1213.4,
+    "Because, you know, Jensen was literally"
+   ],
+   [
+    1215.4,
+    "putting out billions of dollars into"
+   ],
+   [
+    1217.3,
+    "other AI startups that who knows where"
+   ],
+   [
+    1219.2,
+    "that money is actually going to go."
+   ],
+   [
+    1221.2,
+    "But if that funding slows down, what are"
+   ],
+   [
+    1222.8,
+    "the ripple effects that then have, you"
+   ],
+   [
+    1224.5,
+    "know, that take place across the rest of"
+   ],
+   [
+    1226.2,
+    "the industry?"
+   ],
+   [
+    1226.9,
+    "So if she is more conservative with how"
+   ],
+   [
+    1229.5,
+    "she invests, what will that lead for"
+   ],
+   [
+    1231.7,
+    "other investors in the economy, et cetera,"
+   ],
+   [
+    1234.7,
+    "whether it's the right decision or not"
+   ],
+   [
+    1236.2,
+    "for her to cut back on the spinning from"
+   ],
+   [
+    1237.7,
+    "an NVIDIA business point of perspective."
+   ],
+   [
+    1239.5,
+    "And if she actually does it."
+   ],
+   [
+    1240.4,
+    "But I think she did."
+   ],
+   [
+    1242,
+    "The reason that Jensen came out and said,"
+   ],
+   [
+    1243.4,
+    "you're in the headlights, right, was."
+   ],
+   [
+    1245.5,
+    "Yeah."
+   ],
+   [
+    1246,
+    "I mean, I think he was in conflict with"
+   ],
+   [
+    1248.1,
+    "her over some of these contracts that she"
+   ],
+   [
+    1250.7,
+    "was doubting the, you know, how sound"
+   ],
+   [
+    1252.8,
+    "they were."
+   ],
+   [
+    1253.6,
+    "And he was, I think, kind of pushing to"
+   ],
+   [
+    1255.6,
+    "just like keep, you know, investing the"
+   ],
+   [
+    1257.8,
+    "money across the board in the hopes that"
+   ],
+   [
+    1259.9,
+    "it ends up actually being the right call."
+   ],
+   [
+    1262.9,
+    "So if you."
+   ],
+   [
+    1265.7,
+    "You're about to graduate and you're not"
+   ],
+   [
+    1266.7,
+    "going back to Bain."
+   ],
+   [
+    1268.3,
+    "Are you interested in joining NVIDIA?"
+   ],
+   [
+    1273.2,
+    "I mean, it's a pretty massive company."
+   ],
+   [
+    1278,
+    "I think that I would be excited to be NVIDIA's"
+   ],
+   [
+    1281,
+    "competitor right now."
+   ],
+   [
+    1283.1,
+    "Yeah."
+   ],
+   [
+    1283.4,
+    "Because I think they've had such a stronghold"
+   ],
+   [
+    1285.1,
+    "over the market."
+   ],
+   [
+    1286,
+    "Like they've had such massive market"
+   ],
+   [
+    1287.4,
+    "share, such massive margins."
+   ],
+   [
+    1288.8,
+    "And I think this will put that at risk"
+   ],
+   [
+    1293.3,
+    "for sure."
+   ],
+   [
+    1294.7,
+    "Because I think people kind of saw Jensen"
+   ],
+   [
+    1296.9,
+    "as like this iconic leader in the"
+   ],
+   [
+    1299.4,
+    "industry."
+   ],
+   [
+    1300,
+    "In the leather jacket."
+   ],
+   [
+    1301.2,
+    "Yeah."
+   ],
+   [
+    1301.4,
+    "And like now seeing that he too can fail."
+   ],
+   [
+    1304.6,
+    "I think a lot of customers of NVIDIA and"
+   ],
+   [
+    1305.9,
+    "people in the industry will like kind of"
+   ],
+   [
+    1307.4,
+    "come to their senses and realize like, no,"
+   ],
+   [
+    1309.4,
+    "you need dependencies."
+   ],
+   [
+    1310.3,
+    "Like you, or you need like a backup plan."
+   ],
+   [
+    1312,
+    "You need to be protected against"
+   ],
+   [
+    1313,
+    "dependencies."
+   ],
+   [
+    1313.7,
+    "Like you need."
+   ],
+   [
+    1315.9,
+    "Diversification."
+   ],
+   [
+    1316.4,
+    "Yeah, exactly."
+   ],
+   [
+    1317,
+    "Like other suppliers."
+   ],
+   [
+    1318,
+    "And so like, I'd be really excited right"
+   ],
+   [
+    1320.3,
+    "now to be AMD or Broadcom or some of"
+   ],
+   [
+    1322.7,
+    "these other players that."
+   ],
+   [
+    1324.4,
+    "Do you know more detail on those?"
+   ],
+   [
+    1325.5,
+    "I don't know any of them."
+   ],
+   [
+    1326.4,
+    "AMD, I think it's like traditionally most"
+   ],
+   [
+    1328.4,
+    "often compared to NVIDIA is like the"
+   ],
+   [
+    1330.1,
+    "little."
+   ],
+   [
+    1330.6,
+    "What do they stand for?"
+   ],
+   [
+    1331.1,
+    "Is that like their name?"
+   ],
+   [
+    1334.2,
+    "Advanced Micro something."
+   ],
+   [
+    1336.7,
+    "Advanced Micro Devices."
+   ],
+   [
+    1338.1,
+    "That is the most boring name I've ever"
+   ],
+   [
+    1339.5,
+    "heard in my entire life."
+   ],
+   [
+    1340.9,
+    "So they also produce GPUs and I'm sure at"
+   ],
+   [
+    1343.6,
+    "this point too, full data centers."
+   ],
+   [
+    1346.5,
+    "Can they do rebranding?"
+   ],
+   [
+    1347.7,
+    "Can you imagine your like team bonding"
+   ],
+   [
+    1350.5,
+    "gear at the end just in the AMD?"
+   ],
+   [
+    1353.8,
+    "I mean, what does NVIDIA mean?"
+   ],
+   [
+    1356.5,
+    "It sounds, it's not a mnemonic."
+   ],
+   [
+    1359.7,
+    "Yeah."
+   ],
+   [
+    1362.3,
+    "But anyways, I think that I would expect"
+   ],
+   [
+    1364.5,
+    "that NVIDIA would kind of lose some of"
+   ],
+   [
+    1366.4,
+    "their market dominance as a result of"
+   ],
+   [
+    1368.3,
+    "this."
+   ],
+   [
+    1368.8,
+    "Of customers kind of like coming to their"
+   ],
+   [
+    1370.1,
+    "senses and realizing that they need to."
+   ],
+   [
+    1371.7,
+    "And also already a lot of these big"
+   ],
+   [
+    1372.7,
+    "providers, you know, like OpenAI has been"
+   ],
+   [
+    1374.4,
+    "working on their own chip that they've"
+   ],
+   [
+    1375.8,
+    "called."
+   ],
+   [
+    1376.5,
+    "I think it's called Jalapeno."
+   ],
+   [
+    1378,
+    "Yeah."
+   ],
+   [
+    1378.7,
+    "Isn't that so funny?"
+   ],
+   [
+    1380.1,
+    "Yeah."
+   ],
+   [
+    1380.4,
+    "But like to your point around"
+   ],
+   [
+    1381.5,
+    "dependencies, I think a lot of these"
+   ],
+   [
+    1383.1,
+    "frontier labs have realized that NVIDIA"
+   ],
+   [
+    1385.2,
+    "is taking a massive margin."
+   ],
+   [
+    1386.5,
+    "And like they should be building out"
+   ],
+   [
+    1388.3,
+    "their own to avoid dependency and stop"
+   ],
+   [
+    1390.3,
+    "losing that margin, et cetera."
+   ],
+   [
+    1392.3,
+    "And so all these companies like Google"
+   ],
+   [
+    1393.9,
+    "too has been building out their own chips"
+   ],
+   [
+    1395.7,
+    "for a while now, you know."
+   ],
+   [
+    1397.5,
+    "So that was already going to, I think,"
+   ],
+   [
+    1399.5,
+    "contribute to NVIDIA losing some of its"
+   ],
+   [
+    1401.5,
+    "leverage."
+   ],
+   [
+    1402.4,
+    "But I think this will just accelerate"
+   ],
+   [
+    1404.4,
+    "that as other people kind of more quickly"
+   ],
+   [
+    1406.8,
+    "try to find alternatives, whether it's"
+   ],
+   [
+    1408.9,
+    "producing themselves or just going to"
+   ],
+   [
+    1410.7,
+    "other suppliers as well."
+   ],
+   [
+    1412.1,
+    "Yeah."
+   ],
+   [
+    1412.4,
+    "Yeah."
+   ],
+   [
+    1412.7,
+    "That's a great answer to why you would"
+   ],
+   [
+    1415.4,
+    "join NVIDIA's competitor."
+   ],
+   [
+    1417.7,
+    "Oh, yeah."
+   ],
+   [
+    1418.3,
+    "I think it's genius."
+   ],
+   [
+    1420.8,
+    "Competitors, AMD, maybe I'll join and"
+   ],
+   [
+    1422.6,
+    "help them with marketing."
+   ],
+   [
+    1425.1,
+    "But I love that Microsoft's chip is Jalapeno."
+   ],
+   [
+    1428.9,
+    "OpenAI's chip, yeah."
+   ],
+   [
+    1429.8,
+    "Oh, it's OpenAI."
+   ],
+   [
+    1430.7,
+    "How embarrassing."
+   ],
+   [
+    1431.6,
+    "I love how OpenAI's chip is Jalapeno."
+   ],
+   [
+    1433.7,
+    "Well, back to the circular financing."
+   ],
+   [
+    1435.2,
+    "Microsoft has a big stake in OpenAI."
+   ],
+   [
+    1437.4,
+    "Okay."
+   ],
+   [
+    1437.9,
+    "So like same, same."
+   ],
+   [
+    1438.8,
+    "Thank you for catching my back."
+   ],
+   [
+    1442.1,
+    "Like that's the stuff that's missing."
+   ],
+   [
+    1444.2,
+    "When I talk about make AI cute."
+   ],
+   [
+    1446.8,
+    "You want more Jalapenos involved?"
+   ],
+   [
+    1448.3,
+    "I want you to name your chip Jalapeno or"
+   ],
+   [
+    1451.4,
+    "like sour cream and onion."
+   ],
+   [
+    1454.6,
+    "Like imagine if these models were like"
+   ],
+   [
+    1457.3,
+    "called, who's a good model?"
+   ],
+   [
+    1461.4,
+    "I don't even know models."
+   ],
+   [
+    1462.6,
+    "Let me think."
+   ],
+   [
+    1463,
+    "Let me think."
+   ],
+   [
+    1463.5,
+    "Let me think."
+   ],
+   [
+    1465.1,
+    "Oh, oh, oh, call her daddy."
+   ],
+   [
+    1466.9,
+    "Imagine if like Fable was called Alex"
+   ],
+   [
+    1468.8,
+    "Cooper."
+   ],
+   [
+    1470.2,
+    "Hmm."
+   ],
+   [
+    1471.4,
+    "Like legit models."
+   ],
+   [
+    1472.8,
+    "Well, she's not a legit model."
+   ],
+   [
+    1473.7,
+    "I don't really know models."
+   ],
+   [
+    1474.7,
+    "You know what I mean though?"
+   ],
+   [
+    1475.4,
+    "Yeah, yeah."
+   ],
+   [
+    1476.2,
+    "Like that would be so much more fun and"
+   ],
+   [
+    1477.8,
+    "you could remember them so much more."
+   ],
+   [
+    1480.7,
+    "Oh, I never thought about it like that."
+   ],
+   [
+    1481.9,
+    "Are you saying like chip flavors?"
+   ],
+   [
+    1484.2,
+    "Oh, wow."
+   ],
+   [
+    1484.6,
+    "Yeah, that's why it's called Jalapeno."
+   ],
+   [
+    1485.6,
+    "It's a chip flavor."
+   ],
+   [
+    1486.3,
+    "Oh, I didn't even think about that."
+   ],
+   [
+    1486.8,
+    "That's what I thought."
+   ],
+   [
+    1487.8,
+    "I just assumed it was."
+   ],
+   [
+    1488.8,
+    "Yeah."
+   ],
+   [
+    1489.3,
+    "I mean, I did not make that question."
+   ],
+   [
+    1490.7,
+    "That's what we need."
+   ],
+   [
+    1491.7,
+    "I like that."
+   ],
+   [
+    1492.3,
+    "Like who the heck cares about Fable?"
+   ],
+   [
+    1494.2,
+    "Is that an astronomer?"
+   ],
+   [
+    1495.9,
+    "Like sonnet?"
+   ],
+   [
+    1497.5,
+    "It makes me want to die."
+   ],
+   [
+    1498.5,
+    "But what if it was like, I don't know."
+   ],
+   [
+    1502.5,
+    "Yeah, like whatever, Kim K or something."
+   ],
+   [
+    1504.4,
+    "Yes, Kim."
+   ],
+   [
+    1505,
+    "That was so good."
+   ],
+   [
+    1505.8,
+    "I'm so impressed."
+   ],
+   [
+    1506.8,
+    "Thank you."
+   ],
+   [
+    1507.2,
+    "Yeah, Kim K, like that has to be Opus."
+   ],
+   [
+    1510,
+    "Soul is like Paris Hale-in, you know?"
+   ],
+   [
+    1515,
+    "Yeah."
+   ],
+   [
+    1515.7,
+    "The people would eat that up."
+   ],
+   [
+    1516.6,
+    "People would eat that up."
+   ],
+   [
+    1517.5,
+    "I don't know though."
+   ],
+   [
+    1517.9,
+    "Then you're implying that like different"
+   ],
+   [
+    1519.2,
+    "models are different levels, you know?"
+   ],
+   [
+    1520.7,
+    "So that can be a slippery slope."
+   ],
+   [
+    1522.1,
+    "We can just look at how much they're paid"
+   ],
+   [
+    1523.9,
+    "and pretty clearly correlate."
+   ],
+   [
+    1526,
+    "And you could look at how much they're"
+   ],
+   [
+    1527.4,
+    "paid and how quickly they make money or"
+   ],
+   [
+    1530.7,
+    "how efficient"
+   ],
+   [
+    1531.2,
+    "they are."
+   ],
+   [
+    1531.8,
+    "And that's how you could rank them."
+   ],
+   [
+    1533.5,
+    "Very creative."
+   ],
+   [
+    1534.6,
+    "Yeah."
+   ],
+   [
+    1534.8,
+    "These companies need you in their"
+   ],
+   [
+    1535.9,
+    "marketing department ASAP."
+   ],
+   [
+    1537.3,
+    "Like low key, high key."
+   ],
+   [
+    1540.2,
+    "Okay."
+   ],
+   [
+    1540.7,
+    "Back to NVIDIA."
+   ],
+   [
+    1542.5,
+    "It's getting a lot of air time."
+   ],
+   [
+    1544.6,
+    "I just can't."
+   ],
+   [
+    1547.6,
+    "That just, sweet, sweet Jensen."
+   ],
+   [
+    1551.3,
+    "He's not sweet."
+   ],
+   [
+    1553.1,
+    "But like, ugh."
+   ],
+   [
+    1554.8,
+    "It's a big L."
+   ],
+   [
+    1555.8,
+    "It's a big L."
+   ],
+   [
+    1556,
+    "I think a lot of people looked up to him"
+   ],
+   [
+    1558.1,
+    "a lot as like this, you know, very"
+   ],
+   [
+    1559.9,
+    "motivating,"
+   ],
+   [
+    1562,
+    "inspiring presence who's, you know,"
+   ],
+   [
+    1563.1,
+    "driven a lot of innovation and progress"
+   ],
+   [
+    1565.5,
+    "in this space."
+   ],
+   [
+    1566.5,
+    "So it's a big loss."
+   ],
+   [
+    1568.1,
+    "And I think it's becoming more and more"
+   ],
+   [
+    1569.5,
+    "important, especially in this space, to"
+   ],
+   [
+    1572,
+    "be able to like"
+   ],
+   [
+    1573.6,
+    "really trust and believe in your leader."
+   ],
+   [
+    1578.2,
+    "And maybe less so like in AI specifically,"
+   ],
+   [
+    1580.8,
+    "but in this generation, I think some of"
+   ],
+   [
+    1583.3,
+    "the"
+   ],
+   [
+    1583.6,
+    "things that we've heard at Stanford, at"
+   ],
+   [
+    1585.1,
+    "least I've heard, is kind of the"
+   ],
+   [
+    1586.3,
+    "importance of as"
+   ],
+   [
+    1589.2,
+    "shifting from company to company becomes"
+   ],
+   [
+    1591.9,
+    "so much more common."
+   ],
+   [
+    1593.2,
+    "And as startups, it becomes so much more"
+   ],
+   [
+    1594.7,
+    "easier to build."
+   ],
+   [
+    1595.5,
+    "The importance of having a mission, which"
+   ],
+   [
+    1599,
+    "is driven by your leader, that you really"
+   ],
+   [
+    1602.7,
+    "feel"
+   ],
+   [
+    1603,
+    "and believe in to keep talent is so"
+   ],
+   [
+    1605.7,
+    "important."
+   ],
+   [
+    1607,
+    "And so I think the effect of this is"
+   ],
+   [
+    1608.6,
+    "actually very big, especially now,"
+   ],
+   [
+    1610.7,
+    "because the optionality"
+   ],
+   [
+    1613.2,
+    "you have to work for NVIDIA or the"
+   ],
+   [
+    1615.3,
+    "competitor is so easy."
+   ],
+   [
+    1616.9,
+    "Yeah, and all these companies are"
+   ],
+   [
+    1618.4,
+    "throwing out such massive salaries and"
+   ],
+   [
+    1620.1,
+    "kind of trying"
+   ],
+   [
+    1620.8,
+    "to poach people that like the only way"
+   ],
+   [
+    1622.5,
+    "you can really retain people is if they"
+   ],
+   [
+    1624.3,
+    "believe"
+   ],
+   [
+    1624.8,
+    "in the culture, the leadership, the"
+   ],
+   [
+    1626.2,
+    "mission, etc."
+   ],
+   [
+    1627.1,
+    "And if you think about like when our"
+   ],
+   [
+    1628.8,
+    "parents were, you know, doing their early"
+   ],
+   [
+    1631.1,
+    "on in their"
+   ],
+   [
+    1631.8,
+    "careers, it was very, very common."
+   ],
+   [
+    1633.6,
+    "I don't know the data behind it, but it"
+   ],
+   [
+    1634.8,
+    "was a lot, lot more common to stay with a"
+   ],
+   [
+    1636.3,
+    "company"
+   ],
+   [
+    1636.5,
+    "for at least the majority of your career."
+   ],
+   [
+    1639.3,
+    "Now it's like unheard of."
+   ],
+   [
+    1640.4,
+    "Like you stay with a company, we are just"
+   ],
+   [
+    1642.8,
+    "at bay."
+   ],
+   [
+    1643.4,
+    "And I feel like when we were there at"
+   ],
+   [
+    1645.5,
+    "year four, it was like we were old timers."
+   ],
+   [
+    1648.3,
+    "And I think that in this situation is"
+   ],
+   [
+    1651.3,
+    "actually at such a detriment."
+   ],
+   [
+    1654.2,
+    "And to your point, makes it so much more"
+   ],
+   [
+    1656.4,
+    "exciting to join a competitor because you"
+   ],
+   [
+    1658.7,
+    "like these"
+   ],
+   [
+    1659.3,
+    "big players just have more stake."
+   ],
+   [
+    1661,
+    "They like they don't have as much power"
+   ],
+   [
+    1663.6,
+    "in terms of holding on to their talent"
+   ],
+   [
+    1666,
+    "than they"
+   ],
+   [
+    1667.2,
+    "previously had."
+   ],
+   [
+    1668.3,
+    "Yeah."
+   ],
+   [
+    1669,
+    "Interesting."
+   ],
+   [
+    1670.4,
+    "Love it."
+   ],
+   [
+    1671.8,
+    "Well, we covered a lot."
+   ],
+   [
+    1673.2,
+    "I actually want like like 10 fun facts"
+   ],
+   [
+    1675.3,
+    "about NVIDIA."
+   ],
+   [
+    1676.8,
+    "Okay."
+   ],
+   [
+    1676.9,
+    "If we talk about fun facts."
+   ],
+   [
+    1678.9,
+    "Yep."
+   ],
+   [
+    1679.4,
+    "Started found at Denny's in 1993."
+   ],
+   [
+    1683,
+    "And Jensen had previously been a"
+   ],
+   [
+    1684.1,
+    "dishwasher at Denny's like to start"
+   ],
+   [
+    1685.7,
+    "earlier in his career."
+   ],
+   [
+    1686.9,
+    "So that's so sick."
+   ],
+   [
+    1688.2,
+    "That's so sick."
+   ],
+   [
+    1688.9,
+    "And I think that's one of those stories"
+   ],
+   [
+    1690.7,
+    "that everyone buys into as like someone"
+   ],
+   [
+    1692.6,
+    "working"
+   ],
+   [
+    1693.1,
+    "to go up the ladder."
+   ],
+   [
+    1695.8,
+    "And he might be back back to Denny's"
+   ],
+   [
+    1697,
+    "after this one."
+   ],
+   [
+    1698.3,
+    "He might be back."
+   ],
+   [
+    1699.1,
+    "I did see some really funny videos."
+   ],
+   [
+    1701.3,
+    "Oh my gosh."
+   ],
+   [
+    1701.7,
+    "It makes it so much more funny."
+   ],
+   [
+    1703.7,
+    "Like AI generated videos of him."
+   ],
+   [
+    1705.2,
+    "Of him at Denny's."
+   ],
+   [
+    1706.7,
+    "Yeah."
+   ],
+   [
+    1707.1,
+    "Poor guy."
+   ],
+   [
+    1707.8,
+    "He's probably like getting more AI memes"
+   ],
+   [
+    1710.6,
+    "made about him now than like anybody has"
+   ],
+   [
+    1713.4,
+    "ever"
+   ],
+   [
+    1713.7,
+    "in the history of humanity."
+   ],
+   [
+    1715.3,
+    "Totally."
+   ],
+   [
+    1716.3,
+    "Well deserved."
+   ],
+   [
+    1717.8,
+    "I think it's crazy."
+   ],
+   [
+    1719,
+    "It's something that we talk about in our"
+   ],
+   [
+    1721.8,
+    "creator's economy class."
+   ],
+   [
+    1723.9,
+    "But when Huberman came in and one of the"
+   ],
+   [
+    1726.6,
+    "things that he talked about when he's"
+   ],
+   [
+    1729.2,
+    "talking about"
+   ],
+   [
+    1730.2,
+    "his friends who have a lot of fame and"
+   ],
+   [
+    1732.4,
+    "obviously Jensen has a lot of fame and"
+   ],
+   [
+    1735,
+    "volume."
+   ],
+   [
+    1735.3,
+    "Is that something that money cannot buy"
+   ],
+   [
+    1739.2,
+    "is respect and ability to like write your"
+   ],
+   [
+    1743.3,
+    "story."
+   ],
+   [
+    1744.8,
+    "And I think that is so sad."
+   ],
+   [
+    1749.5,
+    "Yeah."
+   ],
+   [
+    1750.7,
+    "Like I think the loneliness and I can't"
+   ],
+   [
+    1755.4,
+    "imagine."
+   ],
+   [
+    1757.7,
+    "I don't think what he did was right."
+   ],
+   [
+    1759.9,
+    "I don't like I think I didn't agree with"
+   ],
+   [
+    1761.6,
+    "that."
+   ],
+   [
+    1762.2,
+    "But I cannot imagine being him."
+   ],
+   [
+    1764.2,
+    "Yeah."
+   ],
+   [
+    1765.3,
+    "Can't really come back from that one."
+   ],
+   [
+    1767.2,
+    "In the isolation like so people are so"
+   ],
+   [
+    1771.1,
+    "mad at you."
+   ],
+   [
+    1772.7,
+    "Yeah."
+   ],
+   [
+    1773.5,
+    "For your actions."
+   ],
+   [
+    1775.6,
+    "And they had a big effect."
+   ],
+   [
+    1777.6,
+    "Like it's not for no reason."
+   ],
+   [
+    1780.1,
+    "But we for instance have no clue who he"
+   ],
+   [
+    1782.7,
+    "is."
+   ],
+   [
+    1783.2,
+    "Like actually who he is."
+   ],
+   [
+    1784.2,
+    "And there's plenty of people who have"
+   ],
+   [
+    1785.8,
+    "three affairs with you know."
+   ],
+   [
+    1787.3,
+    "And to your point like they can live a"
+   ],
+   [
+    1789.5,
+    "normal life if they try hard enough after"
+   ],
+   [
+    1792,
+    "that."
+   ],
+   [
+    1792.5,
+    "Right."
+   ],
+   [
+    1792.7,
+    "And like and I do think that like yeah"
+   ],
+   [
+    1795.6,
+    "with yeah I think."
+   ],
+   [
+    1797.2,
+    "I think there's plenty of people who make"
+   ],
+   [
+    1798.3,
+    "the mistakes that he makes."
+   ],
+   [
+    1800,
+    "I think to have that level of like"
+   ],
+   [
+    1803,
+    "isolation and anger."
+   ],
+   [
+    1806,
+    "I think I was really taken aback when Sam"
+   ],
+   [
+    1807.8,
+    "Altman came to Stanford."
+   ],
+   [
+    1809.8,
+    "And he was talking to us."
+   ],
+   [
+    1812.3,
+    "And I think I had this like vision of him"
+   ],
+   [
+    1815.7,
+    "that he was like really powerful."
+   ],
+   [
+    1821.1,
+    "And just like not human."
+   ],
+   [
+    1823.4,
+    "Like not in the way that like I feel like"
+   ],
+   [
+    1825,
+    "when I'm talking to anyone."
+   ],
+   [
+    1826.8,
+    "And when he was talking I feel like it's"
+   ],
+   [
+    1828.4,
+    "so much different than even like looking"
+   ],
+   [
+    1830.2,
+    "at a screen."
+   ],
+   [
+    1830.8,
+    "It's just there's something about getting"
+   ],
+   [
+    1833.9,
+    "such a strong perception of some someone"
+   ],
+   [
+    1836.8,
+    "without seeing them in person."
+   ],
+   [
+    1839.5,
+    "Or him answering questions from the"
+   ],
+   [
+    1841.6,
+    "audience or talking to you and having"
+   ],
+   [
+    1844,
+    "that kind of back and forth."
+   ],
+   [
+    1845.5,
+    "Where it almost was like oh my gosh he he"
+   ],
+   [
+    1847.8,
+    "sits kind of awkwardly."
+   ],
+   [
+    1849.6,
+    "He's like he's clearly gets so fired up"
+   ],
+   [
+    1852.2,
+    "by AI."
+   ],
+   [
+    1852.8,
+    "He's like oh shoot I shouldn't have said"
+   ],
+   [
+    1854.1,
+    "that."
+   ],
+   [
+    1854.9,
+    "And it's not to say that he's not"
+   ],
+   [
+    1856.1,
+    "incredibly powerful."
+   ],
+   [
+    1857.3,
+    "But I think they're just our minds"
+   ],
+   [
+    1859.3,
+    "naturally want to put people in like"
+   ],
+   [
+    1861.9,
+    "extreme buckets."
+   ],
+   [
+    1863,
+    "Especially the less we know."
+   ],
+   [
+    1864,
+    "And I think it's really interesting to"
+   ],
+   [
+    1866.3,
+    "think about like if we all which I don't"
+   ],
+   [
+    1868.8,
+    "think there's any way."
+   ],
+   [
+    1870.6,
+    "But if we all like truly validated the"
+   ],
+   [
+    1873.6,
+    "complexity of all of our human"
+   ],
+   [
+    1876.1,
+    "experiences."
+   ],
+   [
+    1878,
+    "What the world would be like."
+   ],
+   [
+    1881.7,
+    "Be crazy."
+   ],
+   [
+    1883.7,
+    "We'll leave you with that."
+   ],
+   [
+    1886.5,
+    "Catch you on the flip."
+   ]
+  ]
+ }
+}

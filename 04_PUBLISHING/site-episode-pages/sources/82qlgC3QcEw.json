@@ -1,0 +1,3616 @@
+{
+ "id": "82qlgC3QcEw",
+ "title": "How to Learn AI Without Feeling Behind",
+ "lengthSeconds": 2067,
+ "description": "Feeling behind on AI? So are we.\n\nWe're building an AI \"couch to 5K\": a manageable way to understand the language, get comfortable with tools like ChatGPT and Claude, and form our own views on the bigger questions.\n\nIn this episode, we compare what's helping us learn, from explanations built around things we love to small weekly experiments. Mary brings the girly pop energy. Josh confronts his newsletter overload and an app that probably didn't need to be an app.\n\nTry this with us: pick one AI term you keep hearing, ask ChatGPT or Claude to explain it through something you love, then use it on one small, real task this week.\n\nAt the end, we show you our new Learning tab, where you can browse AI terms, vote for topics you want us to cover, and suggest anything we've missed.\n\nCHAPTERS\n00:00 Ask the question anyway\n02:42 From zero to one\n05:32 Fluency, agency and perspective\n08:16 Build an information diet you will use\n10:47 Make the learning stick\n12:42 Build your fluency base\n14:46 Agency: start with one useful thing\n17:19 Solve the problem before building the app\n20:53 Perspective: choose questions that matter\n27:55 What is known, unknown and worth exploring\n30:32 Fact-check and listen to the stakes\n31:57 Keep us honest: measure progress\n32:47 Explore the Learning tab and vote\n\nEXPLORE WITH US\nWebsite: https://outofourdepth.com\nLearning tab and topic requests: https://outofourdepth.com/learning\n\nRESOURCES MENTIONED\nBen's Bites: https://www.bensbites.com\nEthan Mollick / One Useful Thing: https://www.oneusefulthing.org\ntldraw: https://www.tldraw.com\nGallup's April 2026 survey on Gen Z and AI: https://news.gallup.com/poll/708224/gen-adoption-steady-skepticism-climbs.aspx\n\n#AI #Podcast #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/how-to-learn-ai-without-feeling-behind/id6819080935?i=1000796817143",
+ "spotify": null,
+ "transcript": {
+  "source": "01_EPISODES/E007-ai-learning/captions.srt",
+  "sha256": "316418c29e014c66d88a86209ef27e9549e890f24e597d57946e3b37e975ebc7",
+  "version": "v10, the launch cut (E007 README: ASR-assisted backup with five unclear phrases)",
+  "cues": [
+   [
+    0,
+    "Like I don't care. Like I'm gonna ask the"
+   ],
+   [
+    1.9,
+    "questions. I'm gonna, I mean, this podcast is"
+   ],
+   [
+    4.1,
+    "very much like me making a fool of myself in some ways"
+   ],
+   [
+    6.7,
+    ", but I feel like it's so funny and I'm"
+   ],
+   [
+    8.4,
+    "learning a lot. And I just wanna lean into that."
+   ],
+   [
+    17.9,
+    "Hey, what is up?"
+   ],
+   [
+    21,
+    "We are back on this episode of Triple OD"
+   ],
+   [
+    25,
+    "out of our depth."
+   ],
+   [
+    27.1,
+    "We started this podcast a week ago, a week and a half"
+   ],
+   [
+    31,
+    "ago."
+   ],
+   [
+    31.5,
+    "This is Josh and I am Mary Eiland recently married."
+   ],
+   [
+    34.6,
+    "Ooh, hello."
+   ],
+   [
+    37.2,
+    "At Stanford Business School, learning AI out loud."
+   ],
+   [
+    40.6,
+    "Yeah."
+   ],
+   [
+    41.6,
+    "By the end of this episode, our goal is really to first of all validate"
+   ],
+   [
+    45.6,
+    "those of you who"
+   ],
+   [
+    45.9,
+    "might be feeling a little bit of stress around AI and also to give you"
+   ],
+   [
+    49.5,
+    "some really tactical"
+   ],
+   [
+    50.7,
+    "next steps to channel that stress into helping actually launch you up"
+   ],
+   [
+    54.1,
+    "the AI learning curve."
+   ],
+   [
+    55.4,
+    "Yes."
+   ],
+   [
+    56.4,
+    "Yes."
+   ],
+   [
+    57.4,
+    "So Mary, why are people stressed?"
+   ],
+   [
+    58.4,
+    "See, I'm a feeler and you know this, but they might not"
+   ],
+   [
+    62.3,
+    "know this."
+   ],
+   [
+    63.2,
+    "I'm a freaking feeler."
+   ],
+   [
+    64.2,
+    "So if the people are feeling stressed, I'm feeling stressed."
+   ],
+   [
+    67.2,
+    "And I looked up before we got on, if it's just me and to be honest, I"
+   ],
+   [
+    71.1,
+    "knew it wasn't"
+   ],
+   [
+    71.8,
+    "just me, but the numbers are surprising."
+   ],
+   [
+    74.5,
+    "42% of Gen Z, which means 14 to 29."
+   ],
+   [
+    78.5,
+    "Did you know that?"
+   ],
+   [
+    79.5,
+    "So we're Gen Z?"
+   ],
+   [
+    80.5,
+    "Yeah, we're Gen Z."
+   ],
+   [
+    81.5,
+    "Doesn't feel great."
+   ],
+   [
+    82.9,
+    "Are stressed."
+   ],
+   [
+    83.9,
+    "The anger as it relates to AI is increasing."
+   ],
+   [
+    88.1,
+    "There's a bright side, a silver lining, and that's curiosity."
+   ],
+   [
+    92.2,
+    "There's also the biggest number, so almost 50%."
+   ],
+   [
+    96.3,
+    "And we can put all this, all the studies in the show notes."
+   ],
+   [
+    100.4,
+    "But we need to anchor in this curiosity."
+   ],
+   [
+    103.6,
+    "And I need to, and I think a lot of us need to bound our stress and say,"
+   ],
+   [
+    107.7,
+    "okay, we're worried"
+   ],
+   [
+    109.1,
+    "where this is unknown."
+   ],
+   [
+    111.7,
+    "It's almost like the more you dip your toes in, it almost gets more"
+   ],
+   [
+    114.7,
+    "scary."
+   ],
+   [
+    115.3,
+    "And then you have these crazy marketing situations where people are"
+   ],
+   [
+    119.2,
+    "benefiting from causing stress"
+   ],
+   [
+    120.6,
+    "or these crazy kind of things that they're saying."
+   ],
+   [
+    124.7,
+    "And I really want to learn AI."
+   ],
+   [
+    127.1,
+    "I think it's really important that we have diverse voices in AI and"
+   ],
+   [
+    131,
+    "don't have that right"
+   ],
+   [
+    132.2,
+    "now."
+   ],
+   [
+    133.5,
+    "And I want to understand why."
+   ],
+   [
+    136,
+    "And I think this is a big part of it."
+   ],
+   [
+    137.6,
+    "And I think when you look into how do we make things easy to learn,"
+   ],
+   [
+    141.5,
+    "you have to be curious."
+   ],
+   [
+    143,
+    "You have to feel like there's a safe space and you have to have a goal."
+   ],
+   [
+    145.9,
+    "And I think in an environment that"
+   ],
+   [
+    149.8,
+    "is very unknown, there are a lot of"
+   ],
+   [
+    153.8,
+    "fear and crazy"
+   ],
+   [
+    155.5,
+    "takes that if you were to believe it is terrifying."
+   ],
+   [
+    159,
+    "If AI is going to take over the world, I'm scared."
+   ],
+   [
+    163.2,
+    "And so we spent some time before this episode to really outline what"
+   ],
+   [
+    166.6,
+    "does that look like"
+   ],
+   [
+    167.7,
+    "to master AI?"
+   ],
+   [
+    169.1,
+    "How can we get to a point where we feel like we are"
+   ],
+   [
+    173,
+    "really strong voices in this space?"
+   ],
+   [
+    175.9,
+    "We're not close to being there, but I think the metaphor that I run, I"
+   ],
+   [
+    179.8,
+    "love running, I"
+   ],
+   [
+    180.8,
+    "want to bring it back to is when I start back running from"
+   ],
+   [
+    184.7,
+    "zero to one, there's a period"
+   ],
+   [
+    186.7,
+    "there that just sucks."
+   ],
+   [
+    188.5,
+    "It is just painful."
+   ],
+   [
+    189.5,
+    "We're in that."
+   ],
+   [
+    190.9,
+    "We are in the zero to one."
+   ],
+   [
+    192.7,
+    "Okay, maybe it doesn't suck."
+   ],
+   [
+    194.4,
+    "Maybe that's drama."
+   ],
+   [
+    195.4,
+    "But the more I'm learning, the more there's more we"
+   ],
+   [
+    199.3,
+    "could learn."
+   ],
+   [
+    200.2,
+    "Their age just feels vast."
+   ],
+   [
+    202.5,
+    "And I want to get to the point where it's steady state, where because"
+   ],
+   [
+    205.7,
+    "it's such a fast"
+   ],
+   [
+    206.5,
+    "changing world, we won't be able to get to that point and never have to"
+   ],
+   [
+    209.8,
+    "train again."
+   ],
+   [
+    210.7,
+    "But that's like any sport."
+   ],
+   [
+    211.7,
+    "That's like any, you get to a point and then it's like steady state."
+   ],
+   [
+    214.3,
+    "You're not in that painful point."
+   ],
+   [
+    216.1,
+    "And that's what I get to."
+   ],
+   [
+    217.1,
+    "I think there's, we kind of learn structure from our work at Stanford"
+   ],
+   [
+    221.1,
+    "working with the"
+   ],
+   [
+    221.7,
+    "Dean and AI Initiative."
+   ],
+   [
+    223.3,
+    "So I think we can do it."
+   ],
+   [
+    224.3,
+    "We can go into that, but that's a quick backstory."
+   ],
+   [
+    227.8,
+    "I feel like it's"
+   ],
+   [
+    231.8,
+    "been really,"
+   ],
+   [
+    234.5,
+    "relieving is the wrong word,"
+   ],
+   [
+    235.7,
+    "but empowering to almost let go"
+   ],
+   [
+    237.9,
+    "of what people think I should know about AI."
+   ],
+   [
+    240.8,
+    "Like I think in our position at Stanford Business School"
+   ],
+   [
+    244.3,
+    "in what we're doing with our nonprofit,"
+   ],
+   [
+    247.5,
+    "a lot of people come to us for AI advice."
+   ],
+   [
+    249.7,
+    "And I think just kind of sharing,"
+   ],
+   [
+    251.7,
+    "like I'm learning and I'll teach you a word"
+   ],
+   [
+    255.7,
+    "and forget it the next day."
+   ],
+   [
+    256.8,
+    "Like it's so hard to make it stick."
+   ],
+   [
+    259.2,
+    "And I think then it's fun."
+   ],
+   [
+    260.5,
+    "And that's what I want to focus on today"
+   ],
+   [
+    263.9,
+    "is how can we outline it?"
+   ],
+   [
+    265.3,
+    "So we have a clear path and we have a clear goal"
+   ],
+   [
+    267.7,
+    "and hopefully some people can come with us on the journey."
+   ],
+   [
+    270.3,
+    "I love it."
+   ],
+   [
+    271.3,
+    "So consider this your AI couch to 5K."
+   ],
+   [
+    274.7,
+    "And with that, we're gonna go ahead and get started."
+   ],
+   [
+    277.2,
+    "Like Mary mentioned, there's a framework that we use."
+   ],
+   [
+    279,
+    "Couch to 5K, I love that."
+   ],
+   [
+    279.9,
+    "Yeah, I mean, like you said,"
+   ],
+   [
+    280.8,
+    "the hardest part is getting off the couch, right?"
+   ],
+   [
+    282,
+    "Like doing those first steps."
+   ],
+   [
+    283.5,
+    "But once you get the first run in,"
+   ],
+   [
+    285.3,
+    "got something under your belt,"
+   ],
+   [
+    286.4,
+    "then it's just starting to build that repeatable"
+   ],
+   [
+    289.4,
+    "kind of routine."
+   ],
+   [
+    290.2,
+    "How do you not get intimidated?"
+   ],
+   [
+    291.5,
+    "Like you don't have to be confident."
+   ],
+   [
+    293.1,
+    "But just how do I not get intimidated?"
+   ],
+   [
+    295.1,
+    "And I'll be in rooms."
+   ],
+   [
+    296,
+    "Like I'll be at rooms in school surrounded by"
+   ],
+   [
+    300,
+    "men"
+   ],
+   [
+    300.1,
+    "where I feel like they're just like,"
+   ],
+   [
+    301.7,
+    "you know, laboring every X, Y and point."
+   ],
+   [
+    304.9,
+    "And I don't feel like I'm with it."
+   ],
+   [
+    307.4,
+    "And I think it's almost fun to just like let go of"
+   ],
+   [
+    311.4,
+    "it."
+   ],
+   [
+    311.6,
+    "Like I don't care."
+   ],
+   [
+    312.6,
+    "Like I'm gonna ask the questions."
+   ],
+   [
+    313.9,
+    "I'm gonna, I mean, this podcast is very much like me making"
+   ],
+   [
+    317.4,
+    "a fool of myself in some ways,"
+   ],
+   [
+    318.3,
+    "but I feel like it's so funny and I'm learning a lot."
+   ],
+   [
+    320.9,
+    "And I just wanna lean into that."
+   ],
+   [
+    322.3,
+    "Yeah, totally."
+   ],
+   [
+    323.7,
+    "We're definitely in the learning process with everybody else."
+   ],
+   [
+    325.7,
+    "And that's part of what makes it stressful,"
+   ],
+   [
+    327.4,
+    "but also part of what makes it fun is like,"
+   ],
+   [
+    329.3,
+    "nobody really has this all figured out."
+   ],
+   [
+    331.3,
+    "So it's anybody's kind of subject to answer it."
+   ],
+   [
+    333.5,
+    "So with that, maybe let's transition into chatting"
+   ],
+   [
+    335.8,
+    "through a little bit of how we think about AI"
+   ],
+   [
+    338.4,
+    "and keeping up to date across the different dimensions."
+   ],
+   [
+    340.3,
+    "And we'll borrow from a framework that we've kind of helped"
+   ],
+   [
+    343.1,
+    "build out for the AI@GSB programming"
+   ],
+   [
+    345.5,
+    "at Stanford Business School,"
+   ],
+   [
+    346.8,
+    "that I think is helpful just to segment out"
+   ],
+   [
+    348.5,
+    "what does it actually mean to keep up?"
+   ],
+   [
+    349.7,
+    "Yeah."
+   ],
+   [
+    350.6,
+    "So the three kind of core pillars"
+   ],
+   [
+    352.4,
+    "that we chat about a lot in that program"
+   ],
+   [
+    354,
+    "are fluency, agency, and then perspectives."
+   ],
+   [
+    358.2,
+    "And I kid you not, it was not till like three weeks"
+   ],
+   [
+    362.2,
+    "ago."
+   ],
+   [
+    362.4,
+    "And we've been going through this for a second"
+   ],
+   [
+    364.5,
+    "that like stuck with me."
+   ],
+   [
+    366.2,
+    "And I always got to put things in metaphor."
+   ],
+   [
+    368.9,
+    "So this time I think about it."
+   ],
+   [
+    370,
+    "I think the first bucket agency,"
+   ],
+   [
+    373.1,
+    "oh, the first bucket fluency,"
+   ],
+   [
+    376.6,
+    "it's how you fluent in the AI language."
+   ],
+   [
+    379.7,
+    "How are you fluent in Spanish?"
+   ],
+   [
+    381.1,
+    "It was my first language, not to flex, forgot it all."
+   ],
+   [
+    383.9,
+    "But how in AI, how am I fluent?"
+   ],
+   [
+    386.7,
+    "How can I speak that I can try to know the terms?"
+   ],
+   [
+    389.9,
+    "Agency is how do I apply that?"
+   ],
+   [
+    392,
+    "How do I, now that I know what an agent means,"
+   ],
+   [
+    395.5,
+    "how do I literally make an agent in a cloud?"
+   ],
+   [
+    399,
+    "And then perspective is now that I know"
+   ],
+   [
+    401.7,
+    "the words of the language and how to apply it,"
+   ],
+   [
+    404.4,
+    "how do I have a unique perspective about it?"
+   ],
+   [
+    406.4,
+    "There's so many, especially in this space,"
+   ],
+   [
+    408.5,
+    "AI is gonna take over the world and kill us all."
+   ],
+   [
+    411.7,
+    "And we're gonna live miserable lives."
+   ],
+   [
+    414.2,
+    "And then there's like,"
+   ],
+   [
+    415,
+    "it's gonna save everyone in climate change"
+   ],
+   [
+    416.8,
+    "and we'll all live happily ever after."
+   ],
+   [
+    418.7,
+    "And like, how do we form our own opinions?"
+   ],
+   [
+    420.7,
+    "Obviously that's like the extremes,"
+   ],
+   [
+    422.1,
+    "but also on data centers or safety or"
+   ],
+   [
+    426.1,
+    "like,"
+   ],
+   [
+    426.2,
+    "there's all these nuanced conversations"
+   ],
+   [
+    428.6,
+    "But I wanna know from you,"
+   ],
+   [
+    429.7,
+    "what within those three buckets,"
+   ],
+   [
+    431.9,
+    "do you feel like we need to get to,"
+   ],
+   [
+    434.4,
+    "to be out of this zero to one phase"
+   ],
+   [
+    438.3,
+    "and be starting to work in the maintenance phase?"
+   ],
+   [
+    441,
+    "Yeah, so I feel like within the first bucket fluency,"
+   ],
+   [
+    443.9,
+    "to your point, it's just building a basic understanding of,"
+   ],
+   [
+    446.1,
+    "what is the terminology?"
+   ],
+   [
+    447,
+    "How does this technology actually work?"
+   ],
+   [
+    448.4,
+    "What are kind of the key abbreviated parts of the history"
+   ],
+   [
+    451.3,
+    "that are relevant to know in terms of how did we get"
+   ],
+   [
+    453.3,
+    "where we are now, where we headed next?"
+   ],
+   [
+    455.1,
+    "History, we're gonna have to make into a good story"
+   ],
+   [
+    457.2,
+    "'cause that, my friends, is not fun."
+   ],
+   [
+    459,
+    "Yeah, we'll catch that one in a future episode."
+   ],
+   [
+    461.8,
+    "But I think fluency is all about, like you said,"
+   ],
+   [
+    463.8,
+    "just being able to become a part of the conversation,"
+   ],
+   [
+    465.6,
+    "feeling like you can hang"
+   ],
+   [
+    466.8,
+    "when people are tossing around the buzzwords"
+   ],
+   [
+    468.9,
+    "and kind of stay with it. - What is AGI?"
+   ],
+   [
+    472.5,
+    "So yeah, exactly."
+   ],
+   [
+    473.6,
+    "So, you know, the terms change month to month."
+   ],
+   [
+    476.2,
+    "There's always like agents"
+   ],
+   [
+    477.3,
+    "is definitely the word of the year."
+   ],
+   [
+    479.1,
+    "I feel like last year,"
+   ],
+   [
+    480,
+    "people were starting to talk about it,"
+   ],
+   [
+    481.3,
+    "but that's because--"
+   ],
+   [
+    482.2,
+    "a lot bigger part of the discourse. And so the exact kind of vocabulary"
+   ],
+   [
+    485.2,
+    "and like curriculum,"
+   ],
+   [
+    485.9,
+    "if you will, definitely shifts over time. Yeah. But I feel like the"
+   ],
+   [
+    488.9,
+    "best ways that I've seen to"
+   ],
+   [
+    490.4,
+    "stay up to date with that is just following people in the space through"
+   ],
+   [
+    493.8,
+    "different channels. Yeah. So I"
+   ],
+   [
+    497,
+    "I actually used to follow a couple newsletters and I would read them"
+   ],
+   [
+    500.2,
+    "really consistently. And then I,"
+   ],
+   [
+    501.9,
+    "you know, found other ones that were cool and end up subscribing to"
+   ],
+   [
+    503.9,
+    "like 10 or 15. And it just"
+   ],
+   [
+    504.9,
+    "became too much. Yeah. And so it was so overwhelming that I just"
+   ],
+   [
+    507.7,
+    "stopped reading them at all. Yeah."
+   ],
+   [
+    510,
+    "So what I have now is I have one newsletter that's just a"
+   ],
+   [
+    514,
+    "kind of scheduled routine or task"
+   ],
+   [
+    516.7,
+    "and Claude, which we can chat more about in a future episode, but"
+   ],
+   [
+    519.2,
+    "essentially I just have"
+   ],
+   [
+    519.9,
+    "a scheduled task that once a day, read through all my newsletters and"
+   ],
+   [
+    523.3,
+    "summarizes them into one"
+   ],
+   [
+    524.7,
+    "really short bite sized one with just the most critical information."
+   ],
+   [
+    527.3,
+    "And so, you know, that's"
+   ],
+   [
+    529.5,
+    "essentially aggregating all the information that different folks are"
+   ],
+   [
+    532,
+    "talking about in terms of"
+   ],
+   [
+    533.3,
+    "what are the new tools or the new trends. See, I'm, I"
+   ],
+   [
+    537.2,
+    "love that for you. And like you"
+   ],
+   [
+    539.1,
+    "actually do it. I don't. And so what would you"
+   ],
+   [
+    542.9,
+    "suggest for someone like me? If I make a"
+   ],
+   [
+    545.6,
+    "newsletter, I'm not going to listen to it. I think the, I think I did"
+   ],
+   [
+    549.2,
+    "the same thing. I signed up for"
+   ],
+   [
+    550.6,
+    "18 newsletters. I stopped. I haven't really"
+   ],
+   [
+    554.4,
+    "had that unlock of this is how I'm going to follow"
+   ],
+   [
+    557.8,
+    "along. I think I really like Ben's bites. I think"
+   ],
+   [
+    561.6,
+    "there's like certain newsletters. I like Claire Vo"
+   ],
+   [
+    565.6,
+    "on YouTube. I think what I"
+   ],
+   [
+    568.6,
+    "struggle with is my little ADHD brain"
+   ],
+   [
+    572.7,
+    "is like, Oh, this is cool."
+   ],
+   [
+    574.5,
+    "This is cool. Oh, this is cool. And I go down a million rabbit holes,"
+   ],
+   [
+    577.5,
+    "but it almost in doing"
+   ],
+   [
+    579.8,
+    "that then puts me behind a few days because I'm, I go to an, and then"
+   ],
+   [
+    582.6,
+    "it's overwhelming. It's like,"
+   ],
+   [
+    584.5,
+    "it's like I, but of this entire ecosystem, how do I get to the"
+   ],
+   [
+    588.4,
+    "zero to one? I feel like I get to the,"
+   ],
+   [
+    591.5,
+    "the five of a segment of it. And then, and then I just, it's, it's"
+   ],
+   [
+    595.4,
+    "discouraging. So I'm trying"
+   ],
+   [
+    597.9,
+    "to think of a way to like make that better. Yeah. I mean, I"
+   ],
+   [
+    601.6,
+    "think one thing that might make sense,"
+   ],
+   [
+    604.4,
+    "especially for folks that are earlier on is choosing just a select few"
+   ],
+   [
+    607.8,
+    "folks to follow."
+   ],
+   [
+    608.6,
+    "So I think to your point, what's great about Ben's bites, which Ben Tossell,"
+   ],
+   [
+    612.8,
+    "our friend at this point,"
+   ],
+   [
+    614.3,
+    "who, you know, came to help with the recent session at Stanford, what's"
+   ],
+   [
+    617.1,
+    "great is that he"
+   ],
+   [
+    617.9,
+    "is watching everything on Twitter and everything in the space. And he's"
+   ],
+   [
+    621.1,
+    "really consolidating. Like"
+   ],
+   [
+    622.6,
+    "here are the things that I think are actually worth following, worth"
+   ],
+   [
+    624.7,
+    "experimenting with, et cetera."
+   ],
+   [
+    626.3,
+    "Yeah. I think that one other person that I'll toss in there is Ethan"
+   ],
+   [
+    628.6,
+    "Malik, who is a professor at"
+   ],
+   [
+    630,
+    "Wharton. And I think just does a really, really good job. He puts out"
+   ],
+   [
+    633.1,
+    "essentially once a quarter"
+   ],
+   [
+    634.5,
+    "his guide on what AI models and tools to be using for what"
+   ],
+   [
+    638.3,
+    "tasks this quarter. And so it's one of"
+   ],
+   [
+    640.5,
+    "those things where you don't have to follow it every day. You can just"
+   ],
+   [
+    643.6,
+    "check in once a quarter"
+   ],
+   [
+    644.7,
+    "and get his perspective on, Oh, are there new models I should be"
+   ],
+   [
+    647,
+    "testing out for different stuff?"
+   ],
+   [
+    648.3,
+    "I think for me, what I need to probably do is, um,"
+   ],
+   [
+    652.5,
+    "do a routine like you're talking about. And"
+   ],
+   [
+    654.4,
+    "it's pretty routines are simple. They're just, um, if you were to do a"
+   ],
+   [
+    657.7,
+    "chat, but it just schedules"
+   ],
+   [
+    659.1,
+    "a chat to run, um, every morning or night or whenever you just"
+   ],
+   [
+    663,
+    "decide when to do it."
+   ],
+   [
+    664.5,
+    "I think I just have to make a podcast version of it. Totally. Um,"
+   ],
+   [
+    668.5,
+    "to, to then do the right workouts."
+   ],
+   [
+    670.9,
+    "I think what I struggle with is it just gets bland."
+   ],
+   [
+    675.2,
+    "Like I need the examples. I need, I need to put"
+   ],
+   [
+    677.5,
+    "it in a podcast and tell it, do it in Call Her Daddy style. Like do it,"
+   ],
+   [
+    681.4,
+    "make it fun. I want the"
+   ],
+   [
+    682.9,
+    "tea. I want the drama in like, I mean, I love an Ethan Mollick,"
+   ],
+   [
+    686.8,
+    "but like, I'm not going to be like,"
+   ],
+   [
+    692.1,
+    "you know, holy, like I don't want to, you know, it's"
+   ],
+   [
+    696,
+    "a lot to absorb, especially if you're"
+   ],
+   [
+    697.3,
+    "listening to it at the gym or something. Man after man, after man."
+   ],
+   [
+    700.1,
+    "Sometimes I just want a"
+   ],
+   [
+    701.1,
+    "little girly pop energy. Yeah. So I think that's a great idea. In that"
+   ],
+   [
+    704.8,
+    "routine telling it, make this"
+   ],
+   [
+    707.3,
+    "whatever, give me the tea, make it juicy, make it dramatic,"
+   ],
+   [
+    710.7,
+    "deliver it to me. And"
+   ],
+   [
+    712.2,
+    "there's plenty of creators who are, and that's what's fun. It's like,"
+   ],
+   [
+    714.5,
+    "you can literally say"
+   ],
+   [
+    716.1,
+    "in, in when you're making it like pull from girls gotta eat or"
+   ],
+   [
+    720,
+    "call her daddy or"
+   ],
+   [
+    721.1,
+    "morbid wives and like bring it in that style. And that's like,"
+   ],
+   [
+    725,
+    "that's fun. Yeah. Yeah, exactly."
+   ],
+   [
+    727.7,
+    "And something we were talking about earlier is we want to, in terms of"
+   ],
+   [
+    731.2,
+    "actually knowing that we're"
+   ],
+   [
+    732.2,
+    "learning the terms and tracking everything sort of build out a"
+   ],
+   [
+    735.5,
+    "vocabulary list almost of like,"
+   ],
+   [
+    737,
+    "here's all the things that we should be knowing and, you know, add to"
+   ],
+   [
+    740.2,
+    "it over time based on the new"
+   ],
+   [
+    742.9,
+    "buzzwords and trends that are coming up. And then, you know, you can go"
+   ],
+   [
+    745.7,
+    "into a voice agent and say,"
+   ],
+   [
+    747.4,
+    "Hey, I really love baseball. Can you teach me these terms with like"
+   ],
+   [
+    751.4,
+    "baseball analogies or,"
+   ],
+   [
+    752.9,
+    "you know, use baseball as the context, you know, for you, it"
+   ],
+   [
+    756.7,
+    "might be in Mormon wives style,"
+   ],
+   [
+    758.8,
+    "deliver these topics to me. And so I think it's just a cool opportunity."
+   ],
+   [
+    762.8,
+    "Okay."
+   ],
+   [
+    762.9,
+    "So fluency is how do you speak the language?"
+   ],
+   [
+    765.5,
+    "Can you hang in a conversation, get the hang of the terminology, you know, all the buzzwords"
+   ],
+   [
+    770.9,
+    "and kind of know that just what's going on."
+   ],
+   [
+    773.6,
+    "I don't think there's that much."
+   ],
+   [
+    774.1,
+    "I just think I've under invested in them."
+   ],
+   [
+    776,
+    "Yeah."
+   ],
+   [
+    776.9,
+    "No, I think it feels like a lot in healthcare."
+   ],
+   [
+    779.9,
+    "Yeah, it's true."
+   ],
+   [
+    780.7,
+    "It's just like ramping up in any other industry."
+   ],
+   [
+    782.4,
+    "Like if you spend a couple of days and build out primers and, you know, talk back and forth"
+   ],
+   [
+    786.6,
+    "with someone, you can get up to speed pretty quickly there."
+   ],
+   [
+    788.6,
+    "Yeah."
+   ],
+   [
+    788.6,
+    "Yeah."
+   ],
+   [
+    789,
+    "There'll be new terms that come along, but they come and go."
+   ],
+   [
+    791.1,
+    "And so it's really, I feel like once you get that base too, then it's so much easier to"
+   ],
+   [
+    795.2,
+    "follow when you're seeing stuff on the news or seeing people posting on X."
+   ],
+   [
+    798.1,
+    "We should do one episode that we just like fricking crank on these."
+   ],
+   [
+    802.5,
+    "Yeah."
+   ],
+   [
+    803.2,
+    "We're like, these are all the words that we possibly need to know in the ecosystem."
+   ],
+   [
+    806.9,
+    "Yeah."
+   ],
+   [
+    807.2,
+    "This will be a doozy."
+   ],
+   [
+    808.6,
+    "Just like, just knock them out, lock in."
+   ],
+   [
+    810.9,
+    "And then it's a test at the end and we literally test."
+   ],
+   [
+    813.8,
+    "I love that."
+   ],
+   [
+    814.4,
+    "Until we get there."
+   ],
+   [
+    815.3,
+    "Awesome."
+   ],
+   [
+    815.8,
+    "So that's fluency."
+   ],
+   [
+    816.8,
+    "We'll dive deeper there in a future episode."
+   ],
+   [
+    818.9,
+    "think to wrap us up on the fluency"
+   ],
+   [
+    822.9,
+    "piece, the kind of notes that I had when I was in"
+   ],
+   [
+    825.6,
+    "class is like, I want to know the tools, the terms and the"
+   ],
+   [
+    829.5,
+    "frameworks."
+   ],
+   [
+    830.7,
+    "And this goes from everything from like, how do we speak the"
+   ],
+   [
+    834.3,
+    "language in the, not just"
+   ],
+   [
+    835.9,
+    "like the AI model itself, but in what's like building towards it."
+   ],
+   [
+    839.3,
+    "So like the data centers, and in the really the"
+   ],
+   [
+    843.3,
+    "stack of AI, I think from like how we"
+   ],
+   [
+    846.5,
+    "interact with it on like a watch or a app or sunglasses,"
+   ],
+   [
+    850.7,
+    "Meta glasses too, where does"
+   ],
+   [
+    853.1,
+    "it start?"
+   ],
+   [
+    854.1,
+    "And I think that combined with the ecosystem of"
+   ],
+   [
+    857.9,
+    "what are the tools and the terminology"
+   ],
+   [
+    861.2,
+    "across the stack and the ecosystem, like if I had all of that,"
+   ],
+   [
+    865.4,
+    "I think I feel so much"
+   ],
+   [
+    866.8,
+    "more equipped to then go into agency where we"
+   ],
+   [
+    870.6,
+    "can really apply it."
+   ],
+   [
+    872.6,
+    "I think a lot of that is just practice and it's that almost feels"
+   ],
+   [
+    876.5,
+    "like the easiest bucket"
+   ],
+   [
+    877.9,
+    "for me because it feels crazy."
+   ],
+   [
+    879.7,
+    "And then you like, there's nothing stopping you, Claude, just Claude,"
+   ],
+   [
+    883.6,
+    "chat, Gemini, whatever"
+   ],
+   [
+    885,
+    "you're using, like literally just walks you through it"
+   ],
+   [
+    887.3,
+    "I"
+   ],
+   [
+    887.9,
+    "almost just like want to say as little as possible about what I've"
+   ],
+   [
+    891.5,
+    "built with AI because I think even saying that is intimidating because"
+   ],
+   [
+    895.5,
+    "You realize that like you literally just hey"
+   ],
+   [
+    899.8,
+    "Claude talk me through this"
+   ],
+   [
+    901.1,
+    "but how we build it and and to be honest that like setup is sometimes"
+   ],
+   [
+    905.2,
+    "annoying like"
+   ],
+   [
+    907.6,
+    "Like debugging which basically just means when there's an error but it's"
+   ],
+   [
+    911.9,
+    "like once you do a few projects"
+   ],
+   [
+    914.6,
+    "Yeah, then you're good"
+   ],
+   [
+    915.8,
+    "then you you you know how to connect it to whatever you're trying to"
+   ],
+   [
+    919.2,
+    "connect it and and"
+   ],
+   [
+    920.4,
+    "How to do that and even to do that it talks you through all of them."
+   ],
+   [
+    924,
+    "Yeah"
+   ],
+   [
+    924.2,
+    "And on the agency side, I feel like we're really talking about just any"
+   ],
+   [
+    927.7,
+    "kind of making"
+   ],
+   [
+    928.7,
+    "these AI tools actually useful for you."
+   ],
+   [
+    930.8,
+    "So it could be like building out some kind of project or website, but"
+   ],
+   [
+    933.3,
+    "it's also just"
+   ],
+   [
+    933.9,
+    "as simple as like getting the experience of going back and forth."
+   ],
+   [
+    936.7,
+    "It's like the mindset."
+   ],
+   [
+    937.7,
+    "Yeah."
+   ],
+   [
+    938.7,
+    "It's like the mindset of I want to do something or I have a problem"
+   ],
+   [
+    942.8,
+    "or I want to do something."
+   ],
+   [
+    944.4,
+    "How do I do it?"
+   ],
+   [
+    945.4,
+    "Who do I turn to?"
+   ],
+   [
+    946.4,
+    "Do I turn to you to ask you how to do it or do I turn to Claude to ask"
+   ],
+   [
+    949.3,
+    "it how to do it?"
+   ],
+   [
+    950.2,
+    "Yeah."
+   ],
+   [
+    951.2,
+    "Like how do I define the problem?"
+   ],
+   [
+    952.9,
+    "And then how do I execute on that?"
+   ],
+   [
+    954.8,
+    "And I think that is something that I think it's easier to take for"
+   ],
+   [
+    958.3,
+    "granted once you do"
+   ],
+   [
+    959.5,
+    "it a few times, but doing it a few times is actually like, you know, it's"
+   ],
+   [
+    962.9,
+    "hard to do."
+   ],
+   [
+    963.6,
+    "So what are your tips then or like what you've done in the past or what"
+   ],
+   [
+    966.2,
+    "you want to do in"
+   ],
+   [
+    967,
+    "the future in terms of building that muscle around the agency, getting"
+   ],
+   [
+    969.7,
+    "more comfortable"
+   ],
+   [
+    970.5,
+    "using these tools for different things?"
+   ],
+   [
+    972,
+    "I think I want to probably build, you know, one"
+   ],
+   [
+    975.7,
+    "thing a week and run just like fun thing"
+   ],
+   [
+    978.8,
+    "to do."
+   ],
+   [
+    979.8,
+    "Like we did our website."
+   ],
+   [
+    980.8,
+    "Yeah."
+   ],
+   [
+    981.8,
+    "It's going to be fun to do."
+   ],
+   [
+    982.8,
+    "Ben Tossell to this fun little, little mascot or like just like"
+   ],
+   [
+    986.3,
+    "little things that you're"
+   ],
+   [
+    987.9,
+    "you're working in, in Claude, chat, whatever you want to do."
+   ],
+   [
+    991.7,
+    "And so in my mind, I can like frame this as that is how do I have chat"
+   ],
+   [
+    995.5,
+    "be my coach on"
+   ],
+   [
+    996.4,
+    "how to build it and then how to build it better."
+   ],
+   [
+    998.5,
+    "Right?"
+   ],
+   [
+    999,
+    "Like if I'm trying to solve this problem and I think it's best solved"
+   ],
+   [
+    1002.5,
+    "building out an app,"
+   ],
+   [
+    1004,
+    "like what if I don't need that?"
+   ],
+   [
+    1005.7,
+    "What if I literally just need a very simple solution"
+   ],
+   [
+    1009.8,
+    "that connects to my Gmail?"
+   ],
+   [
+    1012.1,
+    "And I think like that's what I want to get better at is like really"
+   ],
+   [
+    1015.1,
+    "thinking through"
+   ],
+   [
+    1016.1,
+    "that the process, because like once you tell chat to build a few"
+   ],
+   [
+    1020.2,
+    "things, like it'll build"
+   ],
+   [
+    1021.9,
+    "like and it will build for the next person that type something"
+   ],
+   [
+    1025.7,
+    "into the chat."
+   ],
+   [
+    1026.9,
+    "Like I think our value will become how do we like creatively"
+   ],
+   [
+    1030.9,
+    "think about the process"
+   ],
+   [
+    1032.6,
+    "and ask the questions that like lead to things that like actually"
+   ],
+   [
+    1036.7,
+    "add value and aren't just"
+   ],
+   [
+    1038.2,
+    "adding complexity."
+   ],
+   [
+    1039.2,
+    "Yeah, totally."
+   ],
+   [
+    1040.1,
+    "Like it sounds like you'd want to build right away, but then you do it"
+   ],
+   [
+    1043.4,
+    "and you realize you"
+   ],
+   [
+    1044.4,
+    "just built out like the most complex app ever."
+   ],
+   [
+    1046.4,
+    "And it doesn't really solve the problem that you started out with."
+   ],
+   [
+    1048.5,
+    "I feel like it's a little bit like when we did the El Cruce training"
+   ],
+   [
+    1051.5,
+    "plan, like we just"
+   ],
+   [
+    1052.4,
+    "kind of had it go."
+   ],
+   [
+    1053.8,
+    "And if we had been a little bit more thoughtful upfront and taking a"
+   ],
+   [
+    1056.1,
+    "little bit more time"
+   ],
+   [
+    1056.8,
+    "to think through what do we actually want out of this?"
+   ],
+   [
+    1058.6,
+    "What are our goals, et cetera?"
+   ],
+   [
+    1059.6,
+    "We probably could have gotten to a better result definitely more"
+   ],
+   [
+    1062,
+    "quickly."
+   ],
+   [
+    1062.4,
+    "So I feel like that's true whenever you're trying to build some new"
+   ],
+   [
+    1064.7,
+    "thing."
+   ],
+   [
+    1065,
+    "But like you were saying, I think a lot of agency is really just"
+   ],
+   [
+    1067.3,
+    "building that muscle"
+   ],
+   [
+    1068.1,
+    "of getting used to the fact that when you run into an issue, you don't"
+   ],
+   [
+    1071.4,
+    "know what to"
+   ],
+   [
+    1071.9,
+    "do."
+   ],
+   [
+    1072.9,
+    "Like you can literally just take a screenshot, send it to Claude and"
+   ],
+   [
+    1075.1,
+    "ask how do I fix this?"
+   ],
+   [
+    1076.1,
+    "Like literally when we're trying to get the lighting of our camera,"
+   ],
+   [
+    1078.4,
+    "right?"
+   ],
+   [
+    1078.6,
+    "We're like sending a screenshot of the app and like, what do we do with"
+   ],
+   [
+    1081.5,
+    "the saturation?"
+   ],
+   [
+    1082.2,
+    "What do we do with the exposure, et cetera?"
+   ],
+   [
+    1083.2,
+    "Do we turn off this light?"
+   ],
+   [
+    1084.2,
+    "Do we turn off that?"
+   ],
+   [
+    1085.2,
+    "Like, yeah, it's so fun."
+   ],
+   [
+    1086.2,
+    "It's so fun to go back and forth."
+   ],
+   [
+    1088.8,
+    "And I think that, and then we talked a little bit about voice mode."
+   ],
+   [
+    1091.4,
+    "When I was [unclear] this episode, I was like, okay, this is what we want"
+   ],
+   [
+    1094.7,
+    "to talk about."
+   ],
+   [
+    1095.5,
+    "Like [unclear] put it in the story beats, how many like organize my"
+   ],
+   [
+    1098,
+    "thoughts."
+   ],
+   [
+    1098.7,
+    "And I think that is, that's like in my mind,"
+   ],
+   [
+    1102.8,
+    "like the core of agency."
+   ],
+   [
+    1105.4,
+    "And I actually, I think that is the bucket I feel the most"
+   ],
+   [
+    1108.9,
+    "confident in."
+   ],
+   [
+    1110.1,
+    "And I think it's almost the easiest to build that confidence in."
+   ],
+   [
+    1112.8,
+    "Whereas I think."
+   ],
+   [
+    1113.8,
+    "Cause it's just reps."
+   ],
+   [
+    1114.8,
+    "It's just reps and making it a part of your routine, figuring out how"
+   ],
+   [
+    1117.9,
+    "you can fit it in"
+   ],
+   [
+    1118.6,
+    "to actually be useful for you."
+   ],
+   [
+    1120.1,
+    "Yeah."
+   ],
+   [
+    1121.1,
+    "Um, yeah, I love the idea of like build one thing a week."
+   ],
+   [
+    1123,
+    "I feel like last spring I got into a super intense mode where I was"
+   ],
+   [
+    1125.9,
+    "like every day I'm"
+   ],
+   [
+    1126.9,
+    "going to build something."
+   ],
+   [
+    1127.9,
+    "And it was mostly most nights I would just send it off and make some"
+   ],
+   [
+    1131,
+    "random useless video"
+   ],
+   [
+    1132.1,
+    "game."
+   ],
+   [
+    1133.1,
+    "But it was so cool to wake up in the morning and just like see what it"
+   ],
+   [
+    1135.1,
+    "made."
+   ],
+   [
+    1135.3,
+    "And it just gets your brain, you know, used to coming up with new"
+   ],
+   [
+    1139.1,
+    "ideas and just imagining"
+   ],
+   [
+    1140.8,
+    "what's possible with it."
+   ],
+   [
+    1142.2,
+    "And then you can translate it into, okay, what are the actual like"
+   ],
+   [
+    1144.7,
+    "things day to day"
+   ],
+   [
+    1145.3,
+    "that are really annoying?"
+   ],
+   [
+    1146.7,
+    "Like I don't want to have to do all my email inbox triage."
+   ],
+   [
+    1149.2,
+    "And so you had a really cool system you set up that I've now kind of"
+   ],
+   [
+    1152.2,
+    "stolen of labeling"
+   ],
+   [
+    1153.3,
+    "and archiving and helping."
+   ],
+   [
+    1154.9,
+    "And I think something I tried today for the first time is"
+   ],
+   [
+    1159.1,
+    "when we're doing cases for school,"
+   ],
+   [
+    1161.3,
+    "I always have to tell it a million times, put it in diagrams, put it in"
+   ],
+   [
+    1164.8,
+    "a framework,"
+   ],
+   [
+    1165.3,
+    "to visualize it. And I asked it, I was like, \"What"
+   ],
+   [
+    1169.6,
+    "can you do?\""
+   ],
+   [
+    1170.9,
+    "what app is out there?"
+   ],
+   [
+    1171.8,
+    "What can you do that makes it into like a drawing?"
+   ],
+   [
+    1173.9,
+    "Like, like how Ben has it?"
+   ],
+   [
+    1175.3,
+    "Like it, like you can visually see it."
+   ],
+   [
+    1177.7,
+    "And it's just called like tldraw."
+   ],
+   [
+    1179.8,
+    "And now I use it all the time."
+   ],
+   [
+    1181.3,
+    "And by all the time, I meant for like the last four hours and for this"
+   ],
+   [
+    1184.2,
+    "episode."
+   ],
+   [
+    1184.8,
+    "And it's like, immediately I just say it once and I'll probably use it"
+   ],
+   [
+    1188.1,
+    "now for all my cases"
+   ],
+   [
+    1189.2,
+    "for school and like all that."
+   ],
+   [
+    1190.4,
+    "And it's, it's like little things."
+   ],
+   [
+    1191.4,
+    "So how does it work?"
+   ],
+   [
+    1192.3,
+    "So you would ask, Claude, you would send it kind of like your bullets"
+   ],
+   [
+    1195.1,
+    "or your whatever"
+   ],
+   [
+    1195.9,
+    "handwritten notes and then ask it to convert it into tldraw, which is"
+   ],
+   [
+    1199.4,
+    "a more like visual"
+   ],
+   [
+    1200.4,
+    "format with slides and diagrams and stuff."
+   ],
+   [
+    1203.2,
+    "And then you would actually open it up and in tldraw you can write"
+   ],
+   [
+    1206.4,
+    "with your pencil"
+   ],
+   [
+    1207.3,
+    "on your iPad."
+   ],
+   [
+    1208.3,
+    "So tldraw, it's like almost like opening a PDF."
+   ],
+   [
+    1210.2,
+    "So I opened it back in my Notability where I take all my notes."
+   ],
+   [
+    1213.7,
+    "And that's when I was like drawing all over it and I was like marking"
+   ],
+   [
+    1216,
+    "it up, leaving comments"
+   ],
+   [
+    1216.9,
+    "essentially for things to fit."
+   ],
+   [
+    1217.9,
+    "Totally."
+   ],
+   [
+    1218.9,
+    "And I was, I was adjusting and I was like, come up with"
+   ],
+   [
+    1222.8,
+    "more fun ideas."
+   ],
+   [
+    1224.2,
+    "I have a whole like section on what would the world look like in 10"
+   ],
+   [
+    1226.7,
+    "years."
+   ],
+   [
+    1227.2,
+    "And then I like said it was enough colors."
+   ],
+   [
+    1229.7,
+    "And now it came like with this and it's really visualizing everything"
+   ],
+   [
+    1232.1,
+    "out."
+   ],
+   [
+    1232.5,
+    "And I think that's so fun."
+   ],
+   [
+    1234.7,
+    "It, like you can make it work how you want to."
+   ],
+   [
+    1238.3,
+    "And I think that's, it makes it more fun."
+   ],
+   [
+    1241.7,
+    "And that's, that's agency."
+   ],
+   [
+    1242.7,
+    "Like it's not just like building another freaking app or a website."
+   ],
+   [
+    1245.9,
+    "Agency is really about building that muscle of using these tools day to day, whether"
+   ],
+   [
+    1249,
+    "it's building out something or just working it into your daily life, your daily"
+   ],
+   [
+    1252.3,
+    "routine, making it work for you."
+   ],
+   [
+    1254.1,
+    "And then the third bucket is perspective."
+   ],
+   [
+    1256.1,
+    "And this, I think we kind of see as building on top of the fluency, like once you can"
+   ],
+   [
+    1260.7,
+    "speak the basic language, this is actually going a little bit deeper to"
+   ],
+   [
+    1263.2,
+    "understand, okay,"
+   ],
+   [
+    1264.1,
+    "what are the impacts of this technology on the world and the workplace"
+   ],
+   [
+    1268,
+    "and learning enough"
+   ],
+   [
+    1269.3,
+    "about the trade-offs and the like messy realities to then have an"
+   ],
+   [
+    1272.9,
+    "informed opinion on, for example,"
+   ],
+   [
+    1275.1,
+    "how is AI going to affect your industry or"
+   ],
+   [
+    1278.8,
+    "your role or society?"
+   ],
+   [
+    1281,
+    "So topics like the environmental trade- offs of"
+   ],
+   [
+    1284.8,
+    "AI or data privacy and security, or people"
+   ],
+   [
+    1288.4,
+    "now there's a lot of talk about data centers."
+   ],
+   [
+    1291.4,
+    "Policy."
+   ],
+   [
+    1292.4,
+    "Exactly."
+   ],
+   [
+    1293.4,
+    "Exactly."
+   ],
+   [
+    1294.4,
+    "But yeah, all these like hot topics and some of it too is more basic."
+   ],
+   [
+    1298.3,
+    "It's just like we were in consulting before."
+   ],
+   [
+    1300.3,
+    "What is consulting going to look like in five years and 10 years?"
+   ],
+   [
+    1302.9,
+    "Like if we're trying to be entrepreneurs, what does it mean to build a"
+   ],
+   [
+    1305.5,
+    "company in the age"
+   ],
+   [
+    1306.3,
+    "of AI?"
+   ],
+   [
+    1307.3,
+    "Just like having enough knowledge."
+   ],
+   [
+    1309.9,
+    "Having spent enough time exploring these types of questions to be able"
+   ],
+   [
+    1313.1,
+    "to then have a take."
+   ],
+   [
+    1316,
+    "Because there's so many people."
+   ],
+   [
+    1317,
+    "And not to be great, but just to learn with people."
+   ],
+   [
+    1319.4,
+    "I think it's impossible to be in these conversations when you don't"
+   ],
+   [
+    1323.2,
+    "have an opinion."
+   ],
+   [
+    1324.4,
+    "And I also think it's impossible if you have an opinion and you're not"
+   ],
+   [
+    1328,
+    "willing to discuss"
+   ],
+   [
+    1329.2,
+    "it because it's just, no one knows."
+   ],
+   [
+    1331.9,
+    "So I think you kind of get to leave the ego at the door and then"
+   ],
+   [
+    1335.6,
+    "also have a little bit"
+   ],
+   [
+    1337.1,
+    "of understanding and I think then it makes it really"
+   ],
+   [
+    1341.1,
+    "interesting and your curiosity can"
+   ],
+   [
+    1343.9,
+    "just really grow instead of the reverse."
+   ],
+   [
+    1346.1,
+    "Yeah."
+   ],
+   [
+    1347.1,
+    "And I feel like the fluency is a little bit of a precursor to really"
+   ],
+   [
+    1349.1,
+    "get into that perspectives"
+   ],
+   [
+    1350.1,
+    "piece because there's a lot of people that have very strong opinions."
+   ],
+   [
+    1352.6,
+    "But once you start talking, you figure out pretty quickly, they don't"
+   ],
+   [
+    1354.9,
+    "really know what"
+   ],
+   [
+    1355.5,
+    "they're talking about."
+   ],
+   [
+    1356.5,
+    "And that's so natural, right?"
+   ],
+   [
+    1357.5,
+    "Like when there's something unknown, we naturally have big feelings"
+   ],
+   [
+    1361.1,
+    "that whether it's fear or"
+   ],
+   [
+    1364.1,
+    "the desire to be an expert, even when we don't really possess that"
+   ],
+   [
+    1366.7,
+    "knowledge."
+   ],
+   [
+    1367.4,
+    "And so I think building that basic fluency that allows you to start"
+   ],
+   [
+    1370,
+    "thinking about, okay,"
+   ],
+   [
+    1371,
+    "there's so many interesting questions here and so many unknowns, but"
+   ],
+   [
+    1373.2,
+    "then you can start"
+   ],
+   [
+    1373.8,
+    "to actually dig into them and have real conversations and try to"
+   ],
+   [
+    1377,
+    "understand different perspectives."
+   ],
+   [
+    1379.1,
+    "And so I think that is like such a big unlock in"
+   ],
+   [
+    1382.5,
+    "educating people and also just better"
+   ],
+   [
+    1385.3,
+    "understanding"
+   ],
+   [
+    1386.6,
+    "people with super different views."
+   ],
+   [
+    1387.9,
+    "Like where do those actually come from?"
+   ],
+   [
+    1389.8,
+    "And I think like, yeah, more generally, I think sometimes for me, it's"
+   ],
+   [
+    1392.8,
+    "hard to like,"
+   ],
+   [
+    1393.9,
+    "motivate myself and really be curious because there's a"
+   ],
+   [
+    1397.8,
+    "million questions."
+   ],
+   [
+    1399.5,
+    "But I do think there's like a selective subset that's really"
+   ],
+   [
+    1402.9,
+    "important to you."
+   ],
+   [
+    1404.1,
+    "And I think that's like, what does the future look like?"
+   ],
+   [
+    1408.1,
+    "If you're choosing your major, what majors will become more important?"
+   ],
+   [
+    1412,
+    "Where is the like uniqueness of humanness that like really can't be"
+   ],
+   [
+    1415.7,
+    "replaced by AI?"
+   ],
+   [
+    1416.8,
+    "What is the effects if I like lean in here?"
+   ],
+   [
+    1419.1,
+    "Like I think it's almost like a perspective that is like really broad"
+   ],
+   [
+    1422.9,
+    "bucket and I almost"
+   ],
+   [
+    1424.1,
+    "think it not ever needs to like have a really strong"
+   ],
+   [
+    1427.6,
+    "opinion of what is AGI really mean?"
+   ],
+   [
+    1430.3,
+    "Like what is complete human intelligence in not a human?"
+   ],
+   [
+    1434.4,
+    "Like seriously, it can't be that deep."
+   ],
+   [
+    1436.6,
+    "I mean, it is that deep."
+   ],
+   [
+    1437.9,
+    "But like, I think you also, I think perspectives is the"
+   ],
+   [
+    1441.7,
+    "one that you have to carve out what"
+   ],
+   [
+    1444.1,
+    "matters to you, have an opinion there"
+   ],
+   [
+    1447.9,
+    "and then kind of not be too swayed in the"
+   ],
+   [
+    1451.8,
+    "extreme"
+   ],
+   [
+    1452.8,
+    "opinions or questions because I think that"
+   ],
+   [
+    1456.7,
+    "is just silly."
+   ],
+   [
+    1458.3,
+    "Yeah."
+   ],
+   [
+    1459.3,
+    "I mean, it's like a lot of other topics where-"
+   ],
+   [
+    1460.3,
+    "I get so annoyed by like the so negative"
+   ],
+   [
+    1464.2,
+    "belief because if that is true, like if"
+   ],
+   [
+    1468.2,
+    "that is true-"
+   ],
+   [
+    1469.4,
+    "Like we're already screwed."
+   ],
+   [
+    1472.9,
+    "We're already screwed and then the only people that are going to go"
+   ],
+   [
+    1476.9,
+    "into AI are people who"
+   ],
+   [
+    1478.3,
+    "don't feel a lot from that."
+   ],
+   [
+    1481.4,
+    "And I think we should have feelers in AI."
+   ],
+   [
+    1483.1,
+    "I think we should have like that automatically by putting that out into"
+   ],
+   [
+    1486.8,
+    "the world, it automatically"
+   ],
+   [
+    1488.5,
+    "prevent so many people from going in, especially the ones more"
+   ],
+   [
+    1492.2,
+    "worried, which happens to be"
+   ],
+   [
+    1493.9,
+    "yada yada yada."
+   ],
+   [
+    1495.3,
+    "You know what I mean?"
+   ],
+   [
+    1496.3,
+    "Totally."
+   ],
+   [
+    1497.3,
+    "And I feel like there are people on the other side too who are like so"
+   ],
+   [
+    1499.4,
+    "optimistic and almost"
+   ],
+   [
+    1500.2,
+    "blind to a lot of the realities here."
+   ],
+   [
+    1502,
+    "Like"
+   ],
+   [
+    1502,
+    "And so there are a lot of big real questions, but I totally agree that"
+   ],
+   [
+    1505.1,
+    "just taking this"
+   ],
+   [
+    1506,
+    "like won't touch it with a nine foot pole, keep AI out of my"
+   ],
+   [
+    1509.8,
+    "backyards."
+   ],
+   [
+    1510.8,
+    "Like that's just going to result in you getting left out of the"
+   ],
+   [
+    1513.3,
+    "conversation because the conversations"
+   ],
+   [
+    1514.5,
+    "are going to keep happening, whether you join them or not."
+   ],
+   [
+    1516.6,
+    "So you might as well do the learning where you can actually contribute."
+   ],
+   [
+    1519.3,
+    "And I want people to join them that, you know, and I feel like, yeah, I"
+   ],
+   [
+    1523,
+    "feel like it just,"
+   ],
+   [
+    1524.6,
+    "I don't know."
+   ],
+   [
+    1526.4,
+    "Yeah."
+   ],
+   [
+    1527.4,
+    "And I think like it's one of those things that become so personal for"
+   ],
+   [
+    1529.6,
+    "someone too."
+   ],
+   [
+    1530.1,
+    "Like if there's a data center opening in your town and you're worried"
+   ],
+   [
+    1532.8,
+    "about it destroying"
+   ],
+   [
+    1533.7,
+    "your local environment and taking, you know, having economic impacts."
+   ],
+   [
+    1537.8,
+    "If you, if our team in Rwanda wasn't able to communicate as well as"
+   ],
+   [
+    1540.7,
+    "they can now, because"
+   ],
+   [
+    1541.8,
+    "now it's so easy to translate from Kinyarwanda to English, we would"
+   ],
+   [
+    1545.7,
+    "not have the relationship"
+   ],
+   [
+    1547.3,
+    "that we have with them."
+   ],
+   [
+    1548.3,
+    "And I think it's like you have to be able to hold both."
+   ],
+   [
+    1551.1,
+    "And I think I think of it a lot with how I"
+   ],
+   [
+    1554.5,
+    "digest some news of like, I cannot go"
+   ],
+   [
+    1557.9,
+    "through"
+   ],
+   [
+    1558.7,
+    "all the news stories every day."
+   ],
+   [
+    1560.6,
+    "I will, you could, like you could."
+   ],
+   [
+    1563.4,
+    "No, you could more than I could."
+   ],
+   [
+    1566,
+    "Like I literally can't like it will ruin my"
+   ],
+   [
+    1570,
+    "day."
+   ],
+   [
+    1570.7,
+    "That's not productive for anyone."
+   ],
+   [
+    1571.9,
+    "Like it's, you can, some people can call it blind anger and some people"
+   ],
+   [
+    1575.2,
+    "can like judge,"
+   ],
+   [
+    1576.2,
+    "but like I, I just am such a believer."
+   ],
+   [
+    1580.5,
+    "If like, if you are going to, you have to channel your energy and you"
+   ],
+   [
+    1584.5,
+    "have to know how"
+   ],
+   [
+    1585.5,
+    "you react to things."
+   ],
+   [
+    1586.5,
+    "And if I were only to have these like."
+   ],
+   [
+    1588.8,
+    "really tough conversations that are unknown and listen and try to"
+   ],
+   [
+    1591.6,
+    "debate with these extreme"
+   ],
+   [
+    1593,
+    "points of views that are negative."
+   ],
+   [
+    1594.5,
+    "Even hearing the data center thing, I"
+   ],
+   [
+    1598.4,
+    "have to really sit with that."
+   ],
+   [
+    1601.6,
+    "I think it's knowing both your balance and"
+   ],
+   [
+    1605.5,
+    "how you're able to action different inputs"
+   ],
+   [
+    1609.1,
+    "and then also the reality of what's happening more broadly."
+   ],
+   [
+    1613.2,
+    "Yeah, definitely."
+   ],
+   [
+    1614.2,
+    "I think there's no right answer there."
+   ],
+   [
+    1616.2,
+    "I think there's so much nuance."
+   ],
+   [
+    1617.1,
+    "It's like just sit down with the person who has a very different"
+   ],
+   [
+    1619.5,
+    "perspective than you"
+   ],
+   [
+    1620.4,
+    "and have a meaningful, engaged conversation because I think that there"
+   ],
+   [
+    1623.8,
+    "are a lot of trade-offs"
+   ],
+   [
+    1624.9,
+    "and it's really messy and there's so much potential for good and"
+   ],
+   [
+    1628.8,
+    "for bad."
+   ],
+   [
+    1629.6,
+    "I think we both, a big goal for both of us is just feeling like we"
+   ],
+   [
+    1633,
+    "could be more part"
+   ],
+   [
+    1634.2,
+    "of some of those deeper, more nuanced conversations."
+   ],
+   [
+    1637.8,
+    "I think building the fluency gets us to the base and then I think there's"
+   ],
+   [
+    1641.2,
+    "a lot of topics"
+   ],
+   [
+    1642,
+    "that we want to spend a lot more time thinking about and just going"
+   ],
+   [
+    1644.3,
+    "deeper on."
+   ],
+   [
+    1644.8,
+    "What are all the detailed, real environmental trade-offs"
+   ],
+   [
+    1648.6,
+    "and how does that, if we look forward,"
+   ],
+   [
+    1651.7,
+    "what are the pros, what are the cons, how do we still try to harness"
+   ],
+   [
+    1654.6,
+    "the positives of"
+   ],
+   [
+    1655.4,
+    "this technology without it being catastrophic for climate?"
+   ],
+   [
+    1659.4,
+    "There's a lot more learning that we need to do, but I think that even a"
+   ],
+   [
+    1662,
+    "lot of the people"
+   ],
+   [
+    1662.7,
+    "who are very vocal also have a lot more learning to do."
+   ],
+   [
+    1665.8,
+    "I think it's- I'm excited to dig into"
+   ],
+   [
+    1669.8,
+    "what is known and not known."
+   ],
+   [
+    1671.8,
+    "Because I think that's really interesting."
+   ],
+   [
+    1673.8,
+    "Like where are the facts versus the opinions."
+   ],
+   [
+    1675.8,
+    "Yeah, and I feel like right now the reality is that so little is"
+   ],
+   [
+    1679.6,
+    "like truly known, but"
+   ],
+   [
+    1680.9,
+    "in terms of like, \"What are the realities today?\""
+   ],
+   [
+    1683.5,
+    "And then you can start extrapolating to, \"Okay, what does that imply"
+   ],
+   [
+    1686.3,
+    "for the future?"
+   ],
+   [
+    1687.2,
+    "What are the likely trends and policy issues and"
+   ],
+   [
+    1691.1,
+    "realities for some of these big labs?"
+   ],
+   [
+    1694.3,
+    "Is there growth sustainable?"
+   ],
+   [
+    1697.2,
+    "Have more informed views of where the future is going and then what"
+   ],
+   [
+    1699.4,
+    "that implies for how"
+   ],
+   [
+    1700.1,
+    "we as individuals can best create a positive impact and keep learning"
+   ],
+   [
+    1704.1,
+    "and pulling people"
+   ],
+   [
+    1705.3,
+    "along too?\""
+   ],
+   [
+    1706.3,
+    "So we'll definitely have to dive deeper into all of those."
+   ],
+   [
+    1709.1,
+    "I think I'm really excited to hold each other accountable and like"
+   ],
+   [
+    1712.5,
+    "build out a little bit"
+   ],
+   [
+    1713.7,
+    "more of the curriculum for ourselves and try to set goals like, \"Hey,"
+   ],
+   [
+    1717.3,
+    "if we're at 20% today"
+   ],
+   [
+    1719.9,
+    "on each of fluency agency perspectives, how do we get up that curve?"
+   ],
+   [
+    1723.6,
+    "How do we measure it over time too?\""
+   ],
+   [
+    1725.1,
+    "I feel like that's something we've been talking about a lot recently."
+   ],
+   [
+    1727.7,
+    "I want to gamify it."
+   ],
+   [
+    1728.9,
+    "I just want it to be fun."
+   ],
+   [
+    1730,
+    "I think that's the most important thing, especially like this is all"
+   ],
+   [
+    1733.3,
+    "additive and very few people"
+   ],
+   [
+    1734.6,
+    "in the world are doing this as their full- time job."
+   ],
+   [
+    1736.7,
+    "And so it's a point of the podcast."
+   ],
+   [
+    1739,
+    "How do we make it fun?"
+   ],
+   [
+    1741,
+    "And I think as you've gone deeper, transparent, I've become"
+   ],
+   [
+    1744.9,
+    "more overwhelmed because I'm like,"
+   ],
+   [
+    1747.2,
+    "\"Oh my gosh, there's so much we could possibly cover.\""
+   ],
+   [
+    1750.5,
+    "And I think it's like taking a step back and just like being excited in"
+   ],
+   [
+    1754.4,
+    "the little things"
+   ],
+   [
+    1755.5,
+    "and also figuring out like, \"What are we excited to learn about?"
+   ],
+   [
+    1759.1,
+    "And what is noise?\""
+   ],
+   [
+    1760.1,
+    "And maybe it's not noise, but right now in our point of view it is."
+   ],
+   [
+    1763.5,
+    "And I think like that's going to be a really fun trade off to try to"
+   ],
+   [
+    1766.7,
+    "unlock."
+   ],
+   [
+    1767.3,
+    "Yeah."
+   ],
+   [
+    1768.3,
+    "I love that."
+   ],
+   [
+    1769.3,
+    "We talked a little bit about tactical things that we both do or want to"
+   ],
+   [
+    1772.7,
+    "do for the fluency"
+   ],
+   [
+    1773.6,
+    "bucket around learning the terminology, learning the basics, and the"
+   ],
+   [
+    1776.5,
+    "agency bucket around building,"
+   ],
+   [
+    1777.9,
+    "experimenting."
+   ],
+   [
+    1778.9,
+    "What about on the perspective side?"
+   ],
+   [
+    1779.9,
+    "Do you want to challenge us to get smarter there and learn more?"
+   ],
+   [
+    1784.1,
+    "[unclear]"
+   ],
+   [
+    1788.3,
+    "We have so many perspectives at Stanford."
+   ],
+   [
+    1791.4,
+    "There's people that come in and that's a lot of the work that we're"
+   ],
+   [
+    1795.3,
+    "leading at Stanford."
+   ],
+   [
+    1796.5,
+    "So I want to be listening and present in those conversations."
+   ],
+   [
+    1800.5,
+    "I think for me beyond that, it's having"
+   ],
+   [
+    1803.9,
+    "episodes on our data centers."
+   ],
+   [
+    1806.8,
+    "Or is the growth of data centers like, \"Okay,"
+   ],
+   [
+    1810.2,
+    "directionally how?"
+   ],
+   [
+    1811.9,
+    "Why not?\""
+   ],
+   [
+    1812.9,
+    "I think it's really dangerous to be in the binary."
+   ],
+   [
+    1814.9,
+    "So I actually hate that question."
+   ],
+   [
+    1815.9,
+    "I asked the first time."
+   ],
+   [
+    1818,
+    "But I think it's both listening to videos and"
+   ],
+   [
+    1821.9,
+    "stuff from people who have been at the"
+   ],
+   [
+    1824.8,
+    "states for longer."
+   ],
+   [
+    1825.8,
+    "I think it's having opinions on these."
+   ],
+   [
+    1826.9,
+    "these key questions and then I think it's identifying what key"
+   ],
+   [
+    1830.6,
+    "questions I really care"
+   ],
+   [
+    1831.5,
+    "about to have an opinion about."
+   ],
+   [
+    1832.7,
+    "And it's like when people raise these types of points, how can we go"
+   ],
+   [
+    1835.8,
+    "and fact check and"
+   ],
+   [
+    1836.7,
+    "pull together what's real underneath this?"
+   ],
+   [
+    1840.2,
+    "And it's also valuable to hear, even if it's not fact, why do people"
+   ],
+   [
+    1843.2,
+    "feel so strongly?"
+   ],
+   [
+    1844.2,
+    "What are the stakes that they have?"
+   ],
+   [
+    1845.2,
+    "I think understanding the incentives of the different groups too,"
+   ],
+   [
+    1848.7,
+    "really brings to life,"
+   ],
+   [
+    1850.2,
+    "what are the stakes here and what can we do to help people,"
+   ],
+   [
+    1853.9,
+    "ourselves and others become"
+   ],
+   [
+    1855.8,
+    "more informed and ideally try to build bridges"
+   ],
+   [
+    1859.3,
+    "between folks who are so passionate on both"
+   ],
+   [
+    1862.6,
+    "sides."
+   ],
+   [
+    1863.6,
+    "Yeah."
+   ],
+   [
+    1864.6,
+    "And I think I see my role in this"
+   ],
+   [
+    1868.2,
+    "little world."
+   ],
+   [
+    1870.2,
+    "I get fired up when people are passionate and I think they have to"
+   ],
+   [
+    1872.4,
+    "decide whether or not"
+   ],
+   [
+    1873.4,
+    "they're going to build a bridge and really hear someone else."
+   ],
+   [
+    1875.3,
+    "I get fired up when someone goes from no opinion to an opinion because"
+   ],
+   [
+    1879,
+    "then it's like you're"
+   ],
+   [
+    1880,
+    "in the room, you have a voice, I think that's what I"
+   ],
+   [
+    1883.9,
+    "care about doing for myself and trying"
+   ],
+   [
+    1887,
+    "to help other people."
+   ],
+   [
+    1888.2,
+    "Like, yes, data center, no data center and just take on a side and"
+   ],
+   [
+    1892.1,
+    "go against each other."
+   ],
+   [
+    1893.5,
+    "That would be crazy."
+   ],
+   [
+    1894.5,
+    "Yeah."
+   ],
+   [
+    1895.5,
+    "Let us know what..."
+   ],
+   [
+    1896.5,
+    "I actually don't think I would like that."
+   ],
+   [
+    1898.9,
+    "I really don't think I would like that."
+   ],
+   [
+    1899.9,
+    "You could bring in some guests and just have them debate."
+   ],
+   [
+    1901.6,
+    "Yeah."
+   ],
+   [
+    1902.6,
+    "We can bring in my brother."
+   ],
+   [
+    1903.6,
+    "He would love to debate with you."
+   ],
+   [
+    1904.6,
+    "Oh, me, no, I'm going to get absolutely wrecked by Lubu."
+   ],
+   [
+    1908.2,
+    "No, you'd cook."
+   ],
+   [
+    1909.2,
+    "I'll be the monitor."
+   ],
+   [
+    1910.2,
+    "I'll bring the banter because you guys will get..."
+   ],
+   [
+    1913.3,
+    "Just roast us both."
+   ],
+   [
+    1915.3,
+    "Yeah."
+   ],
+   [
+    1916.3,
+    "Let us know what topics you think we should cover."
+   ],
+   [
+    1918,
+    "We're going to do a little more thinking on"
+   ],
+   [
+    1921.9,
+    "how to have some source of truth that can"
+   ],
+   [
+    1925.7,
+    "really house the learnings from"
+   ],
+   [
+    1929.5,
+    "the fluency, the agency, the"
+   ],
+   [
+    1933.1,
+    "perspectives and less on what"
+   ],
+   [
+    1936.1,
+    "we build or maybe the exact name and more on how we're doing it."
+   ],
+   [
+    1940,
+    "Yeah."
+   ],
+   [
+    1940.9,
+    "[unclear] and let us actually measure four weeks from now how"
+   ],
+   [
+    1943.5,
+    "much have we progressed,"
+   ],
+   [
+    1944.8,
+    "what are the key next topics, the curriculum kind of and the assessment."
+   ],
+   [
+    1947.8,
+    "Yeah."
+   ],
+   [
+    1948.8,
+    "[unclear] could be fun if quarterly then we could consolidate it all"
+   ],
+   [
+    1951.7,
+    "and say, \"Okay,"
+   ],
+   [
+    1952.7,
+    "guys, these are the big unlocks and this is the metaphors that really"
+   ],
+   [
+    1955.7,
+    "helped all these"
+   ],
+   [
+    1956.6,
+    "terms stick.\""
+   ],
+   [
+    1958,
+    "I think that would be really fun to pull together."
+   ],
+   [
+    1962.4,
+    "Totally."
+   ],
+   [
+    1963.4,
+    "So keep us honest."
+   ],
+   [
+    1965.2,
+    "Let us know what you think would be helpful."
+   ],
+   [
+    1967,
+    "What is up? We are popping"
+   ],
+   [
+    1971.2,
+    "back in here, post-episode with a little update because"
+   ],
+   [
+    1974.9,
+    "when we were talking about it in the episode, we were thinking about, okay,"
+   ],
+   [
+    1978.7,
+    "what if we had"
+   ],
+   [
+    1979.5,
+    "this kind of map on topics that we've been thinking about, not just for y'all,"
+   ],
+   [
+    1984.1,
+    "but also"
+   ],
+   [
+    1985.1,
+    "I'll say a word on, I'll totally forget what it means the next day, so to"
+   ],
+   [
+    1988.2,
+    "be able to come"
+   ],
+   [
+    1989,
+    "back, make it fun. The design, the layout will evolve,"
+   ],
+   [
+    1993.4,
+    "will shift, but on this learning"
+   ],
+   [
+    1995.7,
+    "tab on our website, we have added the"
+   ],
+   [
+    1999.8,
+    "topics and the words that we have talked"
+   ],
+   [
+    2004,
+    "about and"
+   ],
+   [
+    2005.1,
+    "then kind of outlining some of the ones that we want to go to and would"
+   ],
+   [
+    2008.5,
+    "love feedback,"
+   ],
+   [
+    2009.4,
+    "engagement, thoughts. Ideally, it helps get up"
+   ],
+   [
+    2013.6,
+    "to speed on AI fluency, agency, and not"
+   ],
+   [
+    2017.8,
+    "really perspectives, but that's less of the point."
+   ],
+   [
+    2020.4,
+    "Yeah, so drop an upvote on any of the topics you want us to spend more"
+   ],
+   [
+    2024.2,
+    "time on in a future"
+   ],
+   [
+    2025,
+    "episode and if there's a topic that's not already on the list, you can"
+   ],
+   [
+    2028.8,
+    "drop it in this"
+   ],
+   [
+    2029.5,
+    "little area at the bottom of the"
+   ],
+   [
+    2033.3,
+    "page. It sits at outofourdepth.com/learning."
+   ],
+   [
+    2038.9,
+    "We'll link"
+   ],
+   [
+    2039.1,
+    "to it in the show notes, but check it out. Let us know if you have any"
+   ],
+   [
+    2042,
+    "ideas for ways"
+   ],
+   [
+    2042.7,
+    "we can improve it. Like Mary said, we'll continue to build it out over time,"
+   ],
+   [
+    2044.8,
+    "but hopefully this"
+   ],
+   [
+    2045.4,
+    "is helpful for you all and for us. Catch you on"
+   ],
+   [
+    2049.3,
+    "the flip."
+   ],
+   [
+    2050.7,
+    "Bye guys. Miss you. Can't wait to see you in the next epi."
+   ]
+  ]
+ }
+}

@@ -30,78 +30,91 @@ window.OOOD = {
       id: 'gq_7Z7tkadc', number: '015', title: 'How to Use ChatGPT & Claude to HACK Cyber Monday',
       published: '2026-11-29T16:35:52+00:00',
       url: 'https://www.youtube.com/watch?v=gq_7Z7tkadc',
+      page: '/episodes/015-hack-cyber-monday-with-ai',
       thumbnail: 'https://i.ytimg.com/vi/gq_7Z7tkadc/maxresdefault.jpg'
     },
     {
       id: 'B7CdxJTgh_0', number: '014', title: 'How We Use ChatGPT, Claude & Instinct as Personal Assistants',
       published: '2026-11-22T04:54:07+00:00',
       url: 'https://www.youtube.com/watch?v=B7CdxJTgh_0',
+      page: '/episodes/014-ai-personal-assistants',
       thumbnail: 'https://i.ytimg.com/vi/B7CdxJTgh_0/maxresdefault.jpg'
     },
     {
       id: 'IWYHJ2VxDNA', number: '013', title: 'The Jensen Huang Scandal, Explained Simply',
       published: '2026-11-15T18:53:19+00:00',
       url: 'https://www.youtube.com/watch?v=IWYHJ2VxDNA',
+      page: '/episodes/013-jensen-huang-scandal',
       thumbnail: 'https://i.ytimg.com/vi/IWYHJ2VxDNA/maxresdefault.jpg'
     },
     {
       id: 'NKtHzD6y60s', number: '012', title: 'How Bad Is AI for the Environment?',
       published: '2026-11-11T03:50:48+00:00',
       url: 'https://www.youtube.com/watch?v=NKtHzD6y60s',
+      page: '/episodes/012-ai-environment',
       thumbnail: 'https://i.ytimg.com/vi/NKtHzD6y60s/maxresdefault.jpg'
     },
     {
       id: 'cH2al7Y1QKA', number: '011', title: 'How to Use AI as a Student Without Getting Dumber',
       published: '2026-11-03T07:20:28+00:00',
       url: 'https://www.youtube.com/watch?v=cH2al7Y1QKA',
+      page: '/episodes/011-ai-for-students',
       thumbnail: 'https://i.ytimg.com/vi/cH2al7Y1QKA/maxresdefault.jpg'
     },
     {
       id: 'V_DVa4fi3q0', number: '010', title: 'Claude Skills Tutorial: Teach AI Your Voice and Style',
       published: '2026-10-28T21:56:35+00:00',
       url: 'https://www.youtube.com/watch?v=V_DVa4fi3q0',
+      page: '/episodes/010-claude-skills-tutorial',
       thumbnail: 'https://i.ytimg.com/vi/V_DVa4fi3q0/maxresdefault.jpg'
     },
     {
       id: 'yhVYY1N7hDg', number: '009', title: '[BONUS EPISODE] The Art of Personalization: Teaching AI YOUR voice & style',
       published: '2026-10-26T19:40:45+00:00',
       url: 'https://www.youtube.com/watch?v=yhVYY1N7hDg',
+      page: '/episodes/009-art-of-personalization-workshop',
       thumbnail: 'https://i.ytimg.com/vi/yhVYY1N7hDg/maxresdefault.jpg'
     },
     {
       id: 'lGp5szF6HI4', number: '008', title: 'Will AI Take Our Jobs? What AGI Actually Means',
       published: '2026-10-21T22:49:52+00:00',
       url: 'https://www.youtube.com/watch?v=lGp5szF6HI4',
+      page: '/episodes/008-will-ai-take-our-jobs-agi',
       thumbnail: 'https://i.ytimg.com/vi/lGp5szF6HI4/maxresdefault.jpg'
     },
     {
       id: '82qlgC3QcEw', number: '007', title: 'How to Learn AI Without Feeling Behind',
       published: '2026-10-17T15:43:55+00:00',
       url: 'https://www.youtube.com/watch?v=82qlgC3QcEw',
+      page: '/episodes/007-learn-ai-without-feeling-behind',
       thumbnail: 'https://i.ytimg.com/vi/82qlgC3QcEw/maxresdefault.jpg'
     },
     {
       id: 'NiEnSBPe158', number: '006', title: 'AI Planned Our Wedding',
       published: '2026-10-11T22:31:34+00:00',
       url: 'https://www.youtube.com/watch?v=NiEnSBPe158',
+      page: '/episodes/006-ai-planned-our-wedding',
       thumbnail: 'https://i.ytimg.com/vi/NiEnSBPe158/maxresdefault.jpg'
     },
     {
       id: '_d-hzc6Lt5c', number: '005', title: 'How to Make AI Actually Sound Like You',
       published: '2026-10-09T22:11:34+00:00',
       url: 'https://www.youtube.com/watch?v=_d-hzc6Lt5c',
+      page: '/episodes/005-make-ai-sound-like-you',
       thumbnail: 'https://i.ytimg.com/vi/_d-hzc6Lt5c/maxresdefault.jpg'
     },
     {
       id: 'Fby7CJC9i-Q', number: '004', title: 'ChatGPT as Our Running Coach: What We Had to Fix',
       published: '2026-10-06T14:54:38+00:00',
       url: 'https://www.youtube.com/watch?v=Fby7CJC9i-Q',
+      page: '/episodes/004-chatgpt-running-coach',
       thumbnail: 'https://i.ytimg.com/vi/Fby7CJC9i-Q/maxresdefault.jpg'
     },
     {
       id: 'rxethT04zMY', number: '003', title: 'What the Heck is an AI Agent?',
       published: '2026-10-04T19:13:36+00:00',
       url: 'https://www.youtube.com/watch?v=rxethT04zMY',
+      page: '/episodes/003-what-is-an-ai-agent',
       thumbnail: 'https://i.ytimg.com/vi/rxethT04zMY/maxresdefault.jpg'
     },
     {
@@ -109,6 +122,7 @@ window.OOOD = {
       blurb: 'We untangle AI companies, models and apps, with a little help from a Toyota Prius.',
       published: '2026-10-03T19:37:28+00:00',
       url: 'https://www.youtube.com/watch?v=cp4P_2t5rRQ',
+      page: '/episodes/002-chatgpt-vs-claude-vs-gemini',
       thumbnail: 'https://i.ytimg.com/vi/cp4P_2t5rRQ/maxresdefault.jpg'
     },
     {
@@ -116,6 +130,7 @@ window.OOOD = {
       blurb: 'We try projects, connectors and skills to give AI context and put it to work.',
       published: '2026-09-30T23:00:52+00:00',
       url: 'https://www.youtube.com/watch?v=d-ykZl4WHjo',
+      page: '/episodes/001-skills-projects-connectors-explained',
       thumbnail: 'https://i.ytimg.com/vi/d-ykZl4WHjo/maxresdefault.jpg'
     },
     {
@@ -123,6 +138,7 @@ window.OOOD = {
       blurb: 'Meet Josh and Mary, and why we decided to learn AI out loud together.',
       published: '2026-09-30T21:31:01+00:00',
       url: 'https://www.youtube.com/watch?v=y0NH_zvAdEo',
+      page: '/episodes/000-we-cant-keep-up-with-ai-either',
       thumbnail: 'https://i.ytimg.com/vi/y0NH_zvAdEo/maxresdefault.jpg'
     }
     // episodes:end

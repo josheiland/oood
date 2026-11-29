@@ -1,0 +1,3772 @@
+{
+ "id": "lGp5szF6HI4",
+ "title": "Will AI Take Our Jobs? What AGI Actually Means",
+ "lengthSeconds": 2219,
+ "description": "Will our jobs still exist when we graduate? We get into what artificial general intelligence (AGI) actually means, how close we think we are, and what it could change about work and everyday life.\n\nJosh thinks we could have AI that feels like AGI by the end of 2027. Mary wants it to prove it can handle a real person's breadth of tasks, depth of judgment and reliability. Naturally, the conversation turns to whether it can even be trusted with her inbox.\n\nWe unpack the \"jagged frontier,\" why the goalposts keep moving, whether AI can improve itself, and what benchmarks can tell us. Then we get into the harder questions: what does adapting look like when you're already working and raising a family? Who gets a say in how this technology develops? And what would a future worth being optimistic about actually look like?\n\nPlus, Mary's vision for a world with more opportunity, a debate about work and purpose, and a one-year challenge involving AI, friendship and FaceTime.\n\nTry this: pick a task you know well. Decide what reliable, end-to-end help would look like, then test an AI tool against that standard.\n\nWhat would convince you we've reached AGI? Tell us your test in the comments.\n\nChapters\n00:00 AGI and our jobs\n01:06 What would count as AGI?\n04:01 The moving goalposts\n05:15 Can AI improve itself?\n07:27 Our AGI predictions\n09:10 Why email is harder than it looks\n13:48 Can tests settle the debate?\n15:17 Reasons to stay optimistic\n18:13 Who needs a voice in AI?\n19:44 The downside case\n21:51 Adapting when you have no spare time\n25:50 Staying curious in uncertainty\n26:59 Who should get access?\n28:43 The future we want\n33:40 Our one-year test\n\nOut of Our Depth: https://outofourdepth.com\nInstagram: https://www.instagram.com/outofourdepthpod/\nRun Your City: https://www.runyourcity.org\nAI@GSB: https://www.gsb.stanford.edu/experience/learning/applied-ai\n\nGo deeper\nGoogle DeepMind - Levels of AGI: https://deepmind.google/research/publications/66938/\nARC Prize / ARC-AGI benchmarks: https://arcprize.org/\n\nQuestions or episode ideas? hi@outofourdepth.com\n\n#AI #Podcast #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/will-ai-take-our-jobs-what-agi-actually-means/id6819080935?i=1000797518962",
+ "spotify": null,
+ "transcript": {
+  "source": "01_EPISODES/E008-agi/ready/captions-draft.srt",
+  "sha256": "c9f5054bb100ca9b0ce52d281db1f35c8becadce05d32038e9da7dc5a008813c",
+  "version": "v8 / vFINAL, the cut Josh approved (E008 ready/README: four uncertain word groups remain)",
+  "cues": [
+   [
+    0,
+    "How do you stay curious and optimistic even though there"
+   ],
+   [
+    3.5,
+    "is a real chance that like our jobs don't"
+   ],
+   [
+    6.6,
+    "be there when we graduate in a year."
+   ],
+   [
+    16.7,
+    "Eighth time's the charm."
+   ],
+   [
+    18.2,
+    "We are back."
+   ],
+   [
+    21.6,
+    "Back at it."
+   ],
+   [
+    23.2,
+    "We're both a little sick."
+   ],
+   [
+    24.5,
+    "Post Nashville bender."
+   ],
+   [
+    25.9,
+    "But you know what we're not sick of?"
+   ],
+   [
+    29.2,
+    "AI."
+   ],
+   [
+    32,
+    "Can't get enough."
+   ],
+   [
+    33.1,
+    "Anyways, we are back."
+   ],
+   [
+    34.7,
+    "We have a big episode."
+   ],
+   [
+    35.8,
+    "You're leading."
+   ],
+   [
+    36.5,
+    "So I take it away."
+   ],
+   [
+    38.8,
+    "Yeah."
+   ],
+   [
+    38.9,
+    "So today we're going to talk about AGI term that gets thrown"
+   ],
+   [
+    42.3,
+    "around a lot and can have a lot of"
+   ],
+   [
+    44.8,
+    "different meanings."
+   ],
+   [
+    45.4,
+    "So we'll spend some time debriefing"
+   ],
+   [
+    49.1,
+    "what it actually means across different"
+   ],
+   [
+    52.7,
+    "folks' interpretations"
+   ],
+   [
+    54,
+    "where we think we kind of sit today relative to getting to"
+   ],
+   [
+    57.4,
+    "this point of AGI."
+   ],
+   [
+    58.5,
+    "And then what are actually the implications?"
+   ],
+   [
+    60,
+    "Like why does it matter?"
+   ],
+   [
+    60.8,
+    "Why are people talking so much about this?"
+   ],
+   [
+    62.2,
+    "Why do we give [unclear]?"
+   ],
+   [
+    63.2,
+    "And then where do we go from there?"
+   ],
+   [
+    64.7,
+    "Absolutely."
+   ],
+   [
+    65.3,
+    "So I think of artificial intelligence as"
+   ],
+   [
+    68.9,
+    "the ability of a machine to replicate"
+   ],
+   [
+    72.3,
+    "a task that"
+   ],
+   [
+    75.1,
+    "requires thinking or judgment in the"
+   ],
+   [
+    78.6,
+    "sense that we would traditionally think"
+   ],
+   [
+    82.1,
+    "only humans or animals"
+   ],
+   [
+    84.4,
+    "are capable of, then AGI, artificial general intelligence, is"
+   ],
+   [
+    87.8,
+    "the ability of a system to"
+   ],
+   [
+    91.3,
+    "reach most people would say human level"
+   ],
+   [
+    95,
+    "performance at a wide range of different"
+   ],
+   [
+    98.6,
+    "tasks."
+   ],
+   [
+    99.1,
+    "And importantly, the ability to do that in areas"
+   ],
+   [
+    102.8,
+    "where it has not specifically been trained."
+   ],
+   [
+    106.7,
+    "And to the reliability of humans."
+   ],
+   [
+    109.6,
+    "Because we already have that."
+   ],
+   [
+    111.3,
+    "We already have exactly what you said."
+   ],
+   [
+    113.7,
+    "In some deep use cases, we have it at"
+   ],
+   [
+    117.2,
+    "some high level use cases."
+   ],
+   [
+    119.3,
+    "And across both of those, it's really"
+   ],
+   [
+    122.9,
+    "unreliable."
+   ],
+   [
+    123.4,
+    "And that's where I would say the vast, vast majority of"
+   ],
+   [
+    126.9,
+    "people say we're not there."
+   ],
+   [
+    128.5,
+    "So that's this idea of AGI is like for these, for"
+   ],
+   [
+    132,
+    "this technology to really be super valuable,"
+   ],
+   [
+    134.2,
+    "it needs to be able to get thrown into a new situation and"
+   ],
+   [
+    136.7,
+    "be able to figure out how to"
+   ],
+   [
+    138,
+    "navigate versus having to be trained super specifically for"
+   ],
+   [
+    141.5,
+    "every individual task that"
+   ],
+   [
+    143,
+    "it's ever going to be asked to do."
+   ],
+   [
+    144,
+    "No, that makes a lot of sense."
+   ],
+   [
+    145.6,
+    "So I think it's interesting because I almost think of it as a"
+   ],
+   [
+    149.1,
+    "few domains and I don't actually"
+   ],
+   [
+    150.7,
+    "know domains as a framework."
+   ],
+   [
+    152.5,
+    "A few different ways to think about it, axes almost."
+   ],
+   [
+    155.5,
+    "One is depth."
+   ],
+   [
+    157.1,
+    "One is your ability to perform on a task."
+   ],
+   [
+    159.9,
+    "And that's when we start talking about the jagged frontier, which really means"
+   ],
+   [
+    163.5,
+    "AI is so"
+   ],
+   [
+    164.3,
+    "good at like doing so many things in so bad"
+   ],
+   [
+    168,
+    "at doing like such similar things."
+   ],
+   [
+    170.1,
+    "Like if we took a photo right now and you were over here"
+   ],
+   [
+    172.9,
+    "and you was here, but I bet"
+   ],
+   [
+    174.4,
+    "we could try to trick it to think that like I was taller"
+   ],
+   [
+    177.9,
+    "than you or, you know, like there's"
+   ],
+   [
+    179.8,
+    "some things where it's just like so bad or like how many R's"
+   ],
+   [
+    182.7,
+    "are in."
+   ],
+   [
+    183.1,
+    "Strawberry."
+   ],
+   [
+    184.1,
+    "Strawberry."
+   ],
+   [
+    185.1,
+    "Yeah."
+   ],
+   [
+    186.1,
+    "I almost said blueberry."
+   ],
+   [
+    187.6,
+    "And so basically it's really good at some tasks, but like"
+   ],
+   [
+    191.2,
+    "not good at others."
+   ],
+   [
+    192.5,
+    "Part one of this or one of the parts of"
+   ],
+   [
+    195.9,
+    "AGI in my mind is being able to be that"
+   ],
+   [
+    199.3,
+    "good at"
+   ],
+   [
+    200,
+    "all the tasks in a way that like the average"
+   ],
+   [
+    203.4,
+    "human would be able to."
+   ],
+   [
+    205.2,
+    "The second part is being able to learn and apply it to"
+   ],
+   [
+    208.6,
+    "something else, which I guess"
+   ],
+   [
+    210,
+    "is like, which comes first, the chicken and the egg,"
+   ],
+   [
+    213.5,
+    "because I guess like if you're good"
+   ],
+   [
+    215.9,
+    "at all the tasks and like you don't really have to apply it."
+   ],
+   [
+    218.1,
+    "But I think there's like something about then when there's new tasks that"
+   ],
+   [
+    221.5,
+    "come up and stuff,"
+   ],
+   [
+    222.5,
+    "like it can learn and apply to another thing."
+   ],
+   [
+    225.4,
+    "Yeah."
+   ],
+   [
+    226.4,
+    "And I thought there was like a few other ways"
+   ],
+   [
+    230,
+    "to like think about what it really means."
+   ],
+   [
+    233,
+    "What it means."
+   ],
+   [
+    234,
+    "Yeah."
+   ],
+   [
+    235,
+    "Yeah."
+   ],
+   [
+    236,
+    "Like, okay."
+   ],
+   [
+    237,
+    "your breadth."
+   ],
+   [
+    238,
+    "You have depth."
+   ],
+   [
+    239,
+    "Yeah."
+   ],
+   [
+    239.7,
+    "I think that's right."
+   ],
+   [
+    240.3,
+    "It's just them two."
+   ],
+   [
+    241.5,
+    "But I think that to your point, like that's part of"
+   ],
+   [
+    244.9,
+    "the debate here is like what universe"
+   ],
+   [
+    247.1,
+    "of tasks you put within this bucket when you're evaluating how good an"
+   ],
+   [
+    250.3,
+    "AI is."
+   ],
+   [
+    250.8,
+    "Also how does that change?"
+   ],
+   [
+    251.9,
+    "Because what's economically viable without AI might be"
+   ],
+   [
+    255.3,
+    "very different than what is."
+   ],
+   [
+    257.5,
+    "So then the goal post of that definition keeps"
+   ],
+   [
+    261.1,
+    "moving as AI accepts more tasks."
+   ],
+   [
+    263.5,
+    "Totally."
+   ],
+   [
+    264.5,
+    "And that's one of the interesting things is I feel like, you know,"
+   ],
+   [
+    267.9,
+    "like if you put Astra"
+   ],
+   [
+    269.3,
+    "or Fable today in front of someone in 2020, they'd probably be like,"
+   ],
+   [
+    272.6,
+    "oh yeah, this is"
+   ],
+   [
+    273.7,
+    "AGI."
+   ],
+   [
+    274.7,
+    "This is crazy like this."
+   ],
+   [
+    275.8,
+    "But now I think our goalposts have been moving because we've gotten more"
+   ],
+   [
+    278.3,
+    "used to like the"
+   ],
+   [
+    279.1,
+    "idea that these AI models can do different"
+   ],
+   [
+    282.9,
+    "tasks."
+   ],
+   [
+    283.3,
+    "Like backtracking a little bit, you mentioned earlier being at the average"
+   ],
+   [
+    286.2,
+    "human level."
+   ],
+   [
+    286.7,
+    "Like that's another thing that's different between different folks definitions"
+   ],
+   [
+    289.5,
+    "is I think"
+   ],
+   [
+    290.3,
+    "for most people AGI is like average human level."
+   ],
+   [
+    293.4,
+    "And then there's actually this other level that people talk about sometimes"
+   ],
+   [
+    296.9,
+    "ASI or artificial"
+   ],
+   [
+    297.8,
+    "super intelligence, where it's like going beyond AGI and now being"
+   ],
+   [
+    301.4,
+    "like way better than"
+   ],
+   [
+    302.7,
+    "humans at, you know, whatever range most are all"
+   ],
+   [
+    306.2,
+    "tasks."
+   ],
+   [
+    306.5,
+    "Which that is crazy because then you get into"
+   ],
+   [
+    310.2,
+    "the loop stuff."
+   ],
+   [
+    311.4,
+    "Yeah."
+   ],
+   [
+    312.4,
+    "Recursive self-improvement."
+   ],
+   [
+    313.4,
+    "Can you talk about that for a second?"
+   ],
+   [
+    315.2,
+    "But yeah, so recursive self-improvement has been getting talked about a lot"
+   ],
+   [
+    318.6,
+    "recently."
+   ],
+   [
+    318.9,
+    "Yeah."
+   ],
+   [
+    319.9,
+    "And it is the idea that at some point these, you know, AI"
+   ],
+   [
+    323.2,
+    "systems will get to the point"
+   ],
+   [
+    324.7,
+    "where they're actually able to improve themselves."
+   ],
+   [
+    328.1,
+    "Yeah."
+   ],
+   [
+    329.1,
+    "And so, you know, if you get, you know, for example, one of"
+   ],
+   [
+    332.7,
+    "these models that's able to"
+   ],
+   [
+    334.1,
+    "evaluate itself, identify its weaknesses, seek out training"
+   ],
+   [
+    337.5,
+    "data or change the way that"
+   ],
+   [
+    340,
+    "it trains the next model and essentially like, you know,"
+   ],
+   [
+    343.7,
+    "breed its own descendant that's"
+   ],
+   [
+    345.5,
+    "going to be better than it, then all of a sudden, you know,"
+   ],
+   [
+    348.6,
+    "like very, very quickly,"
+   ],
+   [
+    349.6,
+    "these models and technology can get very good, very fast."
+   ],
+   [
+    352.7,
+    "You just have such a ceiling"
+   ],
+   [
+    356,
+    "of, of data centers, of data"
+   ],
+   [
+    359.3,
+    "centers."
+   ],
+   [
+    359.9,
+    "Data, like isn't in my mind the way to"
+   ],
+   [
+    363.2,
+    "get better models right now."
+   ],
+   [
+    365.3,
+    "The biggest, um, roadblock is, is pure"
+   ],
+   [
+    368.9,
+    "energy in these ideas."
+   ],
+   [
+    371.1,
+    "So, so even cost associated with running or the training"
+   ],
+   [
+    374.5,
+    "runs."
+   ],
+   [
+    374.9,
+    "Yeah."
+   ],
+   [
+    375.1,
+    "So even if these things, you know, these sweet,"
+   ],
+   [
+    378.5,
+    "sweet models were popping off"
+   ],
+   [
+    380.3,
+    "for smarter than us was AG to the S to the I, whatever"
+   ],
+   [
+    383.3,
+    "the heck it is, ASI."
+   ],
+   [
+    385.5,
+    "What is it?"
+   ],
+   [
+    386.3,
+    "ASI, ASI."
+   ],
+   [
+    387.4,
+    "Um, even if they were there, they'd still be blocked."
+   ],
+   [
+    390.7,
+    "Yeah."
+   ],
+   [
+    392,
+    "They couldn't get better."
+   ],
+   [
+    392.9,
+    "They can't like, right."
+   ],
+   [
+    393.8,
+    "Totally."
+   ],
+   [
+    394.5,
+    "I think for the most part, you're right."
+   ],
+   [
+    396.1,
+    "And I think we have to kind of assume that"
+   ],
+   [
+    399.5,
+    "in this for true,"
+   ],
+   [
+    400.9,
+    "like recursive self-improvement, it's probably, it's one of two things."
+   ],
+   [
+    404.4,
+    "It's either that, yes, somehow like these models have direct ability"
+   ],
+   [
+    407.8,
+    "to spend money"
+   ],
+   [
+    408.7,
+    "on trying out different techniques and training new models."
+   ],
+   [
+    411.9,
+    "And like, that's, I think pretty far from where we are now."
+   ],
+   [
+    414.8,
+    "Other, I guess, possibility is that they actually, you know,"
+   ],
+   [
+    418.5,
+    "these models,"
+   ],
+   [
+    419.2,
+    "the AI is able to create just like fundamentally different ways"
+   ],
+   [
+    422.6,
+    "of training"
+   ],
+   [
+    423.2,
+    "models or improving their capabilities without it being like, yeah, we're"
+   ],
+   [
+    426.4,
+    "going"
+   ],
+   [
+    426.7,
+    "to train a full new generation, you know, with a massive run across"
+   ],
+   [
+    429.8,
+    "all these data"
+   ],
+   [
+    430.5,
+    "centers, like if there was some either like structural"
+   ],
+   [
+    434.1,
+    "for running to make, to"
+   ],
+   [
+    436.1,
+    "bring it to running, you know, if all of a sudden you didn't"
+   ],
+   [
+    438.7,
+    "have to like train"
+   ],
+   [
+    439.5,
+    "by running, you could train by putting those little like muscle things on"
+   ],
+   [
+    442.5,
+    "you."
+   ],
+   [
+    443,
+    "And it like makes your muscles."
+   ],
+   [
+    444.3,
+    "Like, yeah, like they just find a hack."
+   ],
+   [
+    447.6,
+    "Uh, I mean, I feel like we're, again, it really just does depend"
+   ],
+   [
+    451.1,
+    "on your"
+   ],
+   [
+    451.6,
+    "definition, but I, I would think that how I think of it, if"
+   ],
+   [
+    453.7,
+    "you were going to play"
+   ],
+   [
+    454.5,
+    "Switzerland, if like we're thinking Mormon wives edition, we gotta"
+   ],
+   [
+    458,
+    "take a take."
+   ],
+   [
+    459.2,
+    "Yeah."
+   ],
+   [
+    459.5,
+    "Take a stake."
+   ],
+   [
+    460.1,
+    "I think that, I think we haven't reached AGI"
+   ],
+   [
+    463.5,
+    "yet."
+   ],
+   [
+    464.2,
+    "Why?"
+   ],
+   [
+    465.3,
+    "Because I think that I think"
+   ],
+   [
+    468.8,
+    "to your point, in order to"
+   ],
+   [
+    472.2,
+    "actually replace a"
+   ],
+   [
+    474,
+    "human or match a human level capability, I do think there needs"
+   ],
+   [
+    477.6,
+    "to be more"
+   ],
+   [
+    478.5,
+    "ability to own end-to-end processes."
+   ],
+   [
+    480.8,
+    "Yeah, how close are we?"
+   ],
+   [
+    485.9,
+    "I mean, I feel like the people within the labs"
+   ],
+   [
+    487.8,
+    "have a much better view, but--"
+   ],
+   [
+    489,
+    "But you gotta put a stake in it."
+   ],
+   [
+    490.4,
+    "Well, that's what I was gonna say."
+   ],
+   [
+    491.2,
+    "So Sam Altman, for example, from"
+   ],
+   [
+    494.6,
+    "OpenAI, said--"
+   ],
+   [
+    495.7,
+    "But what is your opinion?"
+   ],
+   [
+    496.5,
+    "I want you, I think something that's so cool"
+   ],
+   [
+    499.3,
+    "about this world is no one knows."
+   ],
+   [
+    502.2,
+    "It's insane that people at these places"
+   ],
+   [
+    505.8,
+    "are like,"
+   ],
+   [
+    506.8,
+    "I don't know, that's the scary part of it."
+   ],
+   [
+    510,
+    "It's like the people actually building it don't know."
+   ],
+   [
+    511.9,
+    "So I genuinely wanna know your point"
+   ],
+   [
+    515.5,
+    "of view."
+   ],
+   [
+    516.8,
+    "My guess is that as"
+   ],
+   [
+    520.2,
+    "consumers,"
+   ],
+   [
+    520.9,
+    "we will have access to models that"
+   ],
+   [
+    524.4,
+    "feel like AGI"
+   ],
+   [
+    526,
+    "next year at some point,"
+   ],
+   [
+    528.1,
+    "like maybe towards the end of 2027, but I"
+   ],
+   [
+    531.5,
+    "think--"
+   ],
+   [
+    531.9,
+    "So you think towards the end of 2027,"
+   ],
+   [
+    533.7,
+    "we will have models that perform above an"
+   ],
+   [
+    537.3,
+    "average human"
+   ],
+   [
+    538.2,
+    "for [unclear]. - Average human level."
+   ],
+   [
+    540.1,
+    "At or above the average"
+   ],
+   [
+    542.4,
+    "for at or above the average"
+   ],
+   [
+    544.3,
+    "human's capability"
+   ],
+   [
+    545,
+    "human's capability"
+   ],
+   [
+    546.8,
+    "for the majority of tasks that we do."
+   ],
+   [
+    549.8,
+    "I think we're road blocked in"
+   ],
+   [
+    553.6,
+    "an inability"
+   ],
+   [
+    558.2,
+    "to learn how to apply in other scenarios"
+   ],
+   [
+    561.5,
+    "and we don't have enough either"
+   ],
+   [
+    564.8,
+    "breadth or depth"
+   ],
+   [
+    570,
+    "to make up for that."
+   ],
+   [
+    571.1,
+    "Like I think if we had so much like where a"
+   ],
+   [
+    574.8,
+    "model"
+   ],
+   [
+    575.1,
+    "could really want run end to end on like managing"
+   ],
+   [
+    578.5,
+    "emails"
+   ],
+   [
+    578.8,
+    "or like something like relatively simple"
+   ],
+   [
+    580.9,
+    "that like I feel like you still gotta be like doing"
+   ],
+   [
+    583.7,
+    "some of this stuff, like the context isn't quite there."
+   ],
+   [
+    587.4,
+    "I mean, but like when you have your"
+   ],
+   [
+    591,
+    "AI do that"
+   ],
+   [
+    592.5,
+    "if you thought it was totally there."
+   ],
+   [
+    594.3,
+    "I mean, I will say even in the past couple of weeks"
+   ],
+   [
+    596.1,
+    "like I,"
+   ],
+   [
+    601.3,
+    "Yeah, I think that by next year, there will be"
+   ],
+   [
+    604.8,
+    "people who have like their agent"
+   ],
+   [
+    606.9,
+    "just fully running their email."
+   ],
+   [
+    608.3,
+    "Totally. Like right now is what I'm saying."
+   ],
+   [
+    610.3,
+    "Oh, yeah, right now. I don't think it's I"
+   ],
+   [
+    613.7,
+    "think honestly, if I like dedicated"
+   ],
+   [
+    615.9,
+    "enough time to like setting up the system, it"
+   ],
+   [
+    619.5,
+    "could manage my email better than"
+   ],
+   [
+    621.9,
+    "me."
+   ],
+   [
+    622.3,
+    "Really?"
+   ],
+   [
+    623.3,
+    "Yeah."
+   ],
+   [
+    624.3,
+    "I think there's too much context for me, because I think there's"
+   ],
+   [
+    627.8,
+    "like different"
+   ],
+   [
+    628.4,
+    "email accounts."
+   ],
+   [
+    629.3,
+    "I think there's different ways that I want to convey on the email"
+   ],
+   [
+    632.1,
+    "accounts."
+   ],
+   [
+    632.3,
+    "I think there's fraud versus not that it isn't good at"
+   ],
+   [
+    635.7,
+    "like detecting."
+   ],
+   [
+    636.3,
+    "I think that I think there's"
+   ],
+   [
+    639.6,
+    "too many inconsistencies."
+   ],
+   [
+    641.3,
+    "So like a simple task of doing an email"
+   ],
+   [
+    644.9,
+    "is actually much, much more complicated"
+   ],
+   [
+    647.3,
+    "because there's so many details."
+   ],
+   [
+    648.3,
+    "And I think that is why"
+   ],
+   [
+    651.5,
+    "I would say three years."
+   ],
+   [
+    654.3,
+    "I think it's a little on the high side. I'd say two and"
+   ],
+   [
+    657.2,
+    "a half to be honest."
+   ],
+   [
+    658.3,
+    "So you think like 2029."
+   ],
+   [
+    661.3,
+    "Yeah, to do like to truly do the"
+   ],
+   [
+    664.6,
+    "breadth of tasks to the depth because I"
+   ],
+   [
+    667.9,
+    "think"
+   ],
+   [
+    668.4,
+    "it's like twofold."
+   ],
+   [
+    669,
+    "One is like the actual models being built and all that stuff too."
+   ],
+   [
+    672.4,
+    "It's like like we were saying, like the energy to train"
+   ],
+   [
+    675.8,
+    "and like everything"
+   ],
+   [
+    676.8,
+    "supporting the models."
+   ],
+   [
+    678.7,
+    "And then I think there's kind of a like"
+   ],
+   [
+    682.2,
+    "societal shift that will slow down the"
+   ],
+   [
+    685,
+    "pace"
+   ],
+   [
+    685.3,
+    "of these models being built where like these companies will really"
+   ],
+   [
+    688.7,
+    "have to be"
+   ],
+   [
+    689.6,
+    "able to start"
+   ],
+   [
+    691.3,
+    "connecting with people and building"
+   ],
+   [
+    694.7,
+    "more trust and assurance and"
+   ],
+   [
+    698,
+    "just like what"
+   ],
+   [
+    700.1,
+    "like the unknown"
+   ],
+   [
+    703.2,
+    "is so scary and that will keep going. And I think they'll become"
+   ],
+   [
+    706.3,
+    "a turning"
+   ],
+   [
+    706.7,
+    "point where"
+   ],
+   [
+    708.1,
+    "for these powerhouses to keep going, they have to"
+   ],
+   [
+    711.7,
+    "have more public support than"
+   ],
+   [
+    713.7,
+    "than they do."
+   ],
+   [
+    715.6,
+    "But so you think there'll be enough public"
+   ],
+   [
+    719,
+    "pushback resistance from, you know."
+   ],
+   [
+    721.3,
+    "know, society that these companies will have to slow down their"
+   ],
+   [
+    724.6,
+    "model"
+   ],
+   [
+    725,
+    "advancements. And"
+   ],
+   [
+    726.6,
+    "that will string out how long it takes to get to AGI. Because"
+   ],
+   [
+    730,
+    "I totally agree"
+   ],
+   [
+    730.8,
+    "with you"
+   ],
+   [
+    731.2,
+    "that."
+   ],
+   [
+    732.2,
+    "I think that I think training that model and like the energy"
+   ],
+   [
+    735.7,
+    "and infrastructure"
+   ],
+   [
+    736.2,
+    "required"
+   ],
+   [
+    736.8,
+    "to do that."
+   ],
+   [
+    738,
+    "I think a big distinction too, is how you"
+   ],
+   [
+    741.4,
+    "define the full umbrella tasks. It's"
+   ],
+   [
+    743.8,
+    "like,"
+   ],
+   [
+    744.3,
+    "in theory, if we're talking about all human tasks, then you need to"
+   ],
+   [
+    746.1,
+    "start"
+   ],
+   [
+    746.3,
+    "talking about"
+   ],
+   [
+    746.8,
+    "the physical world too."
+   ],
+   [
+    747.8,
+    "Right."
+   ],
+   [
+    748.8,
+    "And then there's a total."
+   ],
+   [
+    749.8,
+    "So you're saying, I don't think robots would be there. So yeah, I"
+   ],
+   [
+    752,
+    "totally agree"
+   ],
+   [
+    752.4,
+    "with that."
+   ],
+   [
+    752.7,
+    "I don't think like physical tasks will be in the next couple of"
+   ],
+   [
+    755.1,
+    "years."
+   ],
+   [
+    755.3,
+    "Okay. I think maybe two years, but I think one year is two."
+   ],
+   [
+    758.3,
+    "I think it's too"
+   ],
+   [
+    759.3,
+    "quick. I"
+   ],
+   [
+    759.9,
+    "think there's too much that has to be done to"
+   ],
+   [
+    763.6,
+    "get there. We're just so far from"
+   ],
+   [
+    766.3,
+    "it right"
+   ],
+   [
+    766.6,
+    "now. So [unclear]. What is like, what"
+   ],
+   [
+    769.4,
+    "is something that a"
+   ],
+   [
+    770.3,
+    "year from"
+   ],
+   [
+    770.6,
+    "now we can test and you know, record the latest model attempting and"
+   ],
+   [
+    774.2,
+    "you're"
+   ],
+   [
+    774.4,
+    "like, it's going"
+   ],
+   [
+    775.4,
+    "to fall flat."
+   ],
+   [
+    776.4,
+    "The examples I'm thinking of, aren't the average. It's like, why in radiology"
+   ],
+   [
+    780,
+    "can't we."
+   ],
+   [
+    785.6,
+    "we can, that AI gets better, but then they're like extreme"
+   ],
+   [
+    789.2,
+    "or like I'll go back and forth"
+   ],
+   [
+    791.6,
+    "with it on like putting a website together, a"
+   ],
+   [
+    795.1,
+    "really simple personal website."
+   ],
+   [
+    796.7,
+    "And it's, it's horrible."
+   ],
+   [
+    798.8,
+    "It's actually so horrible."
+   ],
+   [
+    800,
+    "I, you, the task has to be so"
+   ],
+   [
+    803.3,
+    "defined and clear and in like, but what,"
+   ],
+   [
+    806.7,
+    "uh, I hear you"
+   ],
+   [
+    808.3,
+    "that the first output was probably horrible, but what if you told it"
+   ],
+   [
+    811.8,
+    "takes six hours and"
+   ],
+   [
+    812.9,
+    "keep evaluating your own output,"
+   ],
+   [
+    816.1,
+    "improving it, looking at best"
+   ],
+   [
+    819.3,
+    "practices that exist elsewhere."
+   ],
+   [
+    821.8,
+    "Good point."
+   ],
+   [
+    822.8,
+    "I think that's what a human would do, right?"
+   ],
+   [
+    824.1,
+    "It's not like a human is going to take five minutes and have"
+   ],
+   [
+    827,
+    "a beautiful ready website."
+   ],
+   [
+    827.9,
+    "I feel like what's interesting is people that are actually trying to take"
+   ],
+   [
+    831.1,
+    "a more concrete"
+   ],
+   [
+    831.8,
+    "tangible approach and building out these benchmarks and saying, you know,"
+   ],
+   [
+    834.7,
+    "we're going to build"
+   ],
+   [
+    835.8,
+    "a test and actually score different models on it."
+   ],
+   [
+    838.5,
+    "So like there's an example of one called arc AGI."
+   ],
+   [
+    841.9,
+    "That's, you know, I think it's a private foundation or, you know,"
+   ],
+   [
+    845.3,
+    "maybe it's a nonprofit"
+   ],
+   [
+    846.4,
+    "foundation, the ARC prize foundation that created this series"
+   ],
+   [
+    849.8,
+    "of tests where you give a model,"
+   ],
+   [
+    853.1,
+    "you know, a novel situation. I think one version of it earlier on"
+   ],
+   [
+    856.7,
+    "was like almost like video games"
+   ],
+   [
+    858.4,
+    "that it had to figure out how to crack the puzzle. Yeah. How"
+   ],
+   [
+    861.1,
+    "How do they know what's in the test? How do"
+   ],
+   [
+    862.8,
+    "they know to train the model to do volume tests? Well, I think"
+   ],
+   [
+    866,
+    "then you can create new data sets"
+   ],
+   [
+    867.7,
+    "that are similar where it's, you know, you sort of figure out how"
+   ],
+   [
+    871,
+    "they're testing and now you create"
+   ],
+   [
+    872.5,
+    "from your old model, you figure out how they're testing. Well, I think"
+   ],
+   [
+    875.9,
+    "they released information"
+   ],
+   [
+    876.7,
+    "on, you know, here's our test that we put the last models through."
+   ],
+   [
+    880.1,
+    "Here's how they performed."
+   ],
+   [
+    881.2,
+    "And then you can kind of see, okay, there, maybe we can build"
+   ],
+   [
+    884.4,
+    "out simulations, struggling on this,"
+   ],
+   [
+    885.7,
+    "they're struggling in that. Yeah. And then you can build up its capabilities"
+   ],
+   [
+    888.9,
+    "in those specific areas."
+   ],
+   [
+    889.9,
+    "And so I think it's kind of like a back and forth where"
+   ],
+   [
+    893,
+    "the different benchmark creators keep"
+   ],
+   [
+    894.2,
+    "creating new, harder benchmarks. And then the models, uh, you"
+   ],
+   [
+    897.8,
+    "know, perform high enough that"
+   ],
+   [
+    899.6,
+    "the benchmark is no longer really useful. It's good direction for the model"
+   ],
+   [
+    902.9,
+    "companies though,"
+   ],
+   [
+    903.4,
+    "to then get there. Like, I mean, I would love that if, if"
+   ],
+   [
+    906,
+    "someone was telling me and if I was"
+   ],
+   [
+    907.5,
+    "making a model and someone was telling me, no, it's not good here,"
+   ],
+   [
+    910.2,
+    "here, here. It gives me such"
+   ],
+   [
+    911.4,
+    "clear direction on how to improve. Right. It's kind of like math, right?"
+   ],
+   [
+    914.4,
+    "It's like once you've"
+   ],
+   [
+    915.3,
+    "finished algebra, you move on to the next class. So what do you"
+   ],
+   [
+    919,
+    "think say we do reach AGI in"
+   ],
+   [
+    921.1,
+    "2029? What is that going to mean for us, for"
+   ],
+   [
+    924.4,
+    "people in the workforce, for society?"
+   ],
+   [
+    927.8,
+    "I think I need to take an optimistic view to be curious about"
+   ],
+   [
+    930.7,
+    "it. And I think we know from like,"
+   ],
+   [
+    933.2,
+    "high key, the data, Mr. Education masters, that"
+   ],
+   [
+    936.8,
+    "having like fear and stress is not like"
+   ],
+   [
+    940.4,
+    "valuable"
+   ],
+   [
+    940.9,
+    "to trying to learn something. So I think I like, I'm"
+   ],
+   [
+    944.4,
+    "more curious when I'm optimistic about it."
+   ],
+   [
+    946.6,
+    "And therefore I try really hard to be optimistic, but I don't want"
+   ],
+   [
+    949.5,
+    "to be naive. So it's a hard"
+   ],
+   [
+    951,
+    "it's a hard line. And I think there's"
+   ],
+   [
+    954.7,
+    "a new wave of jobs and opportunities"
+   ],
+   [
+    957.8,
+    "that we can't imagine because it's not, we're not, we don't"
+   ],
+   [
+    961.3,
+    "know, but it."
+   ],
+   [
+    962.5,
+    "It's to the, \"Hey, we need more engineers for the data"
+   ],
+   [
+    966.1,
+    "centers.\""
+   ],
+   [
+    966.5,
+    "It's, \"We need more people understanding these"
+   ],
+   [
+    969.8,
+    "models and not writing Python in Hello"
+   ],
+   [
+    973.2,
+    "World,"
+   ],
+   [
+    973.7,
+    "but like [unclear] how these work.\""
+   ],
+   [
+    975.5,
+    "I think it's, \"We need more people training"
+   ],
+   [
+    979,
+    "educators on how this works.\""
+   ],
+   [
+    981.1,
+    "So I think there's then going to be a whole new"
+   ],
+   [
+    984.5,
+    "world of opportunities."
+   ],
+   [
+    985.4,
+    "And then I think you still have this big segment of"
+   ],
+   [
+    989,
+    "work and I think of jobs, and I think some"
+   ],
+   [
+    992.2,
+    "of it is, I think the majority"
+   ],
+   [
+    995.6,
+    "is not in average intelligence."
+   ],
+   [
+    998.1,
+    "When we're saying AGI, we're saying the average human intelligence."
+   ],
+   [
+    1001.5,
+    "We all are average in some way, but we all spike"
+   ],
+   [
+    1005.2,
+    "in different ways, whether it's our"
+   ],
+   [
+    1007.2,
+    "EQ, whether it is our relationships, whether it"
+   ],
+   [
+    1010.9,
+    "is, which is kind of the same as"
+   ],
+   [
+    1014.6,
+    "EQ, but"
+   ],
+   [
+    1015.5,
+    "whether it is your domain expertise, whether it's your experience."
+   ],
+   [
+    1017.5,
+    "The best architect is probably going to still be better"
+   ],
+   [
+    1020.8,
+    "than AI architecture, especially"
+   ],
+   [
+    1022.2,
+    "when you consider all the ways that they need to"
+   ],
+   [
+    1025.7,
+    "interact with other people and kind of"
+   ],
+   [
+    1028.1,
+    "end-to-end deliver the whole process."
+   ],
+   [
+    1029.5,
+    "I mean, I even think of the best EA."
+   ],
+   [
+    1033,
+    "People are like, EA is like executive assistants,"
+   ],
+   [
+    1036.5,
+    "assistants in general."
+   ],
+   [
+    1037.8,
+    "A lot of it can be automated."
+   ],
+   [
+    1039.5,
+    "I would argue your job just evolves."
+   ],
+   [
+    1042.3,
+    "You then, maybe you're not putting calendar invites on"
+   ],
+   [
+    1045.6,
+    "Google Calendar because Claude can"
+   ],
+   [
+    1047.4,
+    "do that, but there are still items that you have to do"
+   ],
+   [
+    1051,
+    "to support the person that looks"
+   ],
+   [
+    1052.7,
+    "different."
+   ],
+   [
+    1053.7,
+    "I actually think that a lot of that will change, and a lot"
+   ],
+   [
+    1056.7,
+    "of that has expertise, and then"
+   ],
+   [
+    1058.1,
+    "I think there are some jobs that don't fall into those"
+   ],
+   [
+    1061.7,
+    "categories, and that's when we"
+   ],
+   [
+    1063.3,
+    "have to evolve and learn."
+   ],
+   [
+    1065.8,
+    "I think it will be overwhelmingly positive,"
+   ],
+   [
+    1069.4,
+    "and I think that not just for"
+   ],
+   [
+    1073,
+    "jobs, I think"
+   ],
+   [
+    1074.6,
+    "it's for quality of life."
+   ],
+   [
+    1076.3,
+    "I think it's for ability to have healthcare"
+   ],
+   [
+    1079.7,
+    "breakthroughs that we haven't had."
+   ],
+   [
+    1081.7,
+    "I think it's the ability to drive."
+   ],
+   [
+    1082.7,
+    "down cost that in the U.S. we desperately"
+   ],
+   [
+    1086.4,
+    "need in healthcare,"
+   ],
+   [
+    1088.2,
+    "I think improve education."
+   ],
+   [
+    1089.8,
+    "Like I think there are incredible things"
+   ],
+   [
+    1092.1,
+    "that can come out of this."
+   ],
+   [
+    1093,
+    "But I think, I think that's one of the reasons"
+   ],
+   [
+    1095.5,
+    "I feel so passionate about doing this podcast"
+   ],
+   [
+    1097.2,
+    "is because I think we need more people in the space"
+   ],
+   [
+    1100.8,
+    "that are one, optimistic, but two just different voices."
+   ],
+   [
+    1104.1,
+    "And maybe I'm saying that wrong,"
+   ],
+   [
+    1105.1,
+    "but like when we're trying to bring in speakers"
+   ],
+   [
+    1108.2,
+    "for Stanford events as it relates to AI,"
+   ],
+   [
+    1111,
+    "like we do have to really, really,"
+   ],
+   [
+    1113.7,
+    "really go out of our way to get women."
+   ],
+   [
+    1115.9,
+    "And it's still, like we're still struggling."
+   ],
+   [
+    1119.1,
+    "And it's so much easier to get guys."
+   ],
+   [
+    1121.5,
+    "It's so much easier to get white guys"
+   ],
+   [
+    1125.2,
+    "in tech"
+   ],
+   [
+    1126.1,
+    "directionally within this radius"
+   ],
+   [
+    1129.7,
+    "'cause they have the biggest voice in the space."
+   ],
+   [
+    1131.6,
+    "And I think that is like, that's like"
+   ],
+   [
+    1135.2,
+    "so,"
+   ],
+   [
+    1135.6,
+    "that fires me up in like an optimistic way"
+   ],
+   [
+    1137.6,
+    "because I think, I think we want people"
+   ],
+   [
+    1140,
+    "who care about impact and all that stuff."
+   ],
+   [
+    1142.1,
+    "And there are people."
+   ],
+   [
+    1143.2,
+    "Like I'm not saying there's no one, but it's just not, it's"
+   ],
+   [
+    1146.5,
+    "not proportional."
+   ],
+   [
+    1147.2,
+    "Totally."
+   ],
+   [
+    1147.9,
+    "And I feel like we need more of those types of voices in"
+   ],
+   [
+    1151.1,
+    "the room because there"
+   ],
+   [
+    1152.1,
+    "will be very real implications for how this, you know, technology gets rolled"
+   ],
+   [
+    1155.6,
+    "out and government and corporations and policy,"
+   ],
+   [
+    1159.3,
+    "like in every facet of life."
+   ],
+   [
+    1163,
+    "So we need people who are actually in touch with the"
+   ],
+   [
+    1166.4,
+    "realities of those worlds."
+   ],
+   [
+    1167.7,
+    "And we need people who are on the ground with"
+   ],
+   [
+    1171.2,
+    "those people aware of their"
+   ],
+   [
+    1173.2,
+    "livelihoods versus sitting up in some building really"
+   ],
+   [
+    1176.8,
+    "detached from the"
+   ],
+   [
+    1178.1,
+    "realities of how some of this technology will affect"
+   ],
+   [
+    1181.5,
+    "most of society."
+   ],
+   [
+    1183.9,
+    "Now you've agreed with me and I asked you not to like,"
+   ],
+   [
+    1187.5,
+    "like, what's the"
+   ],
+   [
+    1188.4,
+    "opposite?"
+   ],
+   [
+    1189.5,
+    "What's the downside?"
+   ],
+   [
+    1191.6,
+    "Like they are so clearly, that's like very"
+   ],
+   [
+    1195,
+    "optimistic for, I think the normal"
+   ],
+   [
+    1197.5,
+    "sentiment as it relates to what will happen to us when we"
+   ],
+   [
+    1201,
+    "had AGI."
+   ],
+   [
+    1201.6,
+    "Yeah."
+   ],
+   [
+    1202.1,
+    "I think that like."
+   ],
+   [
+    1203.1,
+    "That, to me, is the worst case scenario, is"
+   ],
+   [
+    1206.6,
+    "that a lot of people just totally refuse"
+   ],
+   [
+    1209.7,
+    "to engage and kind of unplug from this"
+   ],
+   [
+    1213.5,
+    "discussion, and then meanwhile there are, in silos,"
+   ],
+   [
+    1217.2,
+    "people"
+   ],
+   [
+    1217.7,
+    "continuing to build and advance the technology, and then instead of us"
+   ],
+   [
+    1221.1,
+    "being thoughtful about"
+   ],
+   [
+    1222,
+    "how we implement it, it can be used for a lot"
+   ],
+   [
+    1225.6,
+    "of negative things, or even if we just"
+   ],
+   [
+    1228.3,
+    "think about workforce implications, that"
+   ],
+   [
+    1231.8,
+    "companies, a small subset of"
+   ],
+   [
+    1235.4,
+    "companies start to aggressively"
+   ],
+   [
+    1238.3,
+    "deploy this technology, and others aren't able to"
+   ],
+   [
+    1241.8,
+    "keep up."
+   ],
+   [
+    1242.7,
+    "Yeah, exactly."
+   ],
+   [
+    1243.7,
+    "They can cut costs so much."
+   ],
+   [
+    1245.7,
+    "They can accomplish a lot of what companies do today without"
+   ],
+   [
+    1249.1,
+    "the huge human cost, and"
+   ],
+   [
+    1250.6,
+    "so because of that, they're able to very quickly take"
+   ],
+   [
+    1254.1,
+    "over certain portions of industries,"
+   ],
+   [
+    1255.9,
+    "whatever, and totally disrupt existing players that"
+   ],
+   [
+    1259.4,
+    "employ so many people."
+   ],
+   [
+    1261.5,
+    "So I think that the best route to the"
+   ],
+   [
+    1265,
+    "good scenario is there being a lot of best"
+   ],
+   [
+    1268.5,
+    "practice"
+   ],
+   [
+    1268.9,
+    "sharing and just experimentation, slow but gradual"
+   ],
+   [
+    1272.3,
+    "experimentation of, how do we continue"
+   ],
+   [
+    1275.3,
+    "to adopt this technology in ways that empowers people, and I do think"
+   ],
+   [
+    1277.8,
+    "that there will be"
+   ],
+   [
+    1278.6,
+    "a lot of upheaval in the job market, just"
+   ],
+   [
+    1282.3,
+    "because, like you said, the very best EAs"
+   ],
+   [
+    1285.6,
+    "will absolutely continue to be in demand, but"
+   ],
+   [
+    1289.3,
+    "the average EA, I don't think, will be"
+   ],
+   [
+    1293,
+    "employed in five, 10 years in that role that they are today,"
+   ],
+   [
+    1296.4,
+    "and those people, 100% with"
+   ],
+   [
+    1297.8,
+    "the right training and resources, whatever, will be able"
+   ],
+   [
+    1301.2,
+    "to thrive in a different role,"
+   ],
+   [
+    1303.4,
+    "but I think the people that will succeed are going to be the"
+   ],
+   [
+    1306.3,
+    "ones who are willing and able"
+   ],
+   [
+    1307.7,
+    "to adapt and quickly learn."
+   ],
+   [
+    1310.2,
+    "What happens is I agree."
+   ],
+   [
+    1312.7,
+    "I think humans will adapt, but what"
+   ],
+   [
+    1316,
+    "do you say to every individual that"
+   ],
+   [
+    1319.3,
+    "they're like,"
+   ],
+   [
+    1320.3,
+    "\"Yes, but I have to worry about feeding my kids.\""
+   ],
+   [
+    1323.3,
+    "Yeah. - In my, and I currently have an EA"
+   ],
+   [
+    1326.9,
+    "job,"
+   ],
+   [
+    1327.3,
+    "and I sleep, like, there's no, I have no time"
+   ],
+   [
+    1330.8,
+    "in the day. I do my job, I take care"
+   ],
+   [
+    1334.4,
+    "of the family,"
+   ],
+   [
+    1335.4,
+    "I do eight other things, and, like, what"
+   ],
+   [
+    1338.9,
+    "do you? - I think that one, like,"
+   ],
+   [
+    1342.4,
+    "learning how to use these"
+   ],
+   [
+    1344.6,
+    "tools to make yourself indispensable, you know, like, an"
+   ],
+   [
+    1348,
+    "EA now can do so much more than they"
+   ],
+   [
+    1351.4,
+    "could"
+   ],
+   [
+    1351.7,
+    "five years ago, and I do think"
+   ],
+   [
+    1355.1,
+    "that there's so much in the workforce"
+   ],
+   [
+    1358.5,
+    "today that is personal"
+   ],
+   [
+    1360.5,
+    "and relationship-driven, that's your point. Like, I don't think this is going"
+   ],
+   [
+    1363,
+    "to be some overnight"
+   ],
+   [
+    1363.8,
+    "thing. - Yeah. - I think it'll be over the course"
+   ],
+   [
+    1367.3,
+    "of several years, the work that historically sat"
+   ],
+   [
+    1369.9,
+    "with EAs is going to get consolidated, there will be fewer EAs doing"
+   ],
+   [
+    1373.4,
+    "that, the EAs will also expand"
+   ],
+   [
+    1374.9,
+    "their, you know, capability set, or what they're"
+   ],
+   [
+    1378.3,
+    "expected to do, and some EAs will go"
+   ],
+   [
+    1381.7,
+    "become"
+   ],
+   [
+    1382.1,
+    "something else. They'll work in"
+   ],
+   [
+    1383.8,
+    "operations, they'll do strategy, they'll do"
+   ],
+   [
+    1385.8,
+    "whatever else. - Yeah."
+   ],
+   [
+    1388.5,
+    "But I think it, like, someone to be prepared"
+   ],
+   [
+    1392.2,
+    "to make those changes needs to be learning,"
+   ],
+   [
+    1396,
+    "either a new skill set that's going to be more defensible against"
+   ],
+   [
+    1399.5,
+    "the technology of which there"
+   ],
+   [
+    1400.9,
+    "are many, like you said, especially physical jobs out in the world doing"
+   ],
+   [
+    1404.3,
+    "things, robotics will be"
+   ],
+   [
+    1405.3,
+    "much slower to catch up, although, you know, I think in five"
+   ],
+   [
+    1408.7,
+    "years we'll be talking about"
+   ],
+   [
+    1410.1,
+    "robotics the same way we are now about AI."
+   ],
+   [
+    1413.5,
+    "And I think part of it is just like,"
+   ],
+   [
+    1416.9,
+    "it's not just EAs,"
+   ],
+   [
+    1418.4,
+    "it's going to be a lot of different people, and so"
+   ],
+   [
+    1421.8,
+    "just the willingness to, like, learn and be"
+   ],
+   [
+    1424.2,
+    "adaptable. - And I guess, like, learning, yeah, in any"
+   ],
+   [
+    1427.7,
+    "way, like, on, you know. - And us too, like,"
+   ],
+   [
+    1431.3,
+    "I don't know that consulting is safe, you know, either."
+   ],
+   [
+    1434.8,
+    "Like, I think consulting will be around,"
+   ],
+   [
+    1437.3,
+    "and the best consultants will be in demand, but I think what the"
+   ],
+   [
+    1440.2,
+    "job looks like will and should"
+   ],
+   [
+    1441.5,
+    "change."
+   ],
+   [
+    1442.3,
+    "Yeah, I do think"
+   ],
+   [
+    1443.3,
+    "During the rate of change, obviously we didn't live through"
+   ],
+   [
+    1446.5,
+    "the whole internet revolution,"
+   ],
+   [
+    1447.9,
+    "but I do feel like from people who did, this is objectively"
+   ],
+   [
+    1451.4,
+    "just like hopping faster, but"
+   ],
+   [
+    1452.9,
+    "I do think that, to your point, it feels obvious to"
+   ],
+   [
+    1456.5,
+    "us now, but I bet that when the internet"
+   ],
+   [
+    1459.4,
+    "was first blowing up, it was a huge change"
+   ],
+   [
+    1463.1,
+    "in daily life, and all the things we assume"
+   ],
+   [
+    1466.7,
+    "is given now, like, \"Oh, you can't trust Wikipedia"
+   ],
+   [
+    1470.1,
+    "because anybody can put information"
+   ],
+   [
+    1471.9,
+    "on there, so you've got to make sure you spot-check it with"
+   ],
+   [
+    1475.4,
+    "sources, with citations,\" whatever."
+   ],
+   [
+    1476.6,
+    "All those things that we learned in grade school that seem just common"
+   ],
+   [
+    1480,
+    "knowledge, that's"
+   ],
+   [
+    1480.5,
+    "all something that has to be learned."
+   ],
+   [
+    1481.7,
+    "I think similarly with AI, it'll be like, \"Okay, you can't just"
+   ],
+   [
+    1485.2,
+    "take its answer for"
+   ],
+   [
+    1486.3,
+    "a given."
+   ],
+   [
+    1487.3,
+    "You need to build into it, having it iteratively check"
+   ],
+   [
+    1490.7,
+    "its own work and improve it, and then"
+   ],
+   [
+    1493.5,
+    "you need to validate it, and maybe you check it with another tool.\""
+   ],
+   [
+    1496.4,
+    "Yeah, I actually so agree when I'm"
+   ],
+   [
+    1499.9,
+    "working on this project to really"
+   ],
+   [
+    1503.3,
+    "make your AI personal."
+   ],
+   [
+    1505.5,
+    "It is so obvious now when people don't"
+   ],
+   [
+    1509.1,
+    "do the extra mile after on the words"
+   ],
+   [
+    1512.7,
+    "or the formatting,"
+   ],
+   [
+    1514.1,
+    "and I think right now, at least I feel like"
+   ],
+   [
+    1517.6,
+    "I'm at the place where I still need to do"
+   ],
+   [
+    1521.1,
+    "that, but I want to get to the"
+   ],
+   [
+    1524.6,
+    "place where mine is just better."
+   ],
+   [
+    1527.2,
+    "I trained my intern better than yours, and"
+   ],
+   [
+    1530.8,
+    "it got promoted really quickly, and I think"
+   ],
+   [
+    1534.4,
+    "then we could ... I would show you my tricks, but I"
+   ],
+   [
+    1537.9,
+    "think that's where I see it kind of"
+   ],
+   [
+    1540.2,
+    "going is you're not just using it"
+   ],
+   [
+    1543.5,
+    "better, but you have your ..."
+   ],
+   [
+    1546.3,
+    "You're designing your own systems."
+   ],
+   [
+    1547.9,
+    "Yes."
+   ],
+   [
+    1548.9,
+    "Yeah, totally."
+   ],
+   [
+    1550.3,
+    "Eat that up."
+   ],
+   [
+    1551.3,
+    "That's a good question."
+   ],
+   [
+    1552.3,
+    "Actually, I have two questions."
+   ],
+   [
+    1553.3,
+    "One is, okay, how do you stay curious and optimistic,"
+   ],
+   [
+    1557,
+    "even though there is a real chance that our"
+   ],
+   [
+    1560.2,
+    "jobs won't be there when we graduate?"
+   ],
+   [
+    1563.6,
+    "A year, I don't have a job yet,"
+   ],
+   [
+    1567.2,
+    "but your job and like how do you"
+   ],
+   [
+    1570.7,
+    "stay centered in the ambiguity?"
+   ],
+   [
+    1575.2,
+    "The second one, I totally forgot, so let's start with the"
+   ],
+   [
+    1578.8,
+    "first one."
+   ],
+   [
+    1579.5,
+    "I think very similarly to you that like, yes, there's going to be"
+   ],
+   [
+    1582.9,
+    "a lot of change and"
+   ],
+   [
+    1585.4,
+    "none of us can predict it. I certainly can't right now, so I"
+   ],
+   [
+    1587.8,
+    "might as well just take the"
+   ],
+   [
+    1588.9,
+    "attitude of preparing myself as best I can to be able to"
+   ],
+   [
+    1592.4,
+    "take advantage of whatever opportunities"
+   ],
+   [
+    1593.8,
+    "exist in the future and I think I really believe"
+   ],
+   [
+    1597.4,
+    "that that's the most powerful thing that anybody"
+   ],
+   [
+    1600.4,
+    "can do right now is just try to find the"
+   ],
+   [
+    1603.9,
+    "joy in learning and adapting and I think that similar"
+   ],
+   [
+    1607.4,
+    "to"
+   ],
+   [
+    1607.8,
+    "you, I just take the approach of this can either turn out really"
+   ],
+   [
+    1611.3,
+    "good or really bad and like we"
+   ],
+   [
+    1613.2,
+    "might as well prepare to set ourselves up to be a"
+   ],
+   [
+    1616.6,
+    "part of and contribute to the positive outcome."
+   ],
+   [
+    1619.2,
+    "What about guns? You make it, you buy"
+   ],
+   [
+    1622.9,
+    "the data, if you make it, if something"
+   ],
+   [
+    1626.5,
+    "could be dangerous,"
+   ],
+   [
+    1627.8,
+    "but it could be safe and you make it"
+   ],
+   [
+    1631.2,
+    "as accessible as possible, it doesn't make it safer,"
+   ],
+   [
+    1634.5,
+    "it does the reverse. How is AI not going to be"
+   ],
+   [
+    1638,
+    "the same? I'm playing devil's advocate to what you"
+   ],
+   [
+    1640.8,
+    "said. Well is your question like should we restrict access"
+   ],
+   [
+    1644.2,
+    "to AI use for like civilians and limit it"
+   ],
+   [
+    1647.2,
+    "to only people that are licensed or something like that or just not"
+   ],
+   [
+    1650.4,
+    "at all? Like do you think"
+   ],
+   [
+    1651.8,
+    "that's a fair argument? A gun to me is much more"
+   ],
+   [
+    1655.3,
+    "specific in what it is capable of, right? Like"
+   ],
+   [
+    1659.1,
+    "a gun can definitely create a lot of damage,"
+   ],
+   [
+    1662.5,
+    "but by me not having a gun it's not"
+   ],
+   [
+    1665.8,
+    "like I'm losing out"
+   ],
+   [
+    1667.3,
+    "on the opportunity to... Some people would"
+   ],
+   [
+    1670.8,
+    "argue to protect myself, but the range"
+   ],
+   [
+    1674.3,
+    "of applicability"
+   ],
+   [
+    1675.3,
+    "and use cases for something like AI is so wide that I feel"
+   ],
+   [
+    1678.7,
+    "like depriving some people of it or"
+   ],
+   [
+    1680.6,
+    "blocking them from it is just"
+   ],
+   [
+    1684.1,
+    "You know, blocking them from opportunity, economic opportunity, the ability"
+   ],
+   [
+    1687.5,
+    "to prosper"
+   ],
+   [
+    1688.2,
+    "way beyond, you know, self-defense or being able"
+   ],
+   [
+    1691.7,
+    "to hunt or whatever, you know, recreational"
+   ],
+   [
+    1694.7,
+    "shooting."
+   ],
+   [
+    1695.7,
+    "That's everything."
+   ],
+   [
+    1696.7,
+    "Like to me, if some people have AI and others are blocked from"
+   ],
+   [
+    1700.2,
+    "getting it, that's like, you"
+   ],
+   [
+    1701.6,
+    "know, depriving some people of education or"
+   ],
+   [
+    1705.3,
+    "electricity, you know, like something that"
+   ],
+   [
+    1708.5,
+    "is going to very clearly influence their ability"
+   ],
+   [
+    1712.1,
+    "to be successful in life, at work, et"
+   ],
+   [
+    1715.6,
+    "cetera."
+   ],
+   [
+    1716.1,
+    "Yeah."
+   ],
+   [
+    1717.1,
+    "That's a really good answer."
+   ],
+   [
+    1718.2,
+    "What do you think?"
+   ],
+   [
+    1719.2,
+    "So I think that was really well said."
+   ],
+   [
+    1721.9,
+    "I have nothing else to say."
+   ],
+   [
+    1723.4,
+    "What is your dream of AI?"
+   ],
+   [
+    1725.1,
+    "What are you seeing?"
+   ],
+   [
+    1726.1,
+    "Well, I think I've had way too much airtime the last little bit"
+   ],
+   [
+    1728.4,
+    "and you're also a much"
+   ],
+   [
+    1729.3,
+    "better dreamer than me."
+   ],
+   [
+    1730.4,
+    "So I'm going to flip that on you."
+   ],
+   [
+    1731.6,
+    "Well, good thing I'm"
+   ],
+   [
+    1734.9,
+    "already canceled."
+   ],
+   [
+    1736.5,
+    "I think my dream"
+   ],
+   [
+    1741.4,
+    "is that opportunity is"
+   ],
+   [
+    1746.2,
+    "the world is more"
+   ],
+   [
+    1751,
+    "equitable."
+   ],
+   [
+    1752.2,
+    "Everyone has the basic fundamental"
+   ],
+   [
+    1755.5,
+    "needs of life that now"
+   ],
+   [
+    1758.9,
+    "we are able to produce"
+   ],
+   [
+    1762.2,
+    "the food,"
+   ],
+   [
+    1763.5,
+    "the electricity, the housing, and the safety that we"
+   ],
+   [
+    1767.2,
+    "never are able to do because we were"
+   ],
+   [
+    1770.5,
+    "able to drive down costs, we're able to understand, like if"
+   ],
+   [
+    1774,
+    "you just take health care for a second,"
+   ],
+   [
+    1776.5,
+    "or like anything, like if we could understand like truly"
+   ],
+   [
+    1779.9,
+    "the data behind every problem and"
+   ],
+   [
+    1781.9,
+    "how it's solved across like, and apply it, because at that"
+   ],
+   [
+    1785.5,
+    "point AI learns how to apply"
+   ],
+   [
+    1787.5,
+    "to other situations back to the"
+   ],
+   [
+    1790.8,
+    "AGI, like we would not have,"
+   ],
+   [
+    1794.2,
+    "I love our nonprofit, but"
+   ],
+   [
+    1796.9,
+    "we would not have a million nonprofits doing a million different things."
+   ],
+   [
+    1799.7,
+    "It'd be very clear what is working and what is not."
+   ],
+   [
+    1801.9,
+    "We wouldn't have government spending so much money on health care."
+   ],
+   [
+    1804.3,
+    "Because we would understand what, and I think that's--"
+   ],
+   [
+    1807.7,
+    "We would develop drugs that prevent cancer and prevent--"
+   ],
+   [
+    1810.1,
+    "And that is so much cheaper."
+   ],
+   [
+    1811.1,
+    "diabetes."
+   ],
+   [
+    1811.7,
+    "And we can take out the middlemen,"
+   ],
+   [
+    1813.4,
+    "because everything can be transparent."
+   ],
+   [
+    1815.1,
+    "We have the privacy."
+   ],
+   [
+    1816,
+    "We don't need the extra cost in providing that infrastructure."
+   ],
+   [
+    1819.4,
+    "In my mind, there's a world where we all"
+   ],
+   [
+    1823,
+    "are able to live a"
+   ],
+   [
+    1826.7,
+    "life of not extreme, extreme"
+   ],
+   [
+    1830.3,
+    "devastation."
+   ],
+   [
+    1831.1,
+    "And I think that would be a beautiful, beautiful"
+   ],
+   [
+    1834.7,
+    "world."
+   ],
+   [
+    1835.1,
+    "And then the incentive to work hard and"
+   ],
+   [
+    1838.7,
+    "do that is not lost,"
+   ],
+   [
+    1841,
+    "because you're your drivers."
+   ],
+   [
+    1845.4,
+    "You've redefined."
+   ],
+   [
+    1846.8,
+    "You're not working for the extreme."
+   ],
+   [
+    1849.7,
+    "You're working to make meaning and to"
+   ],
+   [
+    1853.3,
+    "find purpose."
+   ],
+   [
+    1854.3,
+    "And I think that actually is like--"
+   ],
+   [
+    1857.1,
+    "I've never worked harder in my life when I feel that."
+   ],
+   [
+    1859.7,
+    "And I think that would be an incredible, incredible world."
+   ],
+   [
+    1863.2,
+    "Do you think that in that world, there"
+   ],
+   [
+    1866.4,
+    "needs to be something like a universal basic income"
+   ],
+   [
+    1868.6,
+    "to make that feasible?"
+   ],
+   [
+    1869.9,
+    "Or do you think that there could still"
+   ],
+   [
+    1871.1,
+    "be an expectation that enough people are"
+   ],
+   [
+    1872.9,
+    "able to find work that contributes to the economy,"
+   ],
+   [
+    1875.7,
+    "or there's enough demand for services"
+   ],
+   [
+    1879,
+    "still,"
+   ],
+   [
+    1879.5,
+    "and economics can play out, where people still all"
+   ],
+   [
+    1883,
+    "work a job?"
+   ],
+   [
+    1884.1,
+    "Or how do you imagine that?"
+   ],
+   [
+    1885.3,
+    "Yeah, I think in"
+   ],
+   [
+    1890.6,
+    "my dream, because then"
+   ],
+   [
+    1895.8,
+    "the stakes"
+   ],
+   [
+    1898.4,
+    "is meaning."
+   ],
+   [
+    1899.1,
+    "And a job, the purpose of a job,"
+   ],
+   [
+    1902.6,
+    "it has so much meaning to it."
+   ],
+   [
+    1905.6,
+    "And I think we all have"
+   ],
+   [
+    1909.4,
+    "such examples"
+   ],
+   [
+    1910.6,
+    "of someone in a job that is really hardworking"
+   ],
+   [
+    1914.1,
+    "that"
+   ],
+   [
+    1914.5,
+    "shouldn't have the pull and the admiration"
+   ],
+   [
+    1918.1,
+    "purely"
+   ],
+   [
+    1918.6,
+    "because of their position."
+   ],
+   [
+    1920,
+    "But they have more impact than nearly anyone else."
+   ],
+   [
+    1923.6,
+    "And I think--"
+   ],
+   [
+    1924.8,
+    "I think that will be like the"
+   ],
+   [
+    1927.7,
+    "new money."
+   ],
+   [
+    1928.6,
+    "I think we already know that like, I mean, I think that's like"
+   ],
+   [
+    1932.2,
+    "kind of dreaming a little"
+   ],
+   [
+    1933.6,
+    "bit, but I think we have to have some sort of, if"
+   ],
+   [
+    1937.1,
+    "everyone has the basics, but you still"
+   ],
+   [
+    1939.2,
+    "want more."
+   ],
+   [
+    1940.2,
+    "Like I would still love to order in sushi another day"
+   ],
+   [
+    1943.8,
+    "or two."
+   ],
+   [
+    1944.5,
+    "Like I would eat that up."
+   ],
+   [
+    1946.2,
+    "And so there's still some monetary desire."
+   ],
+   [
+    1949.7,
+    "And I think meaning would be so much"
+   ],
+   [
+    1953,
+    "greater in our humanness."
+   ],
+   [
+    1954.7,
+    "Like the thing that we add value isn't like, like"
+   ],
+   [
+    1958.1,
+    "I think our job would be so meaningful"
+   ],
+   [
+    1960.9,
+    "because it's not like we are doing the repetitive"
+   ],
+   [
+    1964.3,
+    "tasks that are so tedious and draining."
+   ],
+   [
+    1966.9,
+    "It's like our humanness is like what the"
+   ],
+   [
+    1970.5,
+    "world needs."
+   ],
+   [
+    1971.4,
+    "And I think that is so freaking sick."
+   ],
+   [
+    1973.6,
+    "Yeah, so hopefully we can use technology"
+   ],
+   [
+    1977,
+    "to help us gather and make accessible"
+   ],
+   [
+    1980.3,
+    "the"
+   ],
+   [
+    1980.7,
+    "information to much better allocate capital flows and where"
+   ],
+   [
+    1984.2,
+    "people are spending their"
+   ],
+   [
+    1985.7,
+    "time and money to ways that are actually evidence backed and creating real"
+   ],
+   [
+    1989,
+    "impact and helping"
+   ],
+   [
+    1989.8,
+    "people improve their lives."
+   ],
+   [
+    1992.2,
+    "So it's not like there needs to be this huge additional influx"
+   ],
+   [
+    1995.6,
+    "of money to support people."
+   ],
+   [
+    1997,
+    "It's really just shifting the systems"
+   ],
+   [
+    2000.5,
+    "that exist now to better distribute"
+   ],
+   [
+    2004.1,
+    "that capital"
+   ],
+   [
+    2005.3,
+    "so that folks live a better life and everything is"
+   ],
+   [
+    2008.7,
+    "just much more efficient."
+   ],
+   [
+    2010,
+    "What a beautiful, beautiful world."
+   ],
+   [
+    2011.5,
+    "Sounds pretty good."
+   ],
+   [
+    2012.5,
+    "Sign me up."
+   ],
+   [
+    2013.5,
+    "That was a good way to end."
+   ],
+   [
+    2015.8,
+    "That's an optimistic note."
+   ],
+   [
+    2016.8,
+    "We'll have to come back in a year and see."
+   ],
+   [
+    2018,
+    "And blow it up."
+   ],
+   [
+    2019,
+    "Hopefully we'll still be on that path."
+   ],
+   [
+    2020.7,
+    "What is one thing that when we shoot this episode one year from"
+   ],
+   [
+    2024,
+    "now, you still think"
+   ],
+   [
+    2025,
+    "AI is going to flop?"
+   ],
+   [
+    2028.4,
+    "Where is it going to fall short on the jagged frontier?"
+   ],
+   [
+    2030.7,
+    "Where is it going to fall"
+   ],
+   [
+    2034,
+    "short of AGI?"
+   ],
+   [
+    2035.7,
+    "I think it's, ooh."
+   ],
+   [
+    2042.7,
+    "I think it's, it's, I mean."
+   ],
+   [
+    2044.7,
+    "Even this is a silly answer, but"
+   ],
+   [
+    2048.2,
+    "it's gonna flop on, actually such a"
+   ],
+   [
+    2051.6,
+    "bad answer, but stick"
+   ],
+   [
+    2053.6,
+    "with me."
+   ],
+   [
+    2054.6,
+    "I'm being human."
+   ],
+   [
+    2055.6,
+    "Like, we, it was em dashes, where we were like,"
+   ],
+   [
+    2059.1,
+    "dots AI, and now it's like little dots."
+   ],
+   [
+    2061.8,
+    "And then it's just like, I think we will continue to track."
+   ],
+   [
+    2065,
+    "It's the same way that the AGI post is moving."
+   ],
+   [
+    2068.6,
+    "I think humans will continue to track,"
+   ],
+   [
+    2072.3,
+    "humans that use, that start to really"
+   ],
+   [
+    2075.6,
+    "integrate will"
+   ],
+   [
+    2076.6,
+    "always stay a few steps ahead, where people are"
+   ],
+   [
+    2080.1,
+    "able to detect it."
+   ],
+   [
+    2081.6,
+    "I really think that that will be really"
+   ],
+   [
+    2085.3,
+    "hard to do because I think we can"
+   ],
+   [
+    2088.9,
+    "show our humanness"
+   ],
+   [
+    2090.3,
+    "in ways that are so not the average,"
+   ],
+   [
+    2093.7,
+    "that I think it would just be so"
+   ],
+   [
+    2097.2,
+    "hard to replicate"
+   ],
+   [
+    2098.5,
+    "because it's not only how are you replicating"
+   ],
+   [
+    2102.1,
+    "what we've done, but how does my AI"
+   ],
+   [
+    2105.6,
+    "replicate"
+   ],
+   [
+    2106.1,
+    "how I'm gonna grow and change in the next year."
+   ],
+   [
+    2109.2,
+    "Like actually can't."
+   ],
+   [
+    2111.1,
+    "And I think that, let me cook, you"
+   ],
+   [
+    2114.6,
+    "know?"
+   ],
+   [
+    2115.1,
+    "So how do we test that?"
+   ],
+   [
+    2116.2,
+    "One year from now, we have one of your"
+   ],
+   [
+    2119.8,
+    "best friends, I try to create an AI replica"
+   ],
+   [
+    2123.4,
+    "of"
+   ],
+   [
+    2123.8,
+    "them, you come to both the real one and the AI one"
+   ],
+   [
+    2127.4,
+    "with some kind of problem that you"
+   ],
+   [
+    2129.5,
+    "want to advice on."
+   ],
+   [
+    2130.9,
+    "And we'll see if you can tell which one's the human"
+   ],
+   [
+    2134.3,
+    "and which one's the AI."
+   ],
+   [
+    2135.8,
+    "Is that what you mean though?"
+   ],
+   [
+    2136.8,
+    "Like the feeling of when you're talking to it, being able to tell"
+   ],
+   [
+    2139.7,
+    "what's AI or not?"
+   ],
+   [
+    2140.6,
+    "Or like in text or in what it creates or how it feels"
+   ],
+   [
+    2144,
+    "or what?"
+   ],
+   [
+    2144.6,
+    "I was thinking in like text and in"
+   ],
+   [
+    2147.9,
+    "like all of it in like, in like"
+   ],
+   [
+    2151.1,
+    "text design, in like"
+   ],
+   [
+    2152.8,
+    "text design, in the way that it portrays"
+   ],
+   [
+    2156.5,
+    "humanness, I think we will be able to"
+   ],
+   [
+    2160.2,
+    "find ways to poke"
+   ],
+   [
+    2162.1,
+    "holes."
+   ],
+   [
+    2163.2,
+    "Yeah."
+   ],
+   [
+    2164.2,
+    "So if you had me on the phone."
+   ],
+   [
+    2165.2,
+    "Or an agent that's mimicking my"
+   ],
+   [
+    2168.9,
+    "language,"
+   ],
+   [
+    2169.5,
+    "my tone, et cetera on the phone."
+   ],
+   [
+    2170.7,
+    "On FaceTime."
+   ],
+   [
+    2171.9,
+    "On FaceTime, interesting, okay."
+   ],
+   [
+    2174.1,
+    "If I had you on FaceTime, ain't"
+   ],
+   [
+    2177.5,
+    "no way."
+   ],
+   [
+    2178.5,
+    "And then another you, but it's not you."
+   ],
+   [
+    2181.9,
+    "Ain't no flippin' way."
+   ],
+   [
+    2184.5,
+    "Yeah, you'd be able to tell the difference."
+   ],
+   [
+    2185.8,
+    "Yeah, I'd be able to tell."
+   ],
+   [
+    2186.8,
+    "That's fair, that's definitely a very tough bar"
+   ],
+   [
+    2189.2,
+    "for AI to be able to pass, but I'll have to try it"
+   ],
+   [
+    2192.5,
+    "on you."
+   ],
+   [
+    2193,
+    "I love it, I think that's a good answer."
+   ],
+   [
+    2195,
+    "Oh my God, it is dark."
+   ],
+   [
+    2196.6,
+    "It's gotten dark."
+   ],
+   [
+    2199.2,
+    "Thank you for staying with us."
+   ],
+   [
+    2200.8,
+    "That was fun, that was a lot of fun."
+   ],
+   [
+    2202.9,
+    "We'll be back in a year."
+   ],
+   [
+    2203.8,
+    "We'll catch you on the flippity flop."
+   ],
+   [
+    2206.7,
+    "Peace."
+   ]
+  ]
+ }
+}

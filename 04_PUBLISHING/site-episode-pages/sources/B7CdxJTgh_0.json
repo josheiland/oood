@@ -1,0 +1,3288 @@
+{
+ "id": "B7CdxJTgh_0",
+ "title": "How We Use ChatGPT, Claude & Instinct as Personal Assistants",
+ "lengthSeconds": 2046,
+ "description": "Mary cleared her inboxes while cleaning the house. Josh built an assistant with Claude that can call in other AI tools. Both still have to decide what the agents should do, what to check, and when to keep control.\n\nWe share how we use ChatGPT dots, Claude and Instinct for emails, returns, appointments and reminders, the mistakes that became standing rules, and the difference between feeling productive and finishing something useful. Then we pick a first task for our parents and siblings.\n\nTry one recurring task you can easily check. Give the agent a clear goal, keep approval for messages and purchases, and count your briefing, review and correction time alongside the time it saves.\n\nWant to try Instinct? Comment and we'll send you a referral code.\n\nChapters\n00:00 Personal agents, real life\n00:46 Clearing inboxes by voice\n04:33 Does it really save time?\n07:38 What to hand off\n09:22 Picking the right tool\n14:45 Rules learned the hard way\n19:00 Returns, scheduling and reminders\n21:06 Access, trust and the send button\n23:38 How to start\n27:29 How Josh built his own assistant\n29:38 What our families should try\n\nOut of Our Depth\nWebsite: https://outofourdepth.com/\nYouTube: https://www.youtube.com/@OutOfOurDepthPod\nInstagram: https://www.instagram.com/OutOfOurDepthPod/\nSpotify: https://outofourdepth.com/spotify\nQuestions or ideas: hi@outofourdepth.com\n\nTools and resources\nChatGPT dots: https://openai.com/index/introducing-dots/\nClaude Duet: https://claude.com/product/claude-duet\nClaude Code: https://code.claude.com/docs/en/overview\nInstinct: https://instinct.com/\nInstinct privacy policy and training controls: https://instinct.com/privacy-policy\nComposio: https://composio.dev/\n\nEarlier episodes we mention:\nWhat the Heck is an AI Agent? https://youtu.be/rxethT04zMY\nHow to Make AI Actually Sound Like You: https://youtu.be/_d-hzc6Lt5c\nClaude Skills Tutorial: Teach AI Your Voice and Style: https://youtu.be/V_DVa4fi3q0\n\nA few details behind the conversation:\nMETR stands for Model Evaluation and Threat Research. The example is its 2025 study of 16 experienced open-source developers completing 246 tasks with the tools available then. Tasks took 19% longer with AI, although developers felt faster. It is a historical example of why feelings and measurement can differ. METR's later follow-up suggested improvement but had substantial selection and measurement limits; it does not establish a universal current productivity effect.\n2025 study: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/\n2026 follow-up: https://metr.org/blog/2026-02-24-uplift-update/\n\nThese are our personal workflows and opinions, recorded November 2026. Features, pricing and access can change. Instinct's training opt-out has exceptions and does not mean all sharing or processing stops; its policy treats directly received Google Workspace data separately. Review the current settings and policy before connecting an account. An agent reporting that it finished a task still needs verification.\n\n#AIAgents #ChatGPT #Claude #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/how-we-use-chatgpt-claude-instinct-as-personal-assistants/id6819080935?i=1000803377693",
+ "spotify": null,
+ "transcript": {
+  "source": "01_EPISODES/E014-personal-agents/captions.srt",
+  "sha256": "033fd8f089180a6e0f15acfed92fc432dc475e18906990598722b9067fb6916b",
+  "version": "v9, the published cut (E014 README: the captions are the v9 package files)",
+  "cues": [
+   [
+    0.1,
+    "I was calling him and you would not believe."
+   ],
+   [
+    2.8,
+    "I cleared all my inboxes, I cleared all my Slacks,"
+   ],
+   [
+    6.8,
+    "and I was pushing things forward while I was cleaning"
+   ],
+   [
+    9.4,
+    "my house,"
+   ],
+   [
+    16.9,
+    "Booyah."
+   ],
+   [
+    18.1,
+    "Here we go."
+   ],
+   [
+    19.2,
+    "What is up?"
+   ],
+   [
+    20.5,
+    "Today we're talking personal agents."
+   ],
+   [
+    21.9,
+    "What are we gonna hit?"
+   ],
+   [
+    22.9,
+    "We're gonna hit how we use them,"
+   ],
+   [
+    25.2,
+    "what the limits are,"
+   ],
+   [
+    26.6,
+    "and how you should use them going forward."
+   ],
+   [
+    28.8,
+    "Easy, let's get into it."
+   ],
+   [
+    30,
+    "Easy peasy."
+   ],
+   [
+    31.1,
+    "my agent that I'm using right now is Dot by ChatGPT."
+   ],
+   [
+    34.7,
+    "And when we talk about personal agents,"
+   ],
+   [
+    35.9,
+    "we really just mean AI that is running on task more for you"
+   ],
+   [
+    39.9,
+    "and has a lot of your personal context and access to tools"
+   ],
+   [
+    44.4,
+    "so that it can just do things on your behalf."
+   ],
+   [
+    46.4,
+    "Yes."
+   ],
+   [
+    46.8,
+    "I love this, okay, let me talk you through my agents."
+   ],
+   [
+    49.2,
+    "The biggest unlock, actually not all my agents,"
+   ],
+   [
+    51,
+    "but the biggest unlock I had this week was calling up Dot."
+   ],
+   [
+    55,
+    "So getting him on the phone, I think it's a guy,"
+   ],
+   [
+    58.2,
+    "I don't know, she--"
+   ],
+   [
+    59.3,
+    "What do you name it, a Billy, right?"
+   ],
+   [
+    60.7,
+    "No, that was my Grokbot."
+   ],
+   [
+    62,
+    "Oh, gotcha."
+   ],
+   [
+    64,
+    "Thank you so much, after my dad is Grokbot, but--"
+   ],
+   [
+    66.2,
+    "So your Dot is just called Dot?"
+   ],
+   [
+    67.7,
+    "Dottie, yeah."
+   ],
+   [
+    68.8,
+    "Oh, what, that was my Dot's name."
+   ],
+   [
+    70.4,
+    "Really?"
+   ],
+   [
+    71.2,
+    "Yours is Dottie Jr. then."
+   ],
+   [
+    72.4,
+    "Yeah, sure, how do you know mine's younger?"
+   ],
+   [
+    75,
+    "Well, 'cause I made mine way before."
+   ],
+   [
+    76.4,
+    "That's sexist."
+   ],
+   [
+    78.4,
+    "Canceled, I'm just kidding."
+   ],
+   [
+    80,
+    "I made mine way after that, that's true."
+   ],
+   [
+    82.8,
+    "I was calling him and you would not believe."
+   ],
+   [
+    85.6,
+    "I cleared all my inboxes, I cleared all my Slacks,"
+   ],
+   [
+    89.6,
+    "and I was pushing things forward while I was cleaning"
+   ],
+   [
+    92.2,
+    "my house, and this might be a little bit more specific"
+   ],
+   [
+    96,
+    "to me, but let me paint the picture."
+   ],
+   [
+    98.1,
+    "I'm dyslexic, I don't like reading,"
+   ],
+   [
+    100.1,
+    "and it takes a lot of mental energy for me"
+   ],
+   [
+    103.8,
+    "to clear my inboxes and to clear my Slacks."
+   ],
+   [
+    107.4,
+    "I do a lot of work for a nonprofit on email and Slack,"
+   ],
+   [
+    111.4,
+    "and I do a lot of work for Stanford in my emails and Slacks,"
+   ],
+   [
+    116.7,
+    "and they were overflowing, they were overflowing,"
+   ],
+   [
+    119.5,
+    "and I talked through each one, and I think the thing"
+   ],
+   [
+    121.6,
+    "that I was so excited about is it used my voice skill,"
+   ],
+   [
+    125.1,
+    "it used things that I previously had as a scheduled task,"
+   ],
+   [
+    130.2,
+    "but it was able to read the draft,"
+   ],
+   [
+    131.8,
+    "I was able to share feedback and go into the next one,"
+   ],
+   [
+    134.3,
+    "and as it was working on something,"
+   ],
+   [
+    135.9,
+    "it would go into the next thing, so I was being always used,"
+   ],
+   [
+    139.3,
+    "and I think the initial quick responses were nice,"
+   ],
+   [
+    143.9,
+    "and then it was things like we had someone"
+   ],
+   [
+    146.8,
+    "for a group project later today say, hey,"
+   ],
+   [
+    148.8,
+    "can we do this work where I was able to say yes,"
+   ],
+   [
+    151.2,
+    "and I just included a Google Meet invite in,"
+   ],
+   [
+    154.8,
+    "or Google Meet link in the invite, things like that."
+   ],
+   [
+    158.7,
+    "I'm just talking to it, and so it's our,"
+   ],
+   [
+    161.3,
+    "we can only have so much focus and motivation across the day,"
+   ],
+   [
+    166.6,
+    "and for me, it was such an unlock,"
+   ],
+   [
+    168.3,
+    "because I can do so many things that I have to do"
+   ],
+   [
+    171.2,
+    "without tapping into my stores of motivation and focus,"
+   ],
+   [
+    175.4,
+    "and I thought that was the world's biggest thing."
+   ],
+   [
+    179.8,
+    "I went back to it later after using for a while,"
+   ],
+   [
+    182,
+    "and it was trash, and what I found out is"
+   ],
+   [
+    184.4,
+    "with at least Dottie, you gotta reboot it sometimes,"
+   ],
+   [
+    187,
+    "it can get overflowed with the context,"
+   ],
+   [
+    189.2,
+    "similar to what we were talking about"
+   ],
+   [
+    190.9,
+    "with anything related to AI is"
+   ],
+   [
+    193.2,
+    "when you give it too much information"
+   ],
+   [
+    194.8,
+    "and it's not specific enough,"
+   ],
+   [
+    196.3,
+    "it doesn't know where to focus, it forgets things,"
+   ],
+   [
+    198.4,
+    "it gets confused, and so this is very similar."
+   ],
+   [
+    202.2,
+    "It was not being as efficient and focused"
+   ],
+   [
+    204.6,
+    "as I was used to it being, and I did a little research,"
+   ],
+   [
+    207.8,
+    "and I just needed to reboot it, basically refresh it,"
+   ],
+   [
+    211.3,
+    "and we were off to clearing more inboxes and emails."
+   ],
+   [
+    216.8,
+    "I can't even explain to you how fired up I was."
+   ],
+   [
+    219,
+    "Yeah, that's a big unlock."
+   ],
+   [
+    220.2,
+    "Being able to multitask, and not only be able to talk to it,"
+   ],
+   [
+    223.5,
+    "but how to be able to take actions"
+   ],
+   [
+    225.2,
+    "while you're just not even on your computer at all."
+   ],
+   [
+    227.9,
+    "And it only pulled me into certain emails"
+   ],
+   [
+    231,
+    "that I needed my input on, so I have a lot of emails"
+   ],
+   [
+    235.3,
+    "that should, for the work that we do at AI at GSB,"
+   ],
+   [
+    240.6,
+    "it didn't refer to me, I don't need to know it,"
+   ],
+   [
+    242.8,
+    "it would automatically move it and store it in that folder,"
+   ],
+   [
+    245.4,
+    "same with Run Your City."
+   ],
+   [
+    246.3,
+    "If other people are handling it,"
+   ],
+   [
+    248.2,
+    "it would remove it from the inbox."
+   ],
+   [
+    249.4,
+    "It was truly only pulling in my attention and focus"
+   ],
+   [
+    252.4,
+    "when it was needed, and we could have a conversation"
+   ],
+   [
+    254.9,
+    "about it, and I think when I think about my focus"
+   ],
+   [
+    259.3,
+    "and attention in the limited amount that we have"
+   ],
+   [
+    261.8,
+    "during the day, to be so thoughtful,"
+   ],
+   [
+    264.8,
+    "and I literally felt like I had a personal agent,"
+   ],
+   [
+    268.1,
+    "not an AI agent, I literally felt like--"
+   ],
+   [
+    270.1,
+    "Like an assistant."
+   ],
+   [
+    270.9,
+    "A very efficient assistant."
+   ],
+   [
+    272.9,
+    "Yeah, I love that."
+   ],
+   [
+    274.1,
+    "How much time are personal agents saving you"
+   ],
+   [
+    277.8,
+    "or adding to your day or week today?"
+   ],
+   [
+    282,
+    "I think they're saving a lot of time"
+   ],
+   [
+    284,
+    "and more so than that,"
+   ],
+   [
+    286.6,
+    "I think head space or like mental energy."
+   ],
+   [
+    289.7,
+    "And this is what I mean by that."
+   ],
+   [
+    291.1,
+    "I think there's a few things"
+   ],
+   [
+    292.1,
+    "that take up a lot of time daily"
+   ],
+   [
+    294.2,
+    "and I've now used personal agents"
+   ],
+   [
+    296.3,
+    "and I'm so delighted by the little nuggets."
+   ],
+   [
+    299,
+    "And where I think I've struggled"
+   ],
+   [
+    303.6,
+    "is quantifying where time is saved."
+   ],
+   [
+    306.8,
+    "For me personally, I wanna be in this."
+   ],
+   [
+    308.5,
+    "I wanna be messing around,"
+   ],
+   [
+    309.4,
+    "I wanna be thinking of experimenting."
+   ],
+   [
+    310.7,
+    "So time saved isn't the number one driver,"
+   ],
+   [
+    313.3,
+    "but we did see in doing this research"
+   ],
+   [
+    315.4,
+    "that we can't really trust ourselves to understand"
+   ],
+   [
+    320.4,
+    "or come to a conclusion on how much time"
+   ],
+   [
+    323.1,
+    "agents are saving us."
+   ],
+   [
+    324.3,
+    "We're wrong, we think it is."
+   ],
+   [
+    325.7,
+    "And honestly, I see it when you're doing stuff"
+   ],
+   [
+    328.4,
+    "because you'll be running on a million different things,"
+   ],
+   [
+    330.7,
+    "switching between things."
+   ],
+   [
+    332.1,
+    "And sometimes it's easier for me to see it"
+   ],
+   [
+    334.9,
+    "versus doing it on my own."
+   ],
+   [
+    336,
+    "I'm like, you're not finishing anything."
+   ],
+   [
+    337.7,
+    "You're running a million miles per hour,"
+   ],
+   [
+    339.6,
+    "doing 18 million things that are really cool,"
+   ],
+   [
+    342.5,
+    "but aren't useful."
+   ],
+   [
+    343.7,
+    "And I think that's when we started having a discussion,"
+   ],
+   [
+    345.7,
+    "just us two, on what does it look like"
+   ],
+   [
+    349.1,
+    "to be a really good manager for agents."
+   ],
+   [
+    352.9,
+    "And when we were working at Bain,"
+   ],
+   [
+    356.5,
+    "you give your supervisor very clear instructions,"
+   ],
+   [
+    362.7,
+    "you circle back. - Supervisee."
+   ],
+   [
+    363.7,
+    "Supervisee, yeah."
+   ],
+   [
+    365.3,
+    "Really clear instructions, you circle back,"
+   ],
+   [
+    367,
+    "hey, this is what I liked it, this is what I didn't like."
+   ],
+   [
+    368.5,
+    "And those are really the key things to,"
+   ],
+   [
+    372.7,
+    "I think, measure if what you're doing"
+   ],
+   [
+    375.3,
+    "is more efficient with agents."
+   ],
+   [
+    377.6,
+    "However, and by that, I mean,"
+   ],
+   [
+    380.7,
+    "briefing context plus babysitting plus feedback"
+   ],
+   [
+    386.1,
+    "and final review is all of that time together,"
+   ],
+   [
+    389.3,
+    "more efficient than if you were to build it out alone."
+   ],
+   [
+    391.9,
+    "There was a study by METR, which is this nonprofit"
+   ],
+   [
+    394.8,
+    "organization that does a lot of evaluation."
+   ],
+   [
+    396,
+    "They did a study last year in 2025 that found"
+   ],
+   [
+    399.2,
+    "that developers who were using agents for their coding work"
+   ],
+   [
+    402.7,
+    "thought that the agents were improving their efficiency"
+   ],
+   [
+    405.2,
+    "by 20%, but when they actually measured it,"
+   ],
+   [
+    407,
+    "it was actually worse by 20%."
+   ],
+   [
+    409.7,
+    "So like their mental projection of time savings"
+   ],
+   [
+    412.6,
+    "was clearly very off,"
+   ],
+   [
+    413.9,
+    "and you gotta be suspicious"
+   ],
+   [
+    415.4,
+    "because as you just said, we're not good at understanding"
+   ],
+   [
+    421.4,
+    "how much time is being saved."
+   ],
+   [
+    423.1,
+    "And on top of that, prioritizing."
+   ],
+   [
+    425.6,
+    "Totally."
+   ],
+   [
+    427.1,
+    "We now are able to build everything,"
+   ],
+   [
+    428.9,
+    "and we go back to not doing the thinking upfront,"
+   ],
+   [
+    433.7,
+    "building, doing a lot of stuff, and then realizing,"
+   ],
+   [
+    435.9,
+    "hey, totally missed the point."
+   ],
+   [
+    438,
+    "And that's what is really hard to measure,"
+   ],
+   [
+    440.7,
+    "but I think building kind of that muscle"
+   ],
+   [
+    443.1,
+    "of what does that look like to do the thinking,"
+   ],
+   [
+    445,
+    "where does it matter to do the thinking,"
+   ],
+   [
+    447.1,
+    "and how do I prioritize?"
+   ],
+   [
+    448.8,
+    "And I think you start to develop it with truly messing up"
+   ],
+   [
+    453.4,
+    "and doing it the wrong way and be like, gosh, dang it,"
+   ],
+   [
+    455.3,
+    "I could've done this more eventually."
+   ],
+   [
+    456.8,
+    "Definitely."
+   ],
+   [
+    458.4,
+    "Are there certain areas, like kind of moving on"
+   ],
+   [
+    460,
+    "to the next question around where you hand things off"
+   ],
+   [
+    462.3,
+    "to these models versus not, either because you feel like"
+   ],
+   [
+    465.2,
+    "it's where they're more capable or not,"
+   ],
+   [
+    466.8,
+    "or it's like things that you just don't want AI doing for you."
+   ],
+   [
+    469.7,
+    "And we talked a little bit about in the past,"
+   ],
+   [
+    471,
+    "like where we use AI versus not, but I'm curious now,"
+   ],
+   [
+    473.3,
+    "more recently with these agents, where you use them versus not."
+   ],
+   [
+    475.9,
+    "Yeah, I mean, I think there's a few things."
+   ],
+   [
+    479.7,
+    "With like the quick things that are repetitive"
+   ],
+   [
+    483.2,
+    "that aren't requiring that much thinking,"
+   ],
+   [
+    486.3,
+    "I think that is an easy handoff,"
+   ],
+   [
+    488.3,
+    "and I think everyone would say that."
+   ],
+   [
+    490.3,
+    "What I want to get to,"
+   ],
+   [
+    492.5,
+    "and I think it really requires being intentional,"
+   ],
+   [
+    495.9,
+    "is when I don't know the end goal or what I'm going to,"
+   ],
+   [
+    501.4,
+    "I think that is when I use agents the least efficiently,"
+   ],
+   [
+    505.2,
+    "and I'm better off not even doing it or not using AI."
+   ],
+   [
+    509.9,
+    "What do you mean by that?"
+   ],
+   [
+    510.8,
+    "Like what's an example?"
+   ],
+   [
+    511.6,
+    "An example of that is when I was preparing"
+   ],
+   [
+    513.2,
+    "for the AI@GSB presentation,"
+   ],
+   [
+    515.7,
+    "and I had a general idea of what I wanted to cover,"
+   ],
+   [
+    519.6,
+    "and I shared it with AI,"
+   ],
+   [
+    520.6,
+    "and it built me up a beautiful deck,"
+   ],
+   [
+    522.4,
+    "and I was going through each page,"
+   ],
+   [
+    524.1,
+    "really trying to finalize each page in the takeaway,"
+   ],
+   [
+    528,
+    "and I got to the end, and I'm like this thing is trash."
+   ],
+   [
+    530,
+    "Like there's no overarching storyline."
+   ],
+   [
+    532.3,
+    "It's not clear what the viewers are getting out of it"
+   ],
+   [
+    534.5,
+    "coming at the end,"
+   ],
+   [
+    536.4,
+    "and I think that I have had the same thing come up."
+   ],
+   [
+    539.9,
+    "We've run your city."
+   ],
+   [
+    541.5,
+    "The nonprofit we lead for goals and strategy and annual report."
+   ],
+   [
+    545.2,
+    "You have to be so clear on what is the goal"
+   ],
+   [
+    549.4,
+    "to then measure and give feedback to the agent"
+   ],
+   [
+    551.9,
+    "on this is where you're missing,"
+   ],
+   [
+    553,
+    "and this is where you aren't,"
+   ],
+   [
+    554.2,
+    "and I think things like emails, it's very easy."
+   ],
+   [
+    557,
+    "Read me back the email,"
+   ],
+   [
+    558.2,
+    "and I can tell you exactly why you aren't,"
+   ],
+   [
+    561.6,
+    "like are missing the mark."
+   ],
+   [
+    562.6,
+    "That makes sense,"
+   ],
+   [
+    563.5,
+    "and I feel like that's true kind of just like AI"
+   ],
+   [
+    565.4,
+    "more generally, but I'm curious,"
+   ],
+   [
+    567,
+    "as you think about using your dot"
+   ],
+   [
+    568.5,
+    "versus just ChatGPT on your computer,"
+   ],
+   [
+    571.1,
+    "are there any differences there,"
+   ],
+   [
+    572,
+    "or do you feel like you mentioned at this point,"
+   ],
+   [
+    573.3,
+    "it can reference all your skills,"
+   ],
+   [
+    574.6,
+    "it has the memory shared across,"
+   ],
+   [
+    576,
+    "like have you had any use cases where like,"
+   ],
+   [
+    578.5,
+    "you tried to have your dot build out a presentation,"
+   ],
+   [
+    580.2,
+    "but it didn't use the style, or like--"
+   ],
+   [
+    581.8,
+    "Yeah, wait, okay, I love that."
+   ],
+   [
+    583.3,
+    "So for a dot in particular,"
+   ],
+   [
+    585.9,
+    "I pretty much only use it now for calling,"
+   ],
+   [
+    589.3,
+    "and I go through my tasks,"
+   ],
+   [
+    592,
+    "I still think chat, and when I say chat,"
+   ],
+   [
+    594.7,
+    "I mean just like regular Claude chat,"
+   ],
+   [
+    597.3,
+    "I still think that is really good,"
+   ],
+   [
+    599.2,
+    "in terms of going by projects,"
+   ],
+   [
+    601.8,
+    "and having a subset of context,"
+   ],
+   [
+    603.8,
+    "I'm unsure if an agent can like go into each project,"
+   ],
+   [
+    608.3,
+    "but what I do like is when I'm like,"
+   ],
+   [
+    610.9,
+    "preparing for a presentation I gave yesterday,"
+   ],
+   [
+    612.7,
+    "in my healthcare class,"
+   ],
+   [
+    613.9,
+    "I'm in my healthcare project,"
+   ],
+   [
+    616.1,
+    "I'm telling it, use the undyslexify skill that I have,"
+   ],
+   [
+    619.4,
+    "outline my presentation,"
+   ],
+   [
+    621.2,
+    "and that in my mind, it's interactive,"
+   ],
+   [
+    624.4,
+    "I wanna be going back and forth,"
+   ],
+   [
+    626.3,
+    "I'm using chat, I'm not calling my personal agent,"
+   ],
+   [
+    629.1,
+    "I do think with Instinct for example,"
+   ],
+   [
+    631.1,
+    "where I'm less on the calling front,"
+   ],
+   [
+    633.6,
+    "I love using that to actually do my returns,"
+   ],
+   [
+    638.2,
+    "to let me know we just had a race this weekend,"
+   ],
+   [
+    642.3,
+    "what is the signup, what is my bib,"
+   ],
+   [
+    644.7,
+    "give me reminders, and what I really liked about Instinct,"
+   ],
+   [
+    647.8,
+    "that a chat couldn't mimic, is it circles back,"
+   ],
+   [
+    650.9,
+    "so it says, I had to get a medication refill,"
+   ],
+   [
+    654.3,
+    "and it signed on to my medical portal,"
+   ],
+   [
+    660.8,
+    "which I was shocked that it could do,"
+   ],
+   [
+    663.5,
+    "and then it messaged my provider,"
+   ],
+   [
+    666.1,
+    "'cause it wasn't going to CVS,"
+   ],
+   [
+    667.8,
+    "and it said I messaged your provider,"
+   ],
+   [
+    669.3,
+    "or let you know what it says,"
+   ],
+   [
+    671,
+    "at the end of the day, it gave me an update of,"
+   ],
+   [
+    672.9,
+    "hey your provider just circled back,"
+   ],
+   [
+    674.3,
+    "this is what they said,"
+   ],
+   [
+    676.1,
+    "and then I went back and forth with it,"
+   ],
+   [
+    678.5,
+    "saying what to say to the provider,"
+   ],
+   [
+    679.8,
+    "and now it's at CVS, and it gave me the update,"
+   ],
+   [
+    681.8,
+    "hey your provider ended up calling CVS,"
+   ],
+   [
+    684.5,
+    "it's now solved, go to CVS in the next week,"
+   ],
+   [
+    688.2,
+    "if you want your medication,"
+   ],
+   [
+    689.5,
+    "that is something that chat can't do,"
+   ],
+   [
+    692.2,
+    "in the way that it's being proactive,"
+   ],
+   [
+    694.5,
+    "and following up, and circling back,"
+   ],
+   [
+    696.7,
+    "and I've seen that be a really good use case"
+   ],
+   [
+    699.2,
+    "of personal agents."
+   ],
+   [
+    700.7,
+    "I haven't built my own,"
+   ],
+   [
+    702,
+    "so I'm curious when you go about thinking through"
+   ],
+   [
+    705.4,
+    "how you build your own,"
+   ],
+   [
+    707,
+    "what do you think is the value there,"
+   ],
+   [
+    710.5,
+    "versus using some of these out of the box,"
+   ],
+   [
+    712.6,
+    "now you have GrokBot, and chat,"
+   ],
+   [
+    715.3,
+    "Claude just came out with theirs,"
+   ],
+   [
+    716.8,
+    "which I still don't have access to,"
+   ],
+   [
+    719.3,
+    "but you somehow finessed."
+   ],
+   [
+    722.2,
+    "How do you think about that?"
+   ],
+   [
+    723.9,
+    "Yeah, so honestly I think that there are pros and cons,"
+   ],
+   [
+    727.4,
+    "like Instinct, or dot, or from OpenAI,"
+   ],
+   [
+    731.1,
+    "or duet from Claude, or GrokBot, or Muse,"
+   ],
+   [
+    734.3,
+    "from Meta like, I think--"
+   ],
+   [
+    736.1,
+    "Everyone loves Muse."
+   ],
+   [
+    739.6,
+    "Wasn't doing it for you."
+   ],
+   [
+    741,
+    "I hate it, I hate it, and I even called it buggy,"
+   ],
+   [
+    743.1,
+    "like I even gave it the best name possible."
+   ],
+   [
+    747.6,
+    "Yeah, why is that?"
+   ],
+   [
+    750.3,
+    "It's not proactive in my mind,"
+   ],
+   [
+    752.7,
+    "it requires a lot of prompting and context,"
+   ],
+   [
+    757.3,
+    "that I feel like, because I use chat and Claude more,"
+   ],
+   [
+    766.5,
+    "I think it has more context out the gate,"
+   ],
+   [
+    769.3,
+    "that I don't have to give it,"
+   ],
+   [
+    771.1,
+    "and so I felt like it has a lot of requirements"
+   ],
+   [
+    775.3,
+    "in terms of what I need to give it, what access I need,"
+   ],
+   [
+    778.8,
+    "like I just reboot the whole thing,"
+   ],
+   [
+    780.8,
+    "and even then it's not that proactive,"
+   ],
+   [
+    784,
+    "and able to do things on its own,"
+   ],
+   [
+    785.9,
+    "and then come back to me, so it piss me off."
+   ],
+   [
+    787.7,
+    "Yeah, I think OpenAI and Anthropic"
+   ],
+   [
+    790.3,
+    "definitely have an advantage, and that at this point,"
+   ],
+   [
+    792.1,
+    "a lot of our data connectors are already there,"
+   ],
+   [
+    793.9,
+    "so it's like they can release this agent"
+   ],
+   [
+    796,
+    "that already is up to speed,"
+   ],
+   [
+    797.1,
+    "and takes a lot less configuration."
+   ],
+   [
+    797.9,
+    "And by connectors, you mean it can easily access,"
+   ],
+   [
+    800.9,
+    "I don't have to tell my chat personal agent"
+   ],
+   [
+    806.4,
+    "how to access my Stanford or personal email,"
+   ],
+   [
+    808.9,
+    "because my chat already accesses it."
+   ],
+   [
+    811.3,
+    "Yeah, and it uses the same shared memory"
+   ],
+   [
+    813.9,
+    "and access and all that."
+   ],
+   [
+    815.3,
+    "Yes."
+   ],
+   [
+    816.1,
+    "But Instinct, you did have to set up,"
+   ],
+   [
+    817.3,
+    "but I'm curious, was it just easier for you"
+   ],
+   [
+    819,
+    "than you use up and running?"
+   ],
+   [
+    819.9,
+    "Instinct was super easy for me."
+   ],
+   [
+    822.9,
+    "It's also really nice, 'cause it's in the text on,"
+   ],
+   [
+    826.2,
+    "I have it on, I text on my phone on iMessage,"
+   ],
+   [
+    829.7,
+    "and it is really helpful in terms of,"
+   ],
+   [
+    834.3,
+    "I actually felt like the integration wasn't that hard,"
+   ],
+   [
+    836.9,
+    "and then every time it needs integration,"
+   ],
+   [
+    839.1,
+    "I feel like it was really helpful and prompting."
+   ],
+   [
+    841.1,
+    "I also love how when I send it something,"
+   ],
+   [
+    843.1,
+    "it like reacts, which now they all do,"
+   ],
+   [
+    844.8,
+    "but like just the back and forth,"
+   ],
+   [
+    847.3,
+    "I feel emotionally connected to my little Instinct,"
+   ],
+   [
+    850.1,
+    "and it's again, so proactive,"
+   ],
+   [
+    854.1,
+    "it is able to do returns, go back and forth,"
+   ],
+   [
+    857.5,
+    "and hold a lot of questions at the same time"
+   ],
+   [
+    860.9,
+    "in a way that I felt like"
+   ],
+   [
+    862.3,
+    "Muse was getting a little turned around."
+   ],
+   [
+    864.4,
+    "It can say, okay, looking into this,"
+   ],
+   [
+    866.8,
+    "I'll circle back,"
+   ],
+   [
+    867.6,
+    "and then I can continue to ask the questions,"
+   ],
+   [
+    869.7,
+    "and I felt like I could trust that it was"
+   ],
+   [
+    873.8,
+    "going through what it needed to go through,"
+   ],
+   [
+    875.4,
+    "not getting lost,"
+   ],
+   [
+    877.3,
+    "but you'd have to reboot it in a way that I had to"
+   ],
+   [
+    879.1,
+    "with chats, personal agent."
+   ],
+   [
+    882.3,
+    "I love it."
+   ],
+   [
+    883.5,
+    "Yeah, I also found it pretty easy to spin up."
+   ],
+   [
+    885.7,
+    "I feel like building out those ways of working are rules"
+   ],
+   [
+    888.3,
+    "almost as a big part of getting these agents to work for you."
+   ],
+   [
+    890.9,
+    "For me, especially since I was building mine"
+   ],
+   [
+    892.8,
+    "more from scratch versus using a built-out harness,"
+   ],
+   [
+    896.6,
+    "that was a process I had to go through"
+   ],
+   [
+    898.2,
+    "of iterating with it, and now it has a list"
+   ],
+   [
+    900,
+    "of 80 different rules from our time working together,"
+   ],
+   [
+    902.7,
+    "some of which I've given it,"
+   ],
+   [
+    903.7,
+    "and some it's picked up on itself"
+   ],
+   [
+    905.4,
+    "from working together. - That's so interesting."
+   ],
+   [
+    906.8,
+    "So I asked it actually to pull up"
+   ],
+   [
+    908.6,
+    "what are some of the most high-impact"
+   ],
+   [
+    911.2,
+    "or whatever relevant rules that we've come up with"
+   ],
+   [
+    913.7,
+    "together over time, and it's things like reversible means"
+   ],
+   [
+    917.3,
+    "do it, irreversible means ask."
+   ],
+   [
+    918.9,
+    "So if it's something that I can backtrack out of,"
+   ],
+   [
+    922.3,
+    "if it's making changes to a document that I can undo,"
+   ],
+   [
+    925.1,
+    "it goes and does it, if it's something like sending an email"
+   ],
+   [
+    927.2,
+    "or accepting an RSVP, or something like,"
+   ],
+   [
+    929.8,
+    "I guess RSVP I could technically back out of,"
+   ],
+   [
+    931.5,
+    "but if it's something that's final and hard to backtrack,"
+   ],
+   [
+    935.1,
+    "then it will write the draft or propose something,"
+   ],
+   [
+    939,
+    "but I have to be the one that actually hits send"
+   ],
+   [
+    940.9,
+    "or ships it out."
+   ],
+   [
+    943.6,
+    "It'd be interesting to combine,"
+   ],
+   [
+    945.1,
+    "'cause I think something like that is something"
+   ],
+   [
+    947,
+    "that a lot of these personal agents out the box"
+   ],
+   [
+    949.1,
+    "that people are building have."
+   ],
+   [
+    950.9,
+    "I'd be curious to see what of your rules differ"
+   ],
+   [
+    954.4,
+    "and are similar to those out of the personal agents."
+   ],
+   [
+    957,
+    "Yeah, I think one of the ones in mind"
+   ],
+   [
+    959.4,
+    "that's pretty specific is every time there's a number"
+   ],
+   [
+    961.7,
+    "that's quoted for anything,"
+   ],
+   [
+    962.7,
+    "it has to have a source tied to it."
+   ],
+   [
+    964.6,
+    "So that first came up because for one of our nonprofit"
+   ],
+   [
+    967.5,
+    "grant applications, it gave a number that I was like,"
+   ],
+   [
+    969.7,
+    "oh, this doesn't look quite right,"
+   ],
+   [
+    970.6,
+    "where did you pull that from?"
+   ],
+   [
+    971.5,
+    "And then it went back and said,"
+   ],
+   [
+    973.1,
+    "oh, actually, that's an outdated one."
+   ],
+   [
+    976.5,
+    "I checked the most updated source and it's here."
+   ],
+   [
+    979.2,
+    "So that just makes it a lot easier for me to quickly track"
+   ],
+   [
+    981.2,
+    "and pressure test some of the specific numbers"
+   ],
+   [
+    984.2,
+    "or claims that it makes."
+   ],
+   [
+    987.4,
+    "Another one is, this is interesting,"
+   ],
+   [
+    989.3,
+    "it's test the blocker before writing it down."
+   ],
+   [
+    991.4,
+    "So for a couple of nights, it kept telling me"
+   ],
+   [
+    993.8,
+    "that Gmail is disconnected, but then when I pushed it"
+   ],
+   [
+    995.7,
+    "and said, no, you should be able to access it"
+   ],
+   [
+    997.3,
+    "through Composio or whatever else,"
+   ],
+   [
+    998.4,
+    "it was like, oh, actually you're right."
+   ],
+   [
+    999.8,
+    "And so now it kind of baked in, has this instruction to,"
+   ],
+   [
+    1003.8,
+    "before saying that it can't do something,"
+   ],
+   [
+    1005.2,
+    "really make sure that that's actually true."
+   ],
+   [
+    1007,
+    "I love that."
+   ],
+   [
+    1007.8,
+    "And that is a blocker that's come up a few times for me"
+   ],
+   [
+    1010.4,
+    "as well is it will say it can't do something"
+   ],
+   [
+    1013.2,
+    "and you'll push it and you'll realize it does"
+   ],
+   [
+    1015,
+    "'cause there's multiple ways to do,"
+   ],
+   [
+    1017.8,
+    "using accessing Gmail for an example,"
+   ],
+   [
+    1020.6,
+    "it can access it through your browser,"
+   ],
+   [
+    1024.4,
+    "it can go through a behind the scenes"
+   ],
+   [
+    1027.1,
+    "and an MCP or connector, it can go through"
+   ],
+   [
+    1030.1,
+    "Composio being a connector."
+   ],
+   [
+    1033.1,
+    "So some of them are kind of broader rules like that."
+   ],
+   [
+    1034.8,
+    "Some of them are super specific."
+   ],
+   [
+    1036,
+    "There was a case where I asked it to draft a response"
+   ],
+   [
+    1039,
+    "to a potential board member that we're trying to bring on"
+   ],
+   [
+    1041.6,
+    "to help with Run Your City."
+   ],
+   [
+    1043,
+    "And when I was checking it, I saw that it had actually"
+   ],
+   [
+    1046.2,
+    "drafted the response, like following up to a couple"
+   ],
+   [
+    1049,
+    "of messages that we had sent each other"
+   ],
+   [
+    1050.6,
+    "about scheduling with them, instead of just like"
+   ],
+   [
+    1052.9,
+    "the last message that that board member candidate"
+   ],
+   [
+    1054.9,
+    "was actually on."
+   ],
+   [
+    1055.8,
+    "So that was like a very specific, make sure that"
+   ],
+   [
+    1058.3,
+    "whenever you're responding, it's in the correct"
+   ],
+   [
+    1060.5,
+    "part of the thread."
+   ],
+   [
+    1061.7,
+    "Yes."
+   ],
+   [
+    1062.5,
+    "So yeah, some of them are super specific like that,"
+   ],
+   [
+    1064.4,
+    "just from individual cases where I told it like,"
+   ],
+   [
+    1067.4,
+    "hey, don't do that again ever."
+   ],
+   [
+    1069.6,
+    "Yeah, and that gets to the jagged frontier,"
+   ],
+   [
+    1071.9,
+    "which basically means that AI is really good"
+   ],
+   [
+    1075,
+    "at certain things."
+   ],
+   [
+    1076.4,
+    "And then it's so silly in others where it doesn't have"
+   ],
+   [
+    1079.6,
+    "contacts like that, in our minds it's obvious"
+   ],
+   [
+    1082.6,
+    "that if there is an email thread that you're responding to"
+   ],
+   [
+    1085.3,
+    "and then there's a subset who have gone off"
+   ],
+   [
+    1087.8,
+    "and said other things, when you're responding"
+   ],
+   [
+    1090.7,
+    "to that person, it needs to come from their call off."
+   ],
+   [
+    1094.9,
+    "It's things like that that I think is like super interesting"
+   ],
+   [
+    1099.1,
+    "and the more you use it, the more effective it will be"
+   ],
+   [
+    1102.6,
+    "for you and it just like amplifies your efficiency."
+   ],
+   [
+    1105.7,
+    "Yeah, so I think there's definitely a bit of a learning"
+   ],
+   [
+    1107.1,
+    "curve for the person and the agent."
+   ],
+   [
+    1109.2,
+    "And I think similar to like your talk on building skills,"
+   ],
+   [
+    1112.5,
+    "it's very similar here where like if you notice"
+   ],
+   [
+    1114,
+    "that doing something wrong, it's really helpful"
+   ],
+   [
+    1115.9,
+    "and important to tell it, hey, change this about"
+   ],
+   [
+    1119.5,
+    "how you're operating 'cause then it just gets more effective"
+   ],
+   [
+    1121.7,
+    "going forward and works better for you."
+   ],
+   [
+    1123.1,
+    "Yeah, and I think there's a few things."
+   ],
+   [
+    1124.2,
+    "One is telling it in real time and then two is having"
+   ],
+   [
+    1127.6,
+    "this run nightly, weekly, however you want to say,"
+   ],
+   [
+    1130.8,
+    "hey, look at all my chats, I'm interacting with you"
+   ],
+   [
+    1133.3,
+    "and propose or just immediately implement"
+   ],
+   [
+    1136.3,
+    "what I am giving you as feedback so I don't have to"
+   ],
+   [
+    1139.8,
+    "repeat that every time."
+   ],
+   [
+    1140.9,
+    "quickly, my Instinct has outlined"
+   ],
+   [
+    1143.6,
+    "what I use it most for and I think that would be helpful."
+   ],
+   [
+    1147.7,
+    "One is like returns, like I'm a big returner."
+   ],
+   [
+    1151.2,
+    "Like you mean like Amazon returns."
+   ],
+   [
+    1153,
+    "Yeah, bandit, I was returning returns and it said,"
+   ],
+   [
+    1155.1,
+    "send me screenshots of what you want to return."
+   ],
+   [
+    1157.4,
+    "I literally send it, I mean, send you photos."
+   ],
+   [
+    1159.7,
+    "I literally put it on the ground and just set photos."
+   ],
+   [
+    1162.2,
+    "It went through the whole return process and then sent you"
+   ],
+   [
+    1165.6,
+    "the UPS label and I really didn't have to do--"
+   ],
+   [
+    1171.6,
+    "So you're just in a photo of the, whatever,"
+   ],
+   [
+    1173.6,
+    "the sports bra and the shorts and it recognized"
+   ],
+   [
+    1176.2,
+    "that those are bandit and it found the email that"
+   ],
+   [
+    1178.7,
+    "corresponded with them."
+   ],
+   [
+    1179.5,
+    "And it clarified the ones that I was keeping."
+   ],
+   [
+    1181,
+    "So there was like three sets on the ground and then it was"
+   ],
+   [
+    1183.8,
+    "like and just to clarify, you're keeping the navy blue"
+   ],
+   [
+    1186.1,
+    "stripe one and I was like, yes, bug, the frick I am."
+   ],
+   [
+    1190.4,
+    "Scheduling, it signed me up for my office hours and put"
+   ],
+   [
+    1193.4,
+    "time on my calendar and gave me a brief on each professor"
+   ],
+   [
+    1197.7,
+    "really quick just to get me prepared, which I love."
+   ],
+   [
+    1202,
+    "Things like office hours, it's like that mental load"
+   ],
+   [
+    1204.2,
+    "that for me to go find where the link is to sign up."
+   ],
+   [
+    1208.4,
+    "Like it just, I'm not gonna do it and it's silly"
+   ],
+   [
+    1211,
+    "'cause I wanna do it."
+   ],
+   [
+    1211.9,
+    "I wanna be talking to the professor, especially in this space."
+   ],
+   [
+    1214.3,
+    "Especially the legends that we have in our Future of Work"
+   ],
+   [
+    1217.3,
+    "class but it's like that doing that, that is just,"
+   ],
+   [
+    1222.9,
+    "you only have so much motivation in a day."
+   ],
+   [
+    1225.4,
+    "Yeah."
+   ],
+   [
+    1226.5,
+    "So the agent just makes that activation energy,"
+   ],
+   [
+    1228.5,
+    "that hurdle, like, so much easier."
+   ],
+   [
+    1230.8,
+    "'Cause it's just like, go figure out how to sign up"
+   ],
+   [
+    1232.7,
+    "for these office hours and put it on my calendar."
+   ],
+   [
+    1234.5,
+    "Booking rooms at GSB."
+   ],
+   [
+    1235.9,
+    "Oh yeah. - It can book rooms for me"
+   ],
+   [
+    1237.8,
+    "and find whatever ones are available."
+   ],
+   [
+    1239.1,
+    "Yeah, I just set that up recently too, it's so helpful."
+   ],
+   [
+    1240.7,
+    "It's so nice."
+   ],
+   [
+    1242.7,
+    "And then cancellation deadlines."
+   ],
+   [
+    1244.2,
+    "So now like I missed a few like classes"
+   ],
+   [
+    1246.8,
+    "or like Solidcore classes."
+   ],
+   [
+    1250.4,
+    "Oh."
+   ],
+   [
+    1251.2,
+    "And now it flags, hey, you have Solidcore class tomorrow"
+   ],
+   [
+    1255.1,
+    "at 8 a.m. do you wanna cancel?"
+   ],
+   [
+    1256.5,
+    "'Cause I schedule more than I actually can do."
+   ],
+   [
+    1259.3,
+    "Like that's so specific to me."
+   ],
+   [
+    1261.7,
+    "It's not gonna come out of the box but the more I use it,"
+   ],
+   [
+    1263.8,
+    "the more it's efficient and effective for me."
+   ],
+   [
+    1265.4,
+    "Yeah, I love it."
+   ],
+   [
+    1266.3,
+    "Okay, so moving on through our kind of question list then,"
+   ],
+   [
+    1269.1,
+    "how do you stop babysitting, having to babysit your agents?"
+   ],
+   [
+    1272.6,
+    "Like do you feel like already for the most part,"
+   ],
+   [
+    1274.1,
+    "they're pretty proactive or have you had to give it input"
+   ],
+   [
+    1276.8,
+    "on like run on these things, don't ask me for permission."
+   ],
+   [
+    1280.1,
+    "And like I guess in terms of how much you let it run"
+   ],
+   [
+    1282.3,
+    "and kind of tying into that too, like the data access,"
+   ],
+   [
+    1284.6,
+    "what do you let it have access to?"
+   ],
+   [
+    1286.7,
+    "Yeah, yeah, yeah."
+   ],
+   [
+    1287.6,
+    "I think I'm definitely on the side of like,"
+   ],
+   [
+    1289.5,
+    "take all my data and money and everything."
+   ],
+   [
+    1292,
+    "Not money, not money."
+   ],
+   [
+    1292.9,
+    "Don't take our money."
+   ],
+   [
+    1293.8,
+    "I mean, take some of it for the subscription"
+   ],
+   [
+    1296.6,
+    "for like ChatGPT."
+   ],
+   [
+    1297.8,
+    "I think it's like really useful and a good investment."
+   ],
+   [
+    1300.7,
+    "But you don't let it like spend money."
+   ],
+   [
+    1302.4,
+    "I don't let it spend money."
+   ],
+   [
+    1307.7,
+    "But I let it have access to pretty much,"
+   ],
+   [
+    1309.4,
+    "I mean, I don't give it access to like my bank account,"
+   ],
+   [
+    1312.6,
+    "but pretty much everything else."
+   ],
+   [
+    1316,
+    "It never sends emails without me approving it,"
+   ],
+   [
+    1319.8,
+    "what that looks like in terms of approving"
+   ],
+   [
+    1321.4,
+    "versus not looks different, right?"
+   ],
+   [
+    1323,
+    "Like, so if it's like, hey, I'm gonna send an RSVP"
+   ],
+   [
+    1327.2,
+    "and response to our classmate"
+   ],
+   [
+    1329.8,
+    "who wants to do the meeting virtually,"
+   ],
+   [
+    1331.4,
+    "I'm not gonna read the draft."
+   ],
+   [
+    1332.8,
+    "I think that's great."
+   ],
+   [
+    1333.8,
+    "If it's like a detailed draft,"
+   ],
+   [
+    1335.3,
+    "I will have it tell me the draft"
+   ],
+   [
+    1337.5,
+    "and we can go back and forth until I like it."
+   ],
+   [
+    1340.8,
+    "If it is to a really like important person,"
+   ],
+   [
+    1344.8,
+    "I have it just add the draft to my Gmail"
+   ],
+   [
+    1348.3,
+    "and I'll go through and make sure"
+   ],
+   [
+    1350.2,
+    "everything like looks perfect."
+   ],
+   [
+    1352.2,
+    "Like I remember early on,"
+   ],
+   [
+    1354.8,
+    "these agents would ask so often"
+   ],
+   [
+    1357,
+    "like for permission to do every which thing."
+   ],
+   [
+    1359,
+    "I have everything bypass permissions."
+   ],
+   [
+    1361.8,
+    "I just hate the asking for permission"
+   ],
+   [
+    1365.4,
+    "for doing work, for drafting work,"
+   ],
+   [
+    1368.9,
+    "for pushing things forward on my own."
+   ],
+   [
+    1371.1,
+    "Worst case, I don't look at it and that's fine."
+   ],
+   [
+    1374.3,
+    "But the moment it's sent to the external world,"
+   ],
+   [
+    1377.7,
+    "that's like my brand, my trust."
+   ],
+   [
+    1379.8,
+    "And as people know that I'm using AI more,"
+   ],
+   [
+    1382,
+    "as people know that everyone's using AI more,"
+   ],
+   [
+    1384,
+    "I think it's even more important"
+   ],
+   [
+    1385.7,
+    "to make sure that everything I'm doing"
+   ],
+   [
+    1387.9,
+    "comes across very like..."
+   ],
+   [
+    1390.9,
+    "That's thoughtful."
+   ],
+   [
+    1391.8,
+    "Yeah, and I'm valuing your time in doing that"
+   ],
+   [
+    1394.1,
+    "and vice versa."
+   ],
+   [
+    1395,
+    "And I think the person that I care the least about is you."
+   ],
+   [
+    1397.3,
+    "It was like, I want to experiment and send things your way"
+   ],
+   [
+    1399.9,
+    "and see like what lands."
+   ],
+   [
+    1401.3,
+    "But I really think that's important."
+   ],
+   [
+    1403.8,
+    "Yeah."
+   ],
+   [
+    1404.6,
+    "And I think that's where like the personalization pieces"
+   ],
+   [
+    1406.1,
+    "that we put on in a couple of the past episodes"
+   ],
+   [
+    1407.7,
+    "can help a lot of making it much faster to get the output"
+   ],
+   [
+    1412.3,
+    "where it's actually sounding like you,"
+   ],
+   [
+    1413.7,
+    "where you can do a quick spot check,"
+   ],
+   [
+    1415.2,
+    "but it's not like you're rewriting entirely the tone"
+   ],
+   [
+    1417.1,
+    "and that type of thing."
+   ],
+   [
+    1418,
+    "Okay."
+   ],
+   [
+    1418.8,
+    "So last thing for folks then as they think about, you know,"
+   ],
+   [
+    1421.4,
+    "maybe people who haven't used personal agents before"
+   ],
+   [
+    1423.2,
+    "just getting started, how do you recommend that they get"
+   ],
+   [
+    1425,
+    "moving on this and experiment?"
+   ],
+   [
+    1426.3,
+    "I love Instinct."
+   ],
+   [
+    1427.9,
+    "I think if you don't have an invite, reach out,"
+   ],
+   [
+    1430.5,
+    "put us in the comments or if you don't have an invite,"
+   ],
+   [
+    1434.1,
+    "reach out, drop in the comments."
+   ],
+   [
+    1435.7,
+    "We will send you the referral code."
+   ],
+   [
+    1438.5,
+    "I think that's the easiest one."
+   ],
+   [
+    1440.5,
+    "You don't need any AI account"
+   ],
+   [
+    1443,
+    "and you can just start working with it and seeing,"
+   ],
+   [
+    1445.1,
+    "hey, what works, what doesn't."
+   ],
+   [
+    1447.4,
+    "I think there was an option to not have them use your data"
+   ],
+   [
+    1449.3,
+    "to train their models"
+   ],
+   [
+    1451,
+    "so definitely encourage people to make sure that you disable that."
+   ],
+   [
+    1453.6,
+    "Like, take my data."
+   ],
+   [
+    1455,
+    "If you're gonna be that efficient and teach me that much."
+   ],
+   [
+    1457.4,
+    "Yeah, but like you're connecting it to your health records"
+   ],
+   [
+    1459.2,
+    "and that kind of thing."
+   ],
+   [
+    1460.1,
+    "Like I would just, there's no reason to like,"
+   ],
+   [
+    1462.1,
+    "let that be out there in the world."
+   ],
+   [
+    1463.2,
+    "No, I agree."
+   ],
+   [
+    1464.1,
+    "It's definitely better."
+   ],
+   [
+    1464.9,
+    "I just feel like data, privacy, permission, privacy for me"
+   ],
+   [
+    1469.5,
+    "is like, I'd rather--"
+   ],
+   [
+    1472.4,
+    "Yeah, and it's different 'cause we're students."
+   ],
+   [
+    1474.6,
+    "Like we're not using business emails"
+   ],
+   [
+    1476.8,
+    "that are tied to a company that you have to be careful."
+   ],
+   [
+    1479.4,
+    "So obviously people should be really careful with that."
+   ],
+   [
+    1480.6,
+    "Or like kids or like whatever."
+   ],
+   [
+    1482.5,
+    "Yeah, DII and all that."
+   ],
+   [
+    1483.7,
+    "Yeah, yeah, yeah."
+   ],
+   [
+    1486.3,
+    "Wait, what was the question?"
+   ],
+   [
+    1487.5,
+    "So you said people should get Instinct and try it out."
+   ],
+   [
+    1489.8,
+    "Oh Instinct, it's so easy peasy."
+   ],
+   [
+    1491.7,
+    "ChatGPT or Claude, you know,"
+   ],
+   [
+    1493.8,
+    "Duet from Anthropic is still getting rolled out,"
+   ],
+   [
+    1495.8,
+    "but like definitely try those out"
+   ],
+   [
+    1498.4,
+    "and figure out use cases like talking on the phone"
+   ],
+   [
+    1501.4,
+    "while you're cleaning up your house."
+   ],
+   [
+    1502.2,
+    "That's been a big game changer."
+   ],
+   [
+    1503.6,
+    "I think that was a great unlock that I've stolen from you."
+   ],
+   [
+    1505.5,
+    "Yeah, and I think to your point,"
+   ],
+   [
+    1507.4,
+    "like where is these personal agents differentially helpful?"
+   ],
+   [
+    1511.9,
+    "In my mind, it's things that you wanna do"
+   ],
+   [
+    1515.6,
+    "and be alerted of in the future."
+   ],
+   [
+    1518.4,
+    "'Cause if it's a one-off ask here and there,"
+   ],
+   [
+    1520.8,
+    "it's the exact same as using an AI chat interface."
+   ],
+   [
+    1525.3,
+    "If you're trying to build software,"
+   ],
+   [
+    1528,
+    "it's probably not the best setup."
+   ],
+   [
+    1529.9,
+    "But what Chad's AI agent, Dottie told me is,"
+   ],
+   [
+    1535.4,
+    "I was trying to figure out like,"
+   ],
+   [
+    1536.2,
+    "when do I use you versus others?"
+   ],
+   [
+    1538.2,
+    "And he said, you can always use me."
+   ],
+   [
+    1542.7,
+    "And I was like, well, that's a little selfish,"
+   ],
+   [
+    1544.2,
+    "but he can then gear you towards if there's like something"
+   ],
+   [
+    1547.6,
+    "that he is not capable of."
+   ],
+   [
+    1549.5,
+    "And in my mind, that was really helpful"
+   ],
+   [
+    1551.9,
+    "because it's something that I can do on my way,"
+   ],
+   [
+    1554.8,
+    "on my walk to school on like,"
+   ],
+   [
+    1556.6,
+    "it's something I can do in transit,"
+   ],
+   [
+    1558.8,
+    "where I feel like the voice mode of chat"
+   ],
+   [
+    1562.2,
+    "or some of these AI interfaces is less effective,"
+   ],
+   [
+    1567.4,
+    "proactive and responsive to what I'm trying to do."
+   ],
+   [
+    1571.4,
+    "I love it."
+   ],
+   [
+    1572.4,
+    "So test it out, tell it how I can do things better for you."
+   ],
+   [
+    1576.9,
+    "Really push it."
+   ],
+   [
+    1577.8,
+    "I feel like that's the biggest thing"
+   ],
+   [
+    1578.6,
+    "that I've heard from so many experts in this space recently"
+   ],
+   [
+    1581,
+    "is like these models are now capable of so much more"
+   ],
+   [
+    1583.5,
+    "than you think they are."
+   ],
+   [
+    1584.3,
+    "Just like be super ambitious."
+   ],
+   [
+    1585.8,
+    "And like challenge it to do more for you"
+   ],
+   [
+    1589.9,
+    "and to like see where it breaks, but in general."
+   ],
+   [
+    1592.4,
+    "And to use your time efficiently."
+   ],
+   [
+    1593.8,
+    "Like there, you know, it was asking,"
+   ],
+   [
+    1597.7,
+    "when I was on the phone with it,"
+   ],
+   [
+    1600.5,
+    "it would take long breaks when it was like searching"
+   ],
+   [
+    1603.2,
+    "or drafting or doing whatever."
+   ],
+   [
+    1604.6,
+    "And I was like, use my time as efficiently as possible."
+   ],
+   [
+    1607.6,
+    "And it started going through and not pulling me in on emails"
+   ],
+   [
+    1611.4,
+    "that it should automatically go to certain folders,"
+   ],
+   [
+    1615.3,
+    "going to the next item, while it was solving the item before."
+   ],
+   [
+    1618.6,
+    "So I think to your point, the gap between our usage of AI"
+   ],
+   [
+    1622.3,
+    "and as these AI models get better and better are increasing."
+   ],
+   [
+    1625.6,
+    "And so we should continue to kind of push ourselves"
+   ],
+   [
+    1628.9,
+    "to like, what is the end goal of using this?"
+   ],
+   [
+    1631.6,
+    "And a lot of times it's efficiency, what is the end goal?"
+   ],
+   [
+    1634.8,
+    "And then how do you ask AI to help you get there?"
+   ],
+   [
+    1639,
+    "Not just a specific task,"
+   ],
+   [
+    1640.5,
+    "because then we can really try to close the gap"
+   ],
+   [
+    1642.7,
+    "without understanding every time there's a new feature"
+   ],
+   [
+    1646,
+    "added to X Personal Agent, 'cause that's just ridiculous."
+   ],
+   [
+    1649.4,
+    "One thing I really do wanna dig into though,"
+   ],
+   [
+    1652.4,
+    "I've heard that Grokbot is pretty good at managing."
+   ],
+   [
+    1657.6,
+    "You've, and I don't know if this is through your personal"
+   ],
+   [
+    1661,
+    "agent or through like Claude itself,"
+   ],
+   [
+    1664.3,
+    "you set up Claude to manage your ChatGPT in Gemini."
+   ],
+   [
+    1670.1,
+    "How do you do that?"
+   ],
+   [
+    1671.1,
+    "Was it a personal agent?"
+   ],
+   [
+    1673,
+    "Yeah, so yeah, the way I have my personal agent set up"
+   ],
+   [
+    1675.4,
+    "is pretty much just a series of folders and documents"
+   ],
+   [
+    1678.3,
+    "on my laptop."
+   ],
+   [
+    1680.2,
+    "And then I use the terminal,"
+   ],
+   [
+    1682,
+    "you could use some sort of other application"
+   ],
+   [
+    1683.5,
+    "if you wanted to use one of the models."
+   ],
+   [
+    1686.6,
+    "So I usually use Claude as like the brain of my agent."
+   ],
+   [
+    1689.2,
+    "And why do you use Claude as the brain?"
+   ],
+   [
+    1692.1,
+    "Honestly, just 'cause I think Opus 5.5 is the best model"
+   ],
+   [
+    1695.1,
+    "like bang for buck right now."
+   ],
+   [
+    1696.8,
+    "Although, I mean, ChatGPT Sol,"
+   ],
+   [
+    1700,
+    "like the most recent one there is really good too."
+   ],
+   [
+    1702.7,
+    "Kind of just like a habit at this point"
+   ],
+   [
+    1704.6,
+    "that I've used Claude most."
+   ],
+   [
+    1706.2,
+    "But so I use, I can use Claude, Opus 5.5,"
+   ],
+   [
+    1709.8,
+    "whatever model is the brain,"
+   ],
+   [
+    1710.6,
+    "but also if I hit my usage cap or for whatever reason,"
+   ],
+   [
+    1712.9,
+    "I can easily switch over and use Codex as the brain instead"
+   ],
+   [
+    1715.4,
+    "and it's still using all the same memories"
+   ],
+   [
+    1717.2,
+    "and documents, et cetera."
+   ],
+   [
+    1719.6,
+    "But what I can also do to your point is,"
+   ],
+   [
+    1721.3,
+    "since I have, you know, Codex from OpenAI,"
+   ],
+   [
+    1725.8,
+    "Claude, Code from Anthropic,"
+   ],
+   [
+    1727.5,
+    "and then also Antigravity from Google."
+   ],
+   [
+    1730,
+    "Gemini I recently set up."
+   ],
+   [
+    1731.4,
+    "So now what I can do is I can actually have--"
+   ],
+   [
+    1732.8,
+    "And what you just said were all the code interfaces"
+   ],
+   [
+    1738,
+    "of ChatGPT, Anthropic and Gemini."
+   ],
+   [
+    1742.3,
+    "Yeah, exactly."
+   ],
+   [
+    1744.3,
+    "So what I now, since I have them all logged in,"
+   ],
+   [
+    1746.4,
+    "like on my terminal, on my device,"
+   ],
+   [
+    1747.9,
+    "what I can say as Claude, like you can tap in Codex"
+   ],
+   [
+    1752.2,
+    "and Antigravity, you know, OpenAI and Google"
+   ],
+   [
+    1754.4,
+    "to like do other tasks for you."
+   ],
+   [
+    1756.8,
+    "So like, you know, these models now can spin up"
+   ],
+   [
+    1758.5,
+    "their own sub-agents within their own kind of bucket,"
+   ],
+   [
+    1762.5,
+    "but now I also can literally send commands to those others."
+   ],
+   [
+    1767.4,
+    "So it just opens up like, now I'm working on one project"
+   ],
+   [
+    1771,
+    "where Claude is writing all the code"
+   ],
+   [
+    1773.1,
+    "and building out the first pass,"
+   ],
+   [
+    1774.7,
+    "but then Codex or Antigravity has to review everything"
+   ],
+   [
+    1777.5,
+    "before it gets finalized."
+   ],
+   [
+    1778.4,
+    "Rapid fire at the end."
+   ],
+   [
+    1782.5,
+    "You recommend to your dad, your mom and your two sisters,"
+   ],
+   [
+    1787.4,
+    "which AI agent to try out and what to do first"
+   ],
+   [
+    1791.6,
+    "for each of them."
+   ],
+   [
+    1793.3,
+    "I think you're right that Instinct"
+   ],
+   [
+    1796.5,
+    "just feels easiest for someone who's not using AI a bunch"
+   ],
+   [
+    1799.4,
+    "because you can just do it out of your iMessage."
+   ],
+   [
+    1801.1,
+    "Literally like for my sisters, like for me,"
+   ],
+   [
+    1803.4,
+    "like I am so bad about scheduling like a doctor's appointment"
+   ],
+   [
+    1805.7,
+    "or a dentist's appointment, like, you know, to your point."
+   ],
+   [
+    1807.4,
+    "It's just like the activation energy."
+   ],
+   [
+    1808.6,
+    "So I would just say like,"
+   ],
+   [
+    1810.5,
+    "I mean, my parents are pretty good about it."
+   ],
+   [
+    1811.6,
+    "Maybe my sister is like, hey, get a physical,"
+   ],
+   [
+    1814,
+    "your annual physical, get a doctor's appointment, whatever."
+   ],
+   [
+    1815.8,
+    "Just ask this thing to go figure it out."
+   ],
+   [
+    1817.6,
+    "Yeah."
+   ],
+   [
+    1819.1,
+    "For my parents, I mean, both of them are starting"
+   ],
+   [
+    1820.8,
+    "to think about retirement planning."
+   ],
+   [
+    1822.1,
+    "So I think it would be like, you know,"
+   ],
+   [
+    1823.3,
+    "use it to help you plan fun new things"
+   ],
+   [
+    1825.5,
+    "that you wanna try out."
+   ],
+   [
+    1826.6,
+    "Like have it sign you up for a pickleball team or have it,"
+   ],
+   [
+    1830.6,
+    "yeah, whatever date night or help plan a trip for you."
+   ],
+   [
+    1833.6,
+    "That works with your schedule that you have now"
+   ],
+   [
+    1836.3,
+    "on your Google account."
+   ],
+   [
+    1837.2,
+    "Yeah, exactly."
+   ],
+   [
+    1839.1,
+    "So yeah, we'll have to encourage them"
+   ],
+   [
+    1841.3,
+    "and check out what they do."
+   ],
+   [
+    1843,
+    "I love it, I love it."
+   ],
+   [
+    1843.8,
+    "What about you?"
+   ],
+   [
+    1844.7,
+    "What would be yours for your family?"
+   ],
+   [
+    1846.8,
+    "Dad, get some inspo on art and then purchase the supplies"
+   ],
+   [
+    1852.8,
+    "from Blick nearby for you to pick up their delivery."
+   ],
+   [
+    1856.6,
+    "Mom, she has a bunch of races and whatnot coming up."
+   ],
+   [
+    1862.1,
+    "So help her stay motivated and then--"
+   ],
+   [
+    1869.1,
+    "She's excited on the upcoming races"
+   ],
+   [
+    1872.8,
+    "and outline any logistics that she has to figure out"
+   ],
+   [
+    1875.8,
+    "and help her complete those from hotel to extra bag"
+   ],
+   [
+    1880.6,
+    "on your airplane to anything else"
+   ],
+   [
+    1882.6,
+    "that she has to do her Ironmans."
+   ],
+   [
+    1886.1,
+    "Hannah, Dr. LA, I love the schedule appointments."
+   ],
+   [
+    1892.6,
+    "Like what can ease her life outside of being a doctor?"
+   ],
+   [
+    1898.7,
+    "I think like even grocery shopping and meal planning"
+   ],
+   [
+    1902.6,
+    "in a fun, healthy, easy way."
+   ],
+   [
+    1904.9,
+    "So it shows a better door."
+   ],
+   [
+    1907.2,
+    "Ryan, Mr. Adventure, oh gosh."
+   ],
+   [
+    1913.5,
+    "I find a fun date night for him and Mad Dog"
+   ],
+   [
+    1916.6,
+    "to go out on that's like super outdoorsy adventurous"
+   ],
+   [
+    1920.2,
+    "and under X amount of dollars."
+   ],
+   [
+    1923.3,
+    "Louis, ooh, Louis, big family."
+   ],
+   [
+    1927.9,
+    "Already Max and I, he's probably--"
+   ],
+   [
+    1929.5,
+    "Louis, you say I-- - She'll be telling us"
+   ],
+   [
+    1930.4,
+    "what she's in there for."
+   ],
+   [
+    1931.4,
+    "But Louis is logistics is not his thing."
+   ],
+   [
+    1933.8,
+    "He and I are so similar."
+   ],
+   [
+    1935.4,
+    "So use it for all your upcoming events."
+   ],
+   [
+    1939,
+    "He does have an assistant at work."
+   ],
+   [
+    1941.2,
+    "So let's lead on the personal side."
+   ],
+   [
+    1944.5,
+    "Wellness, like let's get you some gains."
+   ],
+   [
+    1947.8,
+    "He has gains and I'm so proud of him,"
+   ],
+   [
+    1951.6,
+    "but like let's support that."
+   ],
+   [
+    1952.7,
+    "So what else should he be doing?"
+   ],
+   [
+    1956,
+    "Can you schedule recurring Fairlife"
+   ],
+   [
+    1958.6,
+    "protein shake deliveries?"
+   ],
+   [
+    1962.4,
+    "And can you make sure that I remember birthdays"
+   ],
+   [
+    1967,
+    "of the people close to me"
+   ],
+   [
+    1968,
+    "because he's been so sweet with that."
+   ],
+   [
+    1970.1,
+    "And I think there's so much he's doing balancing."
+   ],
+   [
+    1972.5,
+    "So if he got alert and he didn't have to take"
+   ],
+   [
+    1974.1,
+    "that mental energy, that'd be so cute."
+   ],
+   [
+    1976.2,
+    "I love it."
+   ],
+   [
+    1977.1,
+    "Well, let us know what you all find useful."
+   ],
+   [
+    1980.6,
+    "You know, examples, use cases for these personal agents."
+   ],
+   [
+    1982.8,
+    "We're always still learning and--"
+   ],
+   [
+    1985.1,
+    "And the last piece that I would leave you with is,"
+   ],
+   [
+    1988.1,
+    "the more you do it and use it,"
+   ],
+   [
+    1991,
+    "the more effective you'll be."
+   ],
+   [
+    1992.6,
+    "And on top of that, like this is another example"
+   ],
+   [
+    1995.6,
+    "where I feel like I can do more."
+   ],
+   [
+    1998,
+    "I can think more."
+   ],
+   [
+    1999,
+    "My humanness is amplified because I'm using these agents."
+   ],
+   [
+    2003.2,
+    "And I think there's not that many examples of that."
+   ],
+   [
+    2005.4,
+    "I think for me, that is the clearest example"
+   ],
+   [
+    2007.8,
+    "of me being able to fly through this stuff"
+   ],
+   [
+    2010.4,
+    "that I really care about to be able to share"
+   ],
+   [
+    2013.1,
+    "and communicate things in my voice and do more"
+   ],
+   [
+    2015.9,
+    "with the time that I have in the way"
+   ],
+   [
+    2017.9,
+    "that I am most efficient, which is talking back and forth"
+   ],
+   [
+    2022.1,
+    "with an agent that I don't have money for,"
+   ],
+   [
+    2024.6,
+    "or an assistant that I don't have money for yet,"
+   ],
+   [
+    2027.2,
+    "but low key, just secured."
+   ],
+   [
+    2029.4,
+    "I love it."
+   ],
+   [
+    2030.5,
+    "Yap it up."
+   ],
+   [
+    2031.4,
+    "Yap it up."
+   ],
+   [
+    2032.2,
+    "Catch you on the flip."
+   ],
+   [
+    2033.1,
+    "Let's wrap it up."
+   ]
+  ]
+ }
+}

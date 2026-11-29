@@ -1,0 +1,3000 @@
+{
+ "id": "cH2al7Y1QKA",
+ "title": "How to Use AI as a Student Without Getting Dumber",
+ "lengthSeconds": 2280,
+ "description": "How to use AI as a student without outsourcing the thinking you came to school to learn.\n\nWe share the routines we use at Stanford, like Mary's audio-first class prep and Josh's short primers. Claude grilled Mary more than our classmates did. Then we talk about whether AI shortcuts hurt learning, what school is for, and whether we'd choose a school built around two hours of AI a day.\n\nTry this: before you open AI for your next assignment, ask whether you care about doing the thinking or just the output.\n\nWhat's one thing you won't hand off to AI? Tell us in the comments.\n\nChapters\n00:00 AI for busy students\n01:31 Does AI help us learn?\n03:46 The shortcut tradeoff\n06:51 Mary's audio-first routine\n09:54 Rehearse and get grilled\n11:24 Josh's short class primers\n13:00 Notes and student organizations\n14:48 Practice the cold call\n16:51 The weekly AI audit\n17:46 Keep the thinking you want to learn\n20:45 What is education for?\n22:29 Why fundamentals still help\n26:24 Oral exams and an AI professor\n29:16 Would we choose an AI school?\n34:54 Cake mix or from scratch\n\nOut of Our Depth: https://outofourdepth.com\nInstagram: https://www.instagram.com/outofourdepthpod/\nRun Your City: https://www.runyourcity.org\nAI@GSB: https://www.gsb.stanford.edu/experience/learning/applied-ai\n\nGo deeper\nThe math study (Bastani et al., PNAS, 2025): https://doi.org/10.1073/pnas.2422633122\nClaude Skills Tutorial: Teach AI Your Voice and Style: https://www.youtube.com/watch?v=V_DVa4fi3q0\nClaude/ChatGPT Skills, Projects & Connectors, Explained Simply: https://www.youtube.com/watch?v=d-ykZl4WHjo\n\nTools we mention\nClaude: https://claude.ai/\nGemini Notebook (formerly NotebookLM): https://notebook.google.com/\nSpeechify: https://speechify.com/\nGranola: https://www.granola.ai/\nNotability: https://notability.com/\nAlpha School: https://alpha.school/the-program/\n\nQuestions or episode ideas? hi@outofourdepth.com\n\n#AI #Podcast #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/how-to-use-ai-as-a-student-without-getting-dumber/id6819080935?i=1000799563419",
+ "spotify": "https://open.spotify.com/episode/5OdMxwFucs4JurH1XEFT04",
+ "transcript": {
+  "source": "01_EPISODES/E010-ai-for-busy-students/captions.srt",
+  "sha256": "789bb2e77fa69bf6eca7719ec4c96654a282d3ab83151590a64b54bab6569a55",
+  "version": "vf (byte-identical to v3.2), the published master (E010 README: machine draft with 63 flagged spots)",
+  "cues": [
+   [
+    0.1,
+    "I don't think I've read a complete case during my time"
+   ],
+   [
+    8.6,
+    "at Stanford GSB, which if I get kicked out for that, oops,"
+   ],
+   [
+    19.7,
+    "We have a fun episode."
+   ],
+   [
+    20.7,
+    "We're just going to hop right in."
+   ],
+   [
+    21.7,
+    "If you're new here, this is a podcast about us learning out loud and try to make it fun."
+   ],
+   [
+    27,
+    "Trying to make it cute, colorful, fun, a little factual, but not too much on today's episode."
+   ],
+   [
+    43.3,
+    "We are doing how to use AI as a student."
+   ],
+   [
+    46.6,
+    "I found this really interesting."
+   ],
+   [
+    48.1,
+    "We use it all the time, but with your dual degree moment, for those of you who don't"
+   ],
+   [
+    52.9,
+    "know, we're both in business school, but you decide to be drama and add on another major"
+   ],
+   [
+    58.7,
+    "as you do, or masters is probably the correct term."
+   ],
+   [
+    65.1,
+    "You're also doing an education masters, so I'm going to grill you."
+   ],
+   [
+    69.4,
+    "I'm going to grill you."
+   ],
+   [
+    71.7,
+    "We're going to see a few questions."
+   ],
+   [
+    77,
+    "Is AI making us as students dumber?"
+   ],
+   [
+    80.1,
+    "How do we use it?"
+   ],
+   [
+    81.1,
+    "How should we use it?"
+   ],
+   [
+    82.1,
+    "What should we not?"
+   ],
+   [
+    83.4,
+    "Lastly, what is the flip-in point of education now in the world of AI?"
+   ],
+   [
+    89.5,
+    "Let's get into it."
+   ],
+   [
+    90.9,
+    "First off, does AI make"
+   ],
+   [
+    94,
+    "make students dumber"
+   ],
+   [
+    95.5,
+    "'s one study that"
+   ],
+   [
+    96.7,
+    "was done I"
+   ],
+   [
+    97.8,
+    "using chat GBT as a math tutor and they tested"
+   ],
+   [
+    102.6,
+    "like three different conditions."
+   ],
+   [
+    105.2,
+    "They had students with no AI tutor at all."
+   ],
+   [
+    108.1,
+    "They had one that was just basic ChatGPT students asking however they wanted, and then they"
+   ],
+   [
+    114.4,
+    "had one that was more guardrails told to be not giving away the direct answers and coaching"
+   ],
+   [
+    119.8,
+    "the students instead of just giving them exactly what they asked for."
+   ],
+   [
+    123.9,
+    "I think they saw that in homework and preparation, students with normal ChatGPT did 50% better"
+   ],
+   [
+    131.5,
+    "than those with nothing, and the ones with the specifically built AI tutor did 130% better."
+   ],
+   [
+    138.3,
+    "They cooked."
+   ],
+   [
+    139,
+    "That was on the prep."
+   ],
+   [
+    140,
+    "When it actually came around for them all to actually take a test without using AI, then"
+   ],
+   [
+    144.5,
+    "the students that had just used ChatGPT standard did a bit worse than the students with nothing."
+   ],
+   [
+    151.9,
+    "The ones with the AI tutor did about the same as the ones with nothing."
+   ],
+   [
+    156.7,
+    "That was one study."
+   ],
+   [
+    158.5,
+    "Takeaway being?"
+   ],
+   [
+    159.5,
+    "I think takeaway being that first of all, how you use these tools really matters."
+   ],
+   [
+    165.5,
+    "Even if you are using it effectively, it's still TBD whether an AI tutor is going to"
+   ],
+   [
+    171.7,
+    "be better than an in-person teacher or in-person study in the traditional sense."
+   ],
+   [
+    176.5,
+    "My take is that I think using AI, you can study faster and more effectively, but it's"
+   ],
+   [
+    183.6,
+    "not like it's going to necessarily boost you way past doing the work of studying yourself"
+   ],
+   [
+    190.3,
+    "how you might traditionally."
+   ],
+   [
+    191.7,
+    "Yeah."
+   ],
+   [
+    192.3,
+    "When you say faster, more effectively, what I'm envisioning is AI is able to..."
+   ],
+   [
+    197,
+    "It's more personalized, so it's able to go straight into what you don't know or be more"
+   ],
+   [
+    202,
+    "efficient in understanding what you don't know so you can learn it versus going through"
+   ],
+   [
+    207.3,
+    "your index cards time and time again on Quizlet and your review and things that you do know."
+   ],
+   [
+    212.9,
+    "Yeah."
+   ],
+   [
+    213.6,
+    "We'll talk a little bit more later about how tactically to get your AI to help identify"
+   ],
+   [
+    216.1,
+    "your weaknesses and focus in there, but I think exactly."
+   ],
+   [
+    219.1,
+    "I think that's why it's faster to study to the same level that you might without the"
+   ],
+   [
+    224.8,
+    "use of AI."
+   ],
+   [
+    225.8,
+    "and where my head goes is"
+   ],
+   [
+    227.2,
+    "we're in business school now, does it make us dumber?"
+   ],
+   [
+    231.8,
+    "Your honest take?"
+   ],
+   [
+    233.2,
+    "I mean, I feel like personally, there have definitely been times where I've had to"
+   ],
+   [
+    237.4,
+    "kind of catch myself and be like, okay, I'm losing the ability to do things."
+   ],
+   [
+    241.6,
+    "Cause I'm relying on AI too much and had to like course correct back."
+   ],
+   [
+    245,
+    "I do think that if you use it the right way, it can like totally up level your"
+   ],
+   [
+    251.3,
+    "ability to do the things that matter to you."
+   ],
+   [
+    254.5,
+    "And I think it's just a matter of like, so personally for my classes, the ones"
+   ],
+   [
+    259.2,
+    "that I feel like are really valuable and that I want to invest in, I have to really"
+   ],
+   [
+    262.9,
+    "force myself to try to not use AI to just summarize all the readings or whatever."
+   ],
+   [
+    267,
+    "Like I will still use it."
+   ],
+   [
+    268.6,
+    "Uh, for example, like every morning I'll have like kind of five, 10 minute"
+   ],
+   [
+    272.4,
+    "primers for each class that I can listen to to jog my memory before going in."
+   ],
+   [
+    275.8,
+    "Just cause there's so much context switching."
+   ],
+   [
+    277.1,
+    "I feel like it's helpful to have a recap."
+   ],
+   [
+    278.9,
+    "But for those classes that I really think are valuable and I want to get a lot out"
+   ],
+   [
+    282.8,
+    "of, I still have to, you know, obviously force myself to do the reading or at"
+   ],
+   [
+    285.9,
+    "least go back and forth with, if I'm going to ask Claude or chat to do a summary of"
+   ],
+   [
+    291,
+    "the reading, at least like going back and forth and asking questions and having it"
+   ],
+   [
+    294.3,
+    "test my thinking versus just like"
+   ],
+   [
+    296.2,
+    "like reading the three bullet point version."
+   ],
+   [
+    299.3,
+    "Um, I was going to say, I don't think I've read a complete case during my time"
+   ],
+   [
+    308.6,
+    "at Stanford GSB, which if I get kicked out for that, oops, but, and I don't"
+   ],
+   [
+    314.1,
+    "necessarily think that's like me."
+   ],
+   [
+    316.1,
+    "me doing less, like, I think if I read a complete"
+   ],
+   [
+    319.5,
+    "case, like I've started a few times, it just, it's too like dry."
+   ],
+   [
+    324,
+    "And I think for me, how I like capture is I need a mental model."
+   ],
+   [
+    327.8,
+    "Like what are the key buckets that we're about to learn and like what's kind of"
+   ],
+   [
+    333.2,
+    "the gist, like I almost need like a trailer."
+   ],
+   [
+    335.1,
+    "So then I have an understanding of what's happening."
+   ],
+   [
+    337.4,
+    "Then I get the details."
+   ],
+   [
+    338.7,
+    "And then at the end, I think to your point, and we can go a little bit more"
+   ],
+   [
+    341.7,
+    "into like, what is our style?"
+   ],
+   [
+    343.1,
+    "But having grill you is what I found has the best."
+   ],
+   [
+    347.2,
+    "It is really, really, really, really hard for me."
+   ],
+   [
+    350.5,
+    "It's like using social media."
+   ],
+   [
+    351.7,
+    "There's so many great parts of it, but I don't know."
+   ],
+   [
+    355,
+    "It's slippery slope."
+   ],
+   [
+    355.9,
+    "And I don't know if anyone's immune to that."
+   ],
+   [
+    357.5,
+    "Like, and that's where, yeah, I don't know."
+   ],
+   [
+    359.9,
+    "Yeah."
+   ],
+   [
+    360.2,
+    "No, I totally agree."
+   ],
+   [
+    361.1,
+    "I think that the counterpart is I was going to say, you know, there are a couple"
+   ],
+   [
+    364.7,
+    "of classes that, you know, you have to pick your battles."
+   ],
+   [
+    370.4,
+    "Like for, there is definitely a couple of classes where I will absolutely"
+   ],
+   [
+    373.6,
+    "like just do the short version."
+   ],
+   [
+    374.6,
+    "It's, but it's an intentional choice of like, Hey, I feel like that content"
+   ],
+   [
+    377.6,
+    "is less valuable for me."
+   ],
+   [
+    378.5,
+    "So I'm going to use that time to go deeper on other areas."
+   ],
+   [
+    381.2,
+    "Yeah."
+   ],
+   [
+    381.4,
+    "But like I am objectively getting less out of those classes because I'm not fully"
+   ],
+   [
+    384.8,
+    "engaging with the ratings and doing that back and forth."
+   ],
+   [
+    387.5,
+    "Um, but so I think at the end of the day, it's just like an individual decision."
+   ],
+   [
+    390.6,
+    "Like you've decided to go to school for whatever reason, whatever the context is."
+   ],
+   [
+    394.5,
+    "Like, what are you trying to get out of it?"
+   ],
+   [
+    395.9,
+    "Yeah."
+   ],
+   [
+    396.1,
+    "And that's something that I'm trying to force myself to reflect on more and more"
+   ],
+   [
+    398.6,
+    "as like, okay, what do I actually want to get out of my time here?"
+   ],
+   [
+    401.2,
+    "And then how does that inform where I'm using AI more or less or differently,"
+   ],
+   [
+    405.5,
+    "et cetera, to engage with the content in different areas, like just being"
+   ],
+   [
+    409.5,
+    "intentional about it, you know?"
+   ],
+   [
+    410.6,
+    "Yeah."
+   ],
+   [
+    411.4,
+    "How do you use AI in your everyday here at Stanford?"
+   ],
+   [
+    415.3,
+    "Do you want to start?"
+   ],
+   [
+    416.6,
+    "Sure."
+   ],
+   [
+    417.8,
+    "I have a few things."
+   ],
+   [
+    420.4,
+    "One I have a routine, which is basically"
+   ],
+   [
+    421.7,
+    "is basically a chat that is scheduled for"
+   ],
+   [
+    424.2,
+    "a certain month for like a time each day."
+   ],
+   [
+    426.8,
+    "And I have it connected to our canvas, which has all our, you know, materials"
+   ],
+   [
+    431.8,
+    "in class and whatever."
+   ],
+   [
+    432.8,
+    "Yeah."
+   ],
+   [
+    433.4,
+    "And it pulls down, um, what's due for each day, um, what the readings are,"
+   ],
+   [
+    438.8,
+    "what I have to do to prep."
+   ],
+   [
+    440.1,
+    "Um, and from there I use my Undyslexify scale, which is basically it takes the"
+   ],
+   [
+    448.2,
+    "readings and it makes it into like this really fun format where you can go"
+   ],
+   [
+    453.1,
+    "through and see if I have one, um, recent, but you can go through and it talks you"
+   ],
+   [
+    459.6,
+    "through it has a little diagram."
+   ],
+   [
+    461.5,
+    "Um, and it has words and I can do it at three X speed and I can just get really"
+   ],
+   [
+    465.6,
+    "quickly up to speed on, um, the case."
+   ],
+   [
+    468.6,
+    "Um, and then lastly, I think using, uh, Oh, I have a project in, in Claude where"
+   ],
+   [
+    476.5,
+    "I have like all my, where I do all my class work and it kind of has like,"
+   ],
+   [
+    480.5,
+    "okay, these other classes you're in."
+   ],
+   [
+    482.3,
+    "Um, this is like the summary in all the classes."
+   ],
+   [
+    485.1,
+    "I ask it like in the beginning, you know, tell me about each class."
+   ],
+   [
+    488.4,
+    "What do I, what should I want to get out of it?"
+   ],
+   [
+    490.1,
+    "Each class."
+   ],
+   [
+    490.7,
+    "Cause right now it's very much of like, uh, I'm not taking the class, take the class."
+   ],
+   [
+    494.7,
+    "It's like, I want to make sure I'm getting something out of it for my career."
+   ],
+   [
+    498.3,
+    "And then the last thing is using, um, Gemini notebook to listen to any case"
+   ],
+   [
+    502.6,
+    "that takes, um, texts and reading and puts in a podcast form."
+   ],
+   [
+    506.5,
+    "And if I really want to understand the reading, I do it."
+   ],
+   [
+    510.3,
+    "I do like the deep dive, the long version and having it in the form of a back and"
+   ],
+   [
+    516.1,
+    "forth where they're like kind of going off of each other, um, is really cool"
+   ],
+   [
+    521.5,
+    "And so I really like, if I'm like, I got to go in, I got to be"
+   ],
+   [
+    524.2,
+    "ready for some cold calls, Gemini notebook all the way."
+   ],
+   [
+    526.8,
+    "Okay."
+   ],
+   [
+    527.1,
+    "Awesome."
+   ],
+   [
+    527.4,
+    "So you have a project set up for each of your classes that has kind of the"
+   ],
+   [
+    530.9,
+    "background that in the syllabus or whatever the context from, uh, campus,"
+   ],
+   [
+    535.7,
+    "honestly for all of them, but it knows what are the classes that you're in?"
+   ],
+   [
+    538.9,
+    "What are kind of the goals of each course and how you're thinking about what"
+   ],
+   [
+    541.7,
+    "you're trying to get out of each."
+   ],
+   [
+    542.8,
+    "And then you have this daily scheduled task."
+   ],
+   [
+    544.8,
+    "What time does it run?"
+   ],
+   [
+    546.6,
+    "Is it like, actually is nine 8, 9 PM the night before."
+   ],
+   [
+    549,
+    "Okay."
+   ],
+   [
+    549.4,
+    "So 9 PM the night before you get an overview of here's everything"
+   ],
+   [
+    552.6,
+    "that you have coming up tomorrow."
+   ],
+   [
+    554.3,
+    "Here's anything do, does it tell you like, is it, are you using it to help"
+   ],
+   [
+    559,
+    "do drafts of assignments or are you more just, um, like this, this quarter in"
+   ],
+   [
+    565.4,
+    "particular, there's not that many like actual assignments."
+   ],
+   [
+    568.3,
+    "It will, it will say, um, assignments coming up."
+   ],
+   [
+    571.3,
+    "And if there is something I have to complete, I'll do the interview me moment."
+   ],
+   [
+    576.1,
+    "So I'll be like, okay, what is it?"
+   ],
+   [
+    577.8,
+    "And it'll tell me what it is."
+   ],
+   [
+    578.6,
+    "And then, okay."
+   ],
+   [
+    579.6,
+    "What do I need to like think about till I do it?"
+   ],
+   [
+    582,
+    "And I like kind of talk through it and it's the same idea as actually like doing it."
+   ],
+   [
+    585.5,
+    "But, but I'm such an audio person that I would, I would so much rather talk"
+   ],
+   [
+    590.3,
+    "through completing the assignment than like type through or write through."
+   ],
+   [
+    594.1,
+    "you use notebook, uh, or Google notebook, Gemini notebook,"
+   ],
+   [
+    598.2,
+    "which used to be called notebook LM."
+   ],
+   [
+    599.6,
+    "Yeah."
+   ],
+   [
+    599.9,
+    "And what you do there is you drop in like the relevant files and you can"
+   ],
+   [
+    604.2,
+    "choose, I think like short, medium, or long."
+   ],
+   [
+    606.1,
+    "Yeah."
+   ],
+   [
+    606.2,
+    "I always go long, deep dive."
+   ],
+   [
+    607.5,
+    "Okay."
+   ],
+   [
+    608,
+    "And then you, because I only do that for ones that I really want to understand."
+   ],
+   [
+    612.2,
+    "Yeah, I'll use the undyslexify scale and go through it at three X speed and kind of."
+   ],
+   [
+    616.4,
+    "And the long one, I think ends up being like an hour long or something."
+   ],
+   [
+    618.9,
+    "And you can listen to it in two X speed or three X, whatever you can listen crazy fast."
+   ],
+   [
+    622.1,
+    "But, um,"
+   ],
+   [
+    624,
+    "So you'll do that and just like listen to that before your class."
+   ],
+   [
+    628.2,
+    "And if you have follow ups, then you just ask in chat or something to"
+   ],
+   [
+    632.7,
+    "a voice conversation about."
+   ],
+   [
+    633.9,
+    "Yeah."
+   ],
+   [
+    634.2,
+    "And I think that the, I usually don't have that many follow ups, but, um,"
+   ],
+   [
+    639,
+    "when I have to like do a presentation or something, and I know I'm"
+   ],
+   [
+    642,
+    "going to get like grilled after that's when I use the voice, um, I'm"
+   ],
+   [
+    647,
+    "not saying the right thing, but I just, I, I listened to the brief, the"
+   ],
+   [
+    650.6,
+    "notebook, LM, podcasts, whatever it is."
+   ],
+   [
+    652.9,
+    "And then you do voice mode, voice mode grill me."
+   ],
+   [
+    655.1,
+    "Like, let me do the presentation."
+   ],
+   [
+    657.3,
+    "Give me feedback."
+   ],
+   [
+    658,
+    "Let, um, start asking me tough questions."
+   ],
+   [
+    659.9,
+    "And that's what I did for the presentation yesterday."
+   ],
+   [
+    664,
+    "Um, and it was so good."
+   ],
+   [
+    665.3,
+    "It grilled me more than our classmates."
+   ],
+   [
+    667.1,
+    "And when you do that, are using chat or Claude or what are you"
+   ],
+   [
+    669.7,
+    "always used Claude and so it also then because of your project, like has"
+   ],
+   [
+    673.5,
+    "the context on what class you're covering."
+   ],
+   [
+    675.6,
+    "And so even if you have that separate podcast built out in a Gemini notebook,"
+   ],
+   [
+    680.2,
+    "like Claude also has that same information and knows those topics."
+   ],
+   [
+    683.9,
+    "I feel like mine's pretty similar."
+   ],
+   [
+    685.1,
+    "I, um, I'll do, instead of Gemini notebook, like for me, I have even"
+   ],
+   [
+    690.4,
+    "shorter ones that are like, like I said, five to 10 minutes that what I do is I"
+   ],
+   [
+    693.7,
+    "just have my Claude put together, you know, the kind of most concise version"
+   ],
+   [
+    700.1,
+    "possible summarizing what are the readings, what did we talk about last time?"
+   ],
+   [
+    703.6,
+    "Any other notes?"
+   ],
+   [
+    704.3,
+    "Like if there were announcements on canvas that said, come prepared"
+   ],
+   [
+    707,
+    "to discuss these questions."
+   ],
+   [
+    708.3,
+    "Like I'll have it recap those and you know, um, but it's, it's just in a Google"
+   ],
+   [
+    713.9,
+    "doc that gets spit into my Google drive."
+   ],
+   [
+    715.5,
+    "I have a folder that's like zero, zero class prep audio."
+   ],
+   [
+    718.3,
+    "So it always shows up at the top and then I'll just import it into speech"
+   ],
+   [
+    721.4,
+    "of five, which we've talked about in the past and past episodes."
+   ],
+   [
+    723.6,
+    "And so it just imports that doc and reads through it."
+   ],
+   [
+    727.3,
+    "if there's a way to have it like create the Gemini notebook."
+   ],
+   [
+    731.4,
+    "Cause the other thing that I will say is, especially if you do choose the long one,"
+   ],
+   [
+    734.6,
+    "it does take a little bit."
+   ],
+   [
+    736.4,
+    "Like you have to wait for like, I don't know, at least five or 10 minutes."
+   ],
+   [
+    739.1,
+    "And so for me, it's always tough."
+   ],
+   [
+    741.2,
+    "Cause usually when I want this, it's like, I want it to already be ready."
+   ],
+   [
+    744,
+    "So I have my scheduled task, like pop it in my Google drive the night before."
+   ],
+   [
+    747.7,
+    "So that in the morning when I'm driving over in the gym, it's just like there."
+   ],
+   [
+    750.9,
+    "Yeah."
+   ],
+   [
+    751.3,
+    "On my phone."
+   ],
+   [
+    752.1,
+    "I actually do have it like create the Gemini notebook, but what I've run into"
+   ],
+   [
+    756.9,
+    "challenges is like, there's a lot of readings that is protected."
+   ],
+   [
+    760.8,
+    "So what I should do is have it flagged to me."
+   ],
+   [
+    764.5,
+    "If, if it can't access a reading and then off to go in and access it."
+   ],
+   [
+    769.3,
+    "Yeah."
+   ],
+   [
+    769.7,
+    "There's like a gate from a login."
+   ],
+   [
+    771.8,
+    "Um, I should add that in because it's done a few, um, but a lot of times they're"
+   ],
+   [
+    777.3,
+    "gated and yeah, yeah."
+   ],
+   [
+    779.4,
+    "All right."
+   ],
+   [
+    779.6,
+    "That's a good hack"
+   ],
+   [
+    780.5,
+    "Um, any other ways that you're using AI for school as a student?"
+   ],
+   [
+    786,
+    "I mean, I'll say for like student organizations, it's been super helpful."
+   ],
+   [
+    789.4,
+    "Like for AI, it just be, or for the education club for me, like thinking"
+   ],
+   [
+    793.7,
+    "through our strategy is so for all the meetings that I'm in, you know, as long"
+   ],
+   [
+    798.5,
+    "as you get the consent of everybody using granola just helps so much because then"
+   ],
+   [
+    802.3,
+    "coming out of that meeting, you can say, okay, what are all the to do is for"
+   ],
+   [
+    805.2,
+    "different people, like spit them out into our group chat or, you know, send"
+   ],
+   [
+    808.6,
+    "through and slack a recap."
+   ],
+   [
+    810.1,
+    "Yeah."
+   ],
+   [
+    810.5,
+    "Um, so that's been super helpful."
+   ],
+   [
+    813,
+    "And if for whatever reason you can't use granola, you know, folks don't"
+   ],
+   [
+    817.3,
+    "consent and this is true for like a org meeting or also like a coffee chat"
+   ],
+   [
+    821.3,
+    "with a potential employer or something like that, what I think is super helpful"
+   ],
+   [
+    824.7,
+    "is like, if you can't record the meeting itself right after just do a voice"
+   ],
+   [
+    828.3,
+    "recording and then ramble, like spit out everything that was relevant, all the"
+   ],
+   [
+    832,
+    "followups, et cetera, just in the two to three minutes, walk into your next thing"
+   ],
+   [
+    835.1,
+    "And then you can upload that into AI and it's almost as good as having the granola."
+   ],
+   [
+    839.8,
+    "Totally."
+   ],
+   [
+    840.4,
+    "So that's a good substitute."
+   ],
+   [
+    841.3,
+    "It's really precise"
+   ],
+   [
+    842.9,
+    "I take all my notes and notability, which I've really enjoy."
+   ],
+   [
+    849.2,
+    "So for me, I don't have notability."
+   ],
+   [
+    850.7,
+    "I just use the standard."
+   ],
+   [
+    852.7,
+    "notes app on my iPad and just use my handwriting."
+   ],
+   [
+    856.2,
+    "And I should try notability, but what I will say is that these models now are"
+   ],
+   [
+    859.2,
+    "actually pretty good at even detecting my handwriting."
+   ],
+   [
+    861.6,
+    "So what I'll say is look back through my notes and I try to put a star next to"
+   ],
+   [
+    865.8,
+    "everything that's like to do, and I'll tell it, look through all the starred"
+   ],
+   [
+    869.3,
+    "items and my handwriting is pretty bad."
+   ],
+   [
+    871.5,
+    "So occasionally it's like, Hey, I couldn't fully understand what you were saying"
+   ],
+   [
+    874.5,
+    "here, but it can scan through because I have given an access to my notes on my"
+   ],
+   [
+    879.2,
+    "laptop because they sync across."
+   ],
+   [
+    881,
+    "And so I'll tell it, look through my class notes and tell me if there's anything I"
+   ],
+   [
+    884,
+    "had noted down to do."
+   ],
+   [
+    885.4,
+    "I love that."
+   ],
+   [
+    886.3,
+    "That's so yeah, that's, that's super helpful too."
+   ],
+   [
+    888.6,
+    "to a lot of students in our class"
+   ],
+   [
+    890.2,
+    "recently about, you know, like learning AI and figuring out for them, like what works versus not."
+   ],
+   [
+    897.1,
+    "And so kind of in the spirit of how do we use AI as students, a lot of people said to me, you know,"
+   ],
+   [
+    902.7,
+    "like, I see really cool examples, you know, amazing things that you can use AI for, but like,"
+   ],
+   [
+    908,
+    "I, I struggled to make it personally relevant from my life and figure out how to use it."
+   ],
+   [
+    912.2,
+    "You know, I've heard folks say, yeah, I'm using instinct to help schedule meetings and manage"
+   ],
+   [
+    916.1,
+    "my inbox. But like, how do I go beyond that? And so I spent a little time just like pulling together"
+   ],
+   [
+    921,
+    "a quick, uh, couple of examples of ways that I think are interesting for folks. And we've already"
+   ],
+   [
+    925.8,
+    "hit on a couple of these, like, um, you know, you mentioned sort of like this idea of having this"
+   ],
+   [
+    931.1,
+    "AI tutor that knows where your blind spots are. Um, and so I think whether it's one project for"
+   ],
+   [
+    936.5,
+    "all your classes or one project per class, um, that's connected into the learning material,"
+   ],
+   [
+    940.9,
+    "like having it quiz you."
+   ],
+   [
+    942,
+    "you on whether it's leading into class or coming out of class and having it identify"
+   ],
+   [
+    946.4,
+    "where are your weak spots so that you can go deeper there, almost asking it like, \"Can"
+   ],
+   [
+    951.6,
+    "you cold call me?\""
+   ],
+   [
+    954.2,
+    "So that as you go into a class, it can anticipate what types of questions might the professor"
+   ],
+   [
+    957.5,
+    "ask and you can get reps, especially for people that are more nervous about those types of"
+   ],
+   [
+    961.5,
+    "classes or speaking up in class."
+   ],
+   [
+    963.3,
+    "It could be, \"Hey, I want to make a point in class on this subject, this question."
+   ],
+   [
+    968.8,
+    "Can I practice it with you?\""
+   ],
+   [
+    970.8,
+    "Doing that type of role play too is super interesting"
+   ],
+   [
+    974.1,
+    "I know there's a couple more experiential learning classes."
+   ],
+   [
+    976.3,
+    "Make it more fun too."
+   ],
+   [
+    977.6,
+    "Yeah, it's like act like you're this persona and grill me"
+   ],
+   [
+    981.2,
+    "is I think the last piece in my mind there"
+   ],
+   [
+    983.5,
+    "is like, how do you can now help AI get you more fired up for the classes?"
+   ],
+   [
+    989.6,
+    "I'm in like a philanthropy class and it framed from the start, like this"
+   ],
+   [
+    994,
+    "is how you should be thinking about getting the most out of the class to"
+   ],
+   [
+    997.5,
+    "support the nonprofit work you're doing."
+   ],
+   [
+    999.5,
+    "And I think that is, you can apply that to any class."
+   ],
+   [
+    1002.6,
+    "And I think it, like, if you care more about it and it's more applied to you,"
+   ],
+   [
+    1006.9,
+    "you're going to invest more in actually understanding the concept."
+   ],
+   [
+    1011.8,
+    "And then the kind of more meta thing too is that what I'll do, and this goes beyond like"
+   ],
+   [
+    1017.1,
+    "immediate student life a little bit and it's just AI use in general, but like every week"
+   ],
+   [
+    1021,
+    "I'll just have my AI do an analysis of like, what am I asking for?"
+   ],
+   [
+    1025.9,
+    "And one, are there things that I should actually stop and do more of the thinking myself?"
+   ],
+   [
+    1029.9,
+    "Like, have there been..."
+   ],
+   [
+    1031.4,
+    "From all your chats."
+   ],
+   [
+    1032.4,
+    "Exactly."
+   ],
+   [
+    1033.4,
+    "Or two, are there opportunities for it to actually help me more?"
+   ],
+   [
+    1036.5,
+    "Like if I'm repeatedly asking for a certain type of summary of class materials, can I"
+   ],
+   [
+    1042.3,
+    "schedule that as a daily task instead of me constantly doing it?"
+   ],
+   [
+    1045.5,
+    "Yeah."
+   ],
+   [
+    1046.5,
+    "And so I'll just ask my AI to help me use it better."
+   ],
+   [
+    1049.4,
+    "You set it up weekly?"
+   ],
+   [
+    1050.6,
+    "Yeah."
+   ],
+   [
+    1051.6,
+    "And again, that's something that you can schedule or just check in from time to time of like,"
+   ],
+   [
+    1054.7,
+    "\"Hey, look at how I've been using you."
+   ],
+   [
+    1057.6,
+    "Is it in line with my goals?"
+   ],
+   [
+    1061,
+    "Are there ways that I could be more thoughtful?\""
+   ],
+   [
+    1062,
+    "Or is it like, be thoughtful about your goals?"
+   ],
+   [
+    1064.4,
+    "Yeah, exactly."
+   ],
+   [
+    1065.4,
+    "I"
+   ],
+   [
+    1066.3,
+    "Okay."
+   ],
+   [
+    1067,
+    "Um, that's our favorite study moments."
+   ],
+   [
+    1069.7,
+    "When should we not use AI?"
+   ],
+   [
+    1072.3,
+    "We kind of touched on it."
+   ],
+   [
+    1073.2,
+    "I think we touched on it some."
+   ],
+   [
+    1074.7,
+    "I mean, I think it's really just a matter of catching yourself and obviously"
+   ],
+   [
+    1078.8,
+    "there's days where you're super slammed."
+   ],
+   [
+    1080.1,
+    "Like you're going to take the shortcut, but I think for me, it's just a matter of."
+   ],
+   [
+    1084,
+    "How do I make sure that this isn't doing the learning for me or like doing the,"
+   ],
+   [
+    1088.8,
+    "cause a lot of the, you know, research shows that a lot of the benefit of, or"
+   ],
+   [
+    1093.3,
+    "the method for how you learn is through that struggle of like having to grapple"
+   ],
+   [
+    1097.2,
+    "with a topic and go back and forth and really think through it."
+   ],
+   [
+    1100.4,
+    "Or if you're writing an essay, like building out the framework for yourself"
+   ],
+   [
+    1104,
+    "and thinking through the narrative."
+   ],
+   [
+    1105.1,
+    "Yeah."
+   ],
+   [
+    1105.6,
+    "Like that's where a lot of the learning and critical thinking growth actually happens."
+   ],
+   [
+    1109.9,
+    "Yeah."
+   ],
+   [
+    1110.3,
+    "So for me, I think it's just a constant in the back of my head, like, do I care"
+   ],
+   [
+    1116.8,
+    "about doing the thinking for this task or just the output?"
+   ],
+   [
+    1120.2,
+    "Yeah."
+   ],
+   [
+    1120.5,
+    "And if it's just the output, then I'm okay having AI, you know, like I don't feel at"
+   ],
+   [
+    1124.4,
+    "this point that I need to go through and get more reps, like going through meeting"
+   ],
+   [
+    1128.5,
+    "notes to find the most relevant information."
+   ],
+   [
+    1130.4,
+    "Right."
+   ],
+   [
+    1130.8,
+    "I've done that plenty."
+   ],
+   [
+    1131.7,
+    "And I don't think that's something that's going to meanfully"
+   ],
+   [
+    1133.5,
+    "contribute to my ability to."
+   ],
+   [
+    1134.8,
+    "It's like cursive when we were growing up."
+   ],
+   [
+    1135.8,
+    "Yeah, exactly."
+   ],
+   [
+    1136.4,
+    "It's just like that."
+   ],
+   [
+    1138,
+    "I'm totally happy to fully outsource."
+   ],
+   [
+    1139.8,
+    "Whereas like, if I'm writing some paper on research that I really care about, like I"
+   ],
+   [
+    1143.8,
+    "want to make sure that I'm actually engaging enough to think through what's"
+   ],
+   [
+    1146.9,
+    "important versus not, because I find that a lot of times if you have AI take the"
+   ],
+   [
+    1150.9,
+    "first pass, like it will miss themes that I would have wanted to include."
+   ],
+   [
+    1156.4,
+    "And then it ends up being more back and forth to like reoriented."
+   ],
+   [
+    1159.3,
+    "And so that's been my biggest learnings and things that actually matter."
+   ],
+   [
+    1162.8,
+    "Not even letting AI take the first pass, like forcing yourself to, and I've added"
+   ],
+   [
+    1168.6,
+    "it to my instruction in Claude of before you build, ask me what my goal is."
+   ],
+   [
+    1172.9,
+    "Um, because I have wasted so much time like editing first drafts that AI has"
+   ],
+   [
+    1179.4,
+    "made and then realizing way too late that like, that's not actually addressing"
+   ],
+   [
+    1184.2,
+    "like the key goal and I think it's hard because that's like the hardest mentally"
+   ],
+   [
+    1188.2,
+    "to like outline, but it's like, it's so obvious when there's no like, you know,"
+   ],
+   [
+    1194,
+    "storyline for a paper or for a presentation or it doesn't really address the goal."
+   ],
+   [
+    1199,
+    "Like you really do have to like do the upfront thinking and you have to sandwich it."
+   ],
+   [
+    1203.5,
+    "Right."
+   ],
+   [
+    1203.7,
+    "You know, totally."
+   ],
+   [
+    1204.5,
+    "And I think it's super helpful to then use it after you've done that first"
+   ],
+   [
+    1207.2,
+    "thinking to say, okay, flush out this outline more, or, you know, here's my"
+   ],
+   [
+    1210.9,
+    "draft, poke holes in it."
+   ],
+   [
+    1212.3,
+    "Tell me, you know, where my professor might have issues or questions, whatever."
+   ],
+   [
+    1217.4,
+    "Yeah."
+   ],
+   [
+    1217.7,
+    "And to do more of that, like refining."
+   ],
+   [
+    1219.5,
+    "But even in that case, I have found it instead of just me feeding in, you know,"
+   ],
+   [
+    1223.4,
+    "a paper and saying, make it better."
+   ],
+   [
+    1224.9,
+    "Yeah."
+   ],
+   [
+    1225.1,
+    "I do prefer to say, point out the areas that are weakest."
+   ],
+   [
+    1228.4,
+    "And then I actually, you know, am using my own brain to think through, okay,"
+   ],
+   [
+    1232.8,
+    "is this valid or not?"
+   ],
+   [
+    1234.3,
+    "Do I actually want to make this change?"
+   ],
+   [
+    1235.9,
+    "Um, so I found that like almost having it be like a critic or a coach versus like"
+   ],
+   [
+    1240.9,
+    "the actual execution is where I feel like I get the most learning still out of it."
+   ],
+   [
+    1244.8,
+    "I love that."
+   ],
+   [
+    1245.3,
+    "Um, takes us to what is the flip and point."
+   ],
+   [
+    1247.5,
+    "of education should I even go to school? I mean, I feel like I'm definitely not the authority to"
+   ],
+   [
+    1255.1,
+    "answer this question. I'm curious your thoughts too. No, but you've weeded up your opinion."
+   ],
+   [
+    1258.5,
+    "I think that it gets back to like what is the goal of schooling? What is the actual purpose of it?"
+   ],
+   [
+    1264.3,
+    "And we had a long discussion about this in one of my education classes last year. And you know,"
+   ],
+   [
+    1270.7,
+    "some people would say it's figuring out the basic knowledge that then, you know, figuring out"
+   ],
+   [
+    1275.1,
+    "arithmetic and algebra, like, is a stepping stone to understanding a lot of other fields that might"
+   ],
+   [
+    1280.3,
+    "be of interest to you. And so part of it obviously is that information gain. Yeah, I think a lot of"
+   ],
+   [
+    1284.3,
+    "it is socializing kids, teaching them how to interact with each other, teaching them how to"
+   ],
+   [
+    1289.2,
+    "persevere, teaching them how to be curious and self motivated, teaching them how to be like a"
+   ],
+   [
+    1295.3,
+    "responsible and prepared person when they become an adult out in the world. Yeah. Given all of that,"
+   ],
+   [
+    1302.9,
+    "I think that there are certain things that I think should and hopefully will change. Like,"
+   ],
+   [
+    1310.3,
+    "does every kid need to take trigonometry? I don't know. Yeah. You know, like,"
+   ],
+   [
+    1316.5,
+    "but like almost taking it like a step further. Okay. So there's like point of education. I like"
+   ],
+   [
+    1321.1,
+    "there's a social component. Yeah, we got to be able to interact with one another. And we learn"
+   ],
+   [
+    1324.7,
+    "a lot of that through school. Yeah. There's a like foundational. You got to know how to like add"
+   ],
+   [
+    1332.4,
+    "different things. You got to know how you got to know like the fundamentals of learning. And"
+   ],
+   [
+    1338.5,
+    "it's super interesting because one super quick tangent there, there's been a lot of debate,"
+   ],
+   [
+    1343.1,
+    "you know, over recent years and just in general of like, to what extent is memorizing really"
+   ],
+   [
+    1347.9,
+    "useful or helpful. Yeah"
+   ],
+   [
+    1349.5,
+    "? But the TLDR is that the way that human"
+   ],
+   [
+    1352.2,
+    "working memory works, we can only really like hold or like process like a few things at once. And so"
+   ],
+   [
+    1359.4,
+    "having some things that are like automatically ingrained into your long term memory instead of"
+   ],
+   [
+    1363.3,
+    "your short term working memory, pretty much just allows you to more effectively learn process the"
+   ],
+   [
+    1368.7,
+    "remaining pieces. And so like, if you know right away that six times seven is 42, instead of having"
+   ],
+   [
+    1373.6,
+    "to like do that on the fly, then it just frees up more of your mental processing to go towards the"
+   ],
+   [
+    1379.3,
+    "rest of the problem. And so similar with reading, like having automatic like certain vowels and"
+   ],
+   [
+    1384.7,
+    "word sounds figured out just allows you to then focus on the comprehension and the other pieces."
+   ],
+   [
+    1388.4,
+    "So long way of saying I still think there is value to like learning your times tables and learning"
+   ],
+   [
+    1395.1,
+    "the you know, the memorization, rote memorization for some of those early building blocks."
+   ],
+   [
+    1399.5,
+    "but I do think that the school system should"
+   ],
+   [
+    1402.6,
+    "a lot."
+   ],
+   [
+    1403,
+    "I think that university will probably become a little bit less common going"
+   ],
+   [
+    1409.8,
+    "forward."
+   ],
+   [
+    1409.9,
+    "I think there will be more alternatives, people going to more."
+   ],
+   [
+    1413,
+    "Even recently there's been a couple, I've seen."
+   ],
+   [
+    1417,
+    "new kind of like alternative schools pop up that are super entrepreneurship focused or that kind of"
+   ],
+   [
+    1421.2,
+    "thing. Like really the traditional school model is probably not the best way to learn how to build"
+   ],
+   [
+    1426,
+    "a business, for example. Like so interesting though, because in the flip side, like I, how we"
+   ],
+   [
+    1430.9,
+    "export, that was amazing that like there's, there's no way I could have that level of like"
+   ],
+   [
+    1437,
+    "resources and like team and nine school. Like there's just so many beauties of,"
+   ],
+   [
+    1443.4,
+    "you mean like having access to sports through the school? Yeah. And being on a team and, you know,"
+   ],
+   [
+    1447.8,
+    "like I think for me that like shaped being on the cross country and track at UVA, like really"
+   ],
+   [
+    1453.3,
+    "shaped a lot of my experience in these other models. That's like completely, there's no way"
+   ],
+   [
+    1459,
+    "you can, you can tap in there. And like the reality of the school system too, is that it is"
+   ],
+   [
+    1463.6,
+    "also an avenue for like childcare so that adults can work. And so I think like people will continue"
+   ],
+   [
+    1468.4,
+    "to send their kids somewhere else while they work to learn and interact with people. So I think"
+   ],
+   [
+    1474.3,
+    "I still think like, especially the K to 12 school system and hopefully like earlier education gets"
+   ],
+   [
+    1478.6,
+    "more developed and baked into it too. Like I think that that is here to stay. And I think it's really"
+   ],
+   [
+    1483.7,
+    "important that kids still go through that those years. I think that once you start getting to more"
+   ],
+   [
+    1487.9,
+    "of like the university level, I think I would guess that will become seen as less of like a necessity"
+   ],
+   [
+    1493.1,
+    "for a lot of, you know, right now I think there's a lot of jobs in the market that like you're just"
+   ],
+   [
+    1496.6,
+    "expected to have an undergraduate degree, at least if not a master's. I think that will change as"
+   ],
+   [
+    1501.9,
+    "more individualized and unique pathways become available to really be tailored to like,"
+   ],
+   [
+    1508.5,
+    "what are you actually trying to get out of this educational experience? And maybe the cookie cutter"
+   ],
+   [
+    1512.9,
+    "10 to 15 week classes, six to seven at a time, isn't the best model to actually accomplish that"
+   ],
+   [
+    1518.2,
+    "think what I'm hearing and when I'm landing on is like"
+   ],
+   [
+    1521.6,
+    "the point"
+   ],
+   [
+    1522.2,
+    "of education is to understand the fundamentals, the social component. And I"
+   ],
+   [
+    1526.9,
+    "think the one"
+   ],
+   [
+    1527.5,
+    "other piece is like learning."
+   ],
+   [
+    1528.8,
+    "how to learn, like how to get out to speak quickly,"
+   ],
+   [
+    1530.9,
+    "because I think it's only amplified your need, especially in this world where like,"
+   ],
+   [
+    1535.3,
+    "if you were an expert in AI a year ago and have stopped, you know, staying, you know, in the loop,"
+   ],
+   [
+    1542.3,
+    "you're not an expert, like you, things are moving so quickly. And so being able to really feel like"
+   ],
+   [
+    1548.7,
+    "there's a clear way that you can continue to learn wherever that is, I think is, is a skill"
+   ],
+   [
+    1555.6,
+    "that you learn in school. Like I'm never going to use my friggin half the class I did, but like"
+   ],
+   [
+    1561.8,
+    "learned how to really learn complex things that are like very analytical, that are very not like"
+   ],
+   [
+    1568,
+    "just like the breath. And I think that is super important. And if you have those sort of things,"
+   ],
+   [
+    1572.9,
+    "yeah, totally. And a lot of that is very personal. Like you said, you've really figured out how to"
+   ],
+   [
+    1577.6,
+    "digest information in the way that resonates most for you. And like, you can only do that through"
+   ],
+   [
+    1580.7,
+    "getting the reps and trying out different types of subjects, what lands, what doesn't."
+   ],
+   [
+    1584.6,
+    "'s super interesting to think about like, what is the future of"
+   ],
+   [
+    1587.1,
+    "a science?"
+   ],
+   [
+    1587.3,
+    "and just coursework and instruction in general look like."
+   ],
+   [
+    1590.7,
+    "We had some interesting,"
+   ],
+   [
+    1591.7,
+    "I had a couple interesting classes last quarter"
+   ],
+   [
+    1593.4,
+    "that were trying to be a little bit more creative"
+   ],
+   [
+    1595.2,
+    "than just, yeah, force people to do it on paper."
+   ],
+   [
+    1597.4,
+    "So I had an education class that the final was an oral exam."
+   ],
+   [
+    1600.7,
+    "And so it was almost like, you know the hire view site"
+   ],
+   [
+    1603.2,
+    "where you, like if you're interviewing for a job,"
+   ],
+   [
+    1604.9,
+    "it's like, gives you a question"
+   ],
+   [
+    1606.4,
+    "and you have 30 seconds to repair"
+   ],
+   [
+    1607.6,
+    "and then you have three minutes to give your response."
+   ],
+   [
+    1609.7,
+    "It was essentially the same setup."
+   ],
+   [
+    1611.3,
+    "- It's like Zoom basically that it says,"
+   ],
+   [
+    1613.2,
+    "okay, here's the question."
+   ],
+   [
+    1614.3,
+    "And then you have to like video back."
+   ],
+   [
+    1616.4,
+    "- Right."
+   ],
+   [
+    1617.3,
+    "- It's a really interesting concept"
+   ],
+   [
+    1618.6,
+    "'cause I think now like one of the forcing functions"
+   ],
+   [
+    1620.8,
+    "for us to do the podcast, at least for me is like,"
+   ],
+   [
+    1624.1,
+    "now the only way that you can prove understanding"
+   ],
+   [
+    1626.8,
+    "is communicating."
+   ],
+   [
+    1628.1,
+    "And I feel like I can communicate so people laugh."
+   ],
+   [
+    1632.3,
+    "I'm less good at like the structured communication."
+   ],
+   [
+    1634.8,
+    "And right now I'm trying to figure out"
+   ],
+   [
+    1636.4,
+    "when do I care about that and when do I not?"
+   ],
+   [
+    1638.5,
+    "Like when is it fun to like go down rabbit holes"
+   ],
+   [
+    1642.5,
+    "like we're doing right now"
+   ],
+   [
+    1643.4,
+    "and I'm going past my questions."
+   ],
+   [
+    1644.8,
+    "And when should I grab more of your like skill set"
+   ],
+   [
+    1647.5,
+    "of really being able to like frame it?"
+   ],
+   [
+    1649.7,
+    "And how does that look when now communication in my mind"
+   ],
+   [
+    1653.8,
+    "is the most valuable skill that you have"
+   ],
+   [
+    1657,
+    "because anyone and their mother can write."
+   ],
+   [
+    1659.1,
+    "Just pull up ChatGPT and you can write in any style."
+   ],
+   [
+    1661.3,
+    "- Totally."
+   ],
+   [
+    1662.2,
+    "Yeah, and I feel like to your point,"
+   ],
+   [
+    1663,
+    "like actually being able to have the conversation"
+   ],
+   [
+    1664.7,
+    "is the ultimate form of testing understanding."
+   ],
+   [
+    1666.8,
+    "And that's actually, so one of my other classes"
+   ],
+   [
+    1669.2,
+    "went even a step further"
+   ],
+   [
+    1670.2,
+    "beyond like the video interview type thing."
+   ],
+   [
+    1672.7,
+    "And it was actually like an interactive avatar"
+   ],
+   [
+    1675.3,
+    "that they had trained."
+   ],
+   [
+    1676.1,
+    "- No way."
+   ],
+   [
+    1677,
+    "- I think they had trained it to like look like"
+   ],
+   [
+    1677.8,
+    "our professor or something."
+   ],
+   [
+    1678.9,
+    "- That's insane."
+   ],
+   [
+    1679.7,
+    "- And you literally went back and forth"
+   ],
+   [
+    1680.8,
+    "and had a conversation."
+   ],
+   [
+    1681.6,
+    "- Like a cartoon."
+   ],
+   [
+    1682.8,
+    "- I mean, it was like a realistic rendering of him."
+   ],
+   [
+    1685.2,
+    "- Oh my God."
+   ],
+   [
+    1686,
+    "- 'Cause there's these different platforms now that can do,"
+   ],
+   [
+    1688.9,
+    "you know, you train it on your appearance"
+   ],
+   [
+    1690.1,
+    "and then it'll have like an avatar talking,"
+   ],
+   [
+    1691.8,
+    "sounding like you, whatever."
+   ],
+   [
+    1692.7,
+    "- That's phenomenal."
+   ],
+   [
+    1693.5,
+    "- But it would ask you, you know,"
+   ],
+   [
+    1694.9,
+    "what are your thoughts on this topic?"
+   ],
+   [
+    1696,
+    "And you would share and it would kind of ask you follow ups"
+   ],
+   [
+    1698,
+    "and push you."
+   ],
+   [
+    1699,
+    "And I feel like that's, you know,"
+   ],
+   [
+    1700.6,
+    "that's how you figure out if someone really knows"
+   ],
+   [
+    1702.1,
+    "what they're talking about."
+   ],
+   [
+    1702.9,
+    "And similarly, instead of giving them like a paper test,"
+   ],
+   [
+    1706.8,
+    "that, you know, you're never gonna be able to hit"
+   ],
+   [
+    1708.5,
+    "on the whole course in that test."
+   ],
+   [
+    1710.6,
+    "Like with this type of live conversation,"
+   ],
+   [
+    1713,
+    "you can tease out like, okay,"
+   ],
+   [
+    1714.4,
+    "they clearly know this subject area, like let's focus."
+   ],
+   [
+    1716.8,
+    "And you can make sure that really be much more comprehensive"
+   ],
+   [
+    1719.9,
+    "in your assessment of them."
+   ],
+   [
+    1720.7,
+    "- Yeah."
+   ],
+   [
+    1721.5,
+    "It's almost like the GMAT when, you know, you do well,"
+   ],
+   [
+    1725,
+    "it like gives you harder questions."
+   ],
+   [
+    1726.9,
+    "- Like adaptive."
+   ],
+   [
+    1727.7,
+    "- Yeah, yeah, yeah, it can be really adaptive."
+   ],
+   [
+    1730,
+    "talked about"
+   ],
+   [
+    1730.7,
+    "communication earlier, I think being able to structure and defend an argument,"
+   ],
+   [
+    1734.8,
+    "like that's"
+   ],
+   [
+    1735.3,
+    "something decision makers are still going to need to be able to do."
+   ],
+   [
+    1737.6,
+    "At the end of the day, I think there's a lot of questions on."
+   ],
+   [
+    1739.5,
+    "questions on when AI is making more decisions"
+   ],
+   [
+    1741.5,
+    "and doing more things, like who's ultimately held responsible?"
+   ],
+   [
+    1744,
+    "I think there will be cases where we remove responsibility from any individual human,"
+   ],
+   [
+    1750.9,
+    "but I think in most cases, someone still wants someone"
+   ],
+   [
+    1753.8,
+    "to like hold responsible."
+   ],
+   [
+    1756.1,
+    "done a little bit of work with the Alpha School."
+   ],
+   [
+    1758.1,
+    "Would love to give a quick background"
+   ],
+   [
+    1760.7,
+    "and your point of view on if we were raising kids right now,"
+   ],
+   [
+    1768,
+    "like how do you think about education?"
+   ],
+   [
+    1770.1,
+    "- Yeah."
+   ],
+   [
+    1770.9,
+    "So yeah, Alpha School is a super interesting model"
+   ],
+   [
+    1773.7,
+    "for folks who haven't heard of it,"
+   ],
+   [
+    1774.8,
+    "essentially instead of your traditional school day,"
+   ],
+   [
+    1778.3,
+    "you know, going through all your classes"
+   ],
+   [
+    1779.9,
+    "from eight to three or whatever,"
+   ],
+   [
+    1781.3,
+    "they have two hours in the morning."
+   ],
+   [
+    1783.7,
+    "- It's crazy."
+   ],
+   [
+    1784.5,
+    "- Where their kids are, you know, using their device"
+   ],
+   [
+    1786.9,
+    "and it's personalized tutoring, essentially,"
+   ],
+   [
+    1790.7,
+    "fully AI, no teacher-led classes"
+   ],
+   [
+    1793,
+    "- And there's still someone in the room,"
+   ],
+   [
+    1794.3,
+    "like help me envision this."
+   ],
+   [
+    1795.2,
+    "- Yeah, so they don't have like teachers exactly,"
+   ],
+   [
+    1800.2,
+    "but they have folks that they call guides"
+   ],
+   [
+    1802.8,
+    "who some of them are former teachers,"
+   ],
+   [
+    1804.2,
+    "some of them are just former coaches,"
+   ],
+   [
+    1805.4,
+    "and really their job is to connect with"
+   ],
+   [
+    1807.7,
+    "and motivate the kid."
+   ],
+   [
+    1809.1,
+    "So instead of instructing the kid,"
+   ],
+   [
+    1811.1,
+    "their job is to, you know, they go around"
+   ],
+   [
+    1813.2,
+    "and check in with the kids"
+   ],
+   [
+    1814.4,
+    "and if they can obviously have all kinds of metrics"
+   ],
+   [
+    1816.5,
+    "on how kids are performing."
+   ],
+   [
+    1817.4,
+    "So if they see kids not doing as well,"
+   ],
+   [
+    1818.9,
+    "or just in general, they are checking in,"
+   ],
+   [
+    1821,
+    "making sure that they're feeling interested,"
+   ],
+   [
+    1823,
+    "motivated, learning."
+   ],
+   [
+    1823.8,
+    "etc. But they're not delivering algebra lessons."
+   ],
+   [
+    1829.3,
+    "But obviously then there's all kinds of questions of like, okay, but is the goal of schooling,"
+   ],
+   [
+    1834.5,
+    "teaching information or is it their social components?"
+   ],
+   [
+    1838.5,
+    "But they do that, right?"
+   ],
+   [
+    1839.8,
+    "Exactly."
+   ],
+   [
+    1840.8,
+    "So that's what they do the rest of the day at Alpha School after the two hours of instruction"
+   ],
+   [
+    1844.7,
+    "through the device is team-based exercises and learning objectives."
+   ],
+   [
+    1850.8,
+    "So it is all experiential learning"
+   ],
+   [
+    1853.3,
+    "just say, I think there's definitely been a lot of opinions"
+   ],
+   [
+    1858.3,
+    "on both sides of how effective this Alpha School model will be."
+   ],
+   [
+    1860.7,
+    "Their results that they put out are really, really impressive."
+   ],
+   [
+    1864.1,
+    "Like their kids are testing the top 1%."
+   ],
+   [
+    1866.4,
+    "They're like median SAT score is nearly perfect."
+   ],
+   [
+    1870.4,
+    "And then there's obviously questions about is there selection bias?"
+   ],
+   [
+    1873.2,
+    "Because right now their schools are very expensive for the most part."
+   ],
+   [
+    1875.8,
+    "They do have a couple programs like in Texas where there's an opportunity for families"
+   ],
+   [
+    1881.8,
+    "to get essentially apply funding instead of sending their kid to public school."
+   ],
+   [
+    1886.4,
+    "They can apply some of that to getting discount off the tuition of this."
+   ],
+   [
+    1891.2,
+    "But like a lot of these campuses cost $50,000 a year."
+   ],
+   [
+    1893.9,
+    "Oh my gosh."
+   ],
+   [
+    1894.9,
+    "So it's very, very not accessible for most folks."
+   ],
+   [
+    1898.2,
+    "And so there's a lot of questions of like, okay, are your kids just performing well?"
+   ],
+   [
+    1900.9,
+    "Because they're the super elite privileged kids that already have access to all the other"
+   ],
+   [
+    1903.7,
+    "resources and supports and super bought in parents and all that."
+   ],
+   [
+    1907.3,
+    "I mean they have to."
+   ],
+   [
+    1908.3,
+    "Like that has"
+   ],
+   [
+    1909.2,
+    "The other thing that's tough is thinking about what kind of kid can actually sit in front"
+   ],
+   [
+    1913.3,
+    "of a laptop for two hours and meaningfully drive their own learning in a way."
+   ],
+   [
+    1920.7,
+    "I think it requires a kid that's pretty self-motivated."
+   ],
+   [
+    1925.1,
+    "And that's obviously not the case for every kid."
+   ],
+   [
+    1927.1,
+    "And so I think that that model works really well for some kids, but not all kids would"
+   ],
+   [
+    1930.9,
+    "be my guess."
+   ],
+   [
+    1931.9,
+    "I think that model would work a lot better, I was going to say, for you than me."
+   ],
+   [
+    1938.1,
+    "More so because when I was young, I think my twin, Hannah, she could lock into studying."
+   ],
+   [
+    1946.5,
+    "For me, it was really hard to just totally lock in."
+   ],
+   [
+    1949.7,
+    "I think some of that was because I really struggled with reading with dyslexia."
+   ],
+   [
+    1953.3,
+    "So it was so much more challenging to stay interested when you're focused on the words"
+   ],
+   [
+    1959,
+    "being in order."
+   ],
+   [
+    1960.6,
+    "And I actually think it's something like this."
+   ],
+   [
+    1963.1,
+    "I was diagnosed late, sometime around middle school."
+   ],
+   [
+    1968.5,
+    "I think it would be shocking if this couldn't identify really early on."
+   ],
+   [
+    1973,
+    "And now reframe."
+   ],
+   [
+    1974,
+    "Now I love school and I love doing this stuff because I can do it in podcast form."
+   ],
+   [
+    1978.9,
+    "I can do it in a way that resonates for me."
+   ],
+   [
+    1981.4,
+    "Whoa, I don't know."
+   ],
+   [
+    1983.2,
+    "Yeah, I mean, yeah, to your point, there's so much more rich data tracking and a much"
+   ],
+   [
+    1987.2,
+    "better idea to diagnose."
+   ],
+   [
+    1988.4,
+    "How does a kid perform across all these different areas?"
+   ],
+   [
+    1990.3,
+    "Are there certain concerns or just learning differences that we should take advantage"
+   ],
+   [
+    1994.2,
+    "of teaching them more in this way?"
+   ],
+   [
+    1995.9,
+    "I think there's so much you can do with all that information."
+   ],
+   [
+    1999.7,
+    "I think to actually answer your question, to me, I feel like it's important that our kids"
+   ],
+   [
+    2005.7,
+    "are surrounded by a lot of different types of peers."
+   ],
+   [
+    2008.3,
+    "And I worry that right now, the Alpha School demographic is pretty limited."
+   ],
+   [
+    2012.6,
+    "So that would be the biggest holdup for me."
+   ],
+   [
+    2014,
+    "I do think that the premise of individualized learning separated out from the group experiential"
+   ],
+   [
+    2021.4,
+    "learning and all the amazing types of projects and initiatives that they're doing through"
+   ],
+   [
+    2025.4,
+    "that."
+   ],
+   [
+    2026.1,
+    "I like the premise."
+   ],
+   [
+    2027.1,
+    "Right now, I wouldn't send my kid there."
+   ],
+   [
+    2028.7,
+    "But if we imagine in 10 years that this has become a lot more affordable and you have"
+   ],
+   [
+    2035.3,
+    "room that actually looks like the community instead of a small subset of that."
+   ],
+   [
+    2039.9,
+    "I think it's really interesting."
+   ],
+   [
+    2041.5,
+    "And I'm not like a hundred percent sold on this exact version of it, but I do"
+   ],
+   [
+    2046.7,
+    "And I think it's really important and awesome that there are people fundamentally rethinking"
+   ],
+   [
+    2050.2,
+    "what the school day looks like."
+   ],
+   [
+    2051.2,
+    "I think it's just a matter of time to figure out what actually works and how do we make"
+   ],
+   [
+    2054.2,
+    "it accessible to more kids."
+   ],
+   [
+    2055.6,
+    "But I'm hopeful that by the time we're thinking about where to send our kids, there are more"
+   ],
+   [
+    2058.9,
+    "options and a better balance between the two."
+   ],
+   [
+    2062.1,
+    "I love that."
+   ],
+   [
+    2063.1,
+    "I was thinking when you were saying that, if it was right now, I'd love to send our"
+   ],
+   [
+    2068.3,
+    "kid to public school."
+   ],
+   [
+    2069.9,
+    "I loved it."
+   ],
+   [
+    2071.4,
+    "But maybe trying to do something like an hour or two after school where they have this personalized"
+   ],
+   [
+    2076.8,
+    "learning or on the weekend, I don't know, in the summer where it could complement."
+   ],
+   [
+    2082.3,
+    "And I think that Alpha School has talked about they're trying to license out their software"
+   ],
+   [
+    2086.5,
+    "system and that other schools can use it more in that type of way."
+   ],
+   [
+    2090.3,
+    "So I think that will be super interesting to"
+   ],
+   [
+    2093.4,
+    "I love it"
+   ],
+   [
+    2093.9,
+    "I love it."
+   ],
+   [
+    2094.9,
+    "Rapid fire."
+   ],
+   [
+    2095.9,
+    "Oh gosh."
+   ],
+   [
+    2096.9,
+    "A final question."
+   ],
+   [
+    2097.9,
+    "I'm about to rip fire."
+   ],
+   [
+    2098.9,
+    "No, pull up the chat."
+   ],
+   [
+    2099.9,
+    "I want the last three most embarrassing chats."
+   ],
+   [
+    2106.3,
+    "- Never mind."
+   ],
+   [
+    2109.8,
+    "I actually don't use, I mostly use my terminal now."
+   ],
+   [
+    2114.6,
+    "- Oh, that's a bummer, so we can't."
+   ],
+   [
+    2117.5,
+    "- Oh, I actually was having it remind me of,"
+   ],
+   [
+    2119.9,
+    "I had a really interesting conversation"
+   ],
+   [
+    2121,
+    "with a professor in Egypt actually,"
+   ],
+   [
+    2123.4,
+    "who is teaching kind of basic AI literacy"
+   ],
+   [
+    2127.1,
+    "to a lot of her students and asking how she helps them"
+   ],
+   [
+    2131,
+    "think about when to use AI versus not."
+   ],
+   [
+    2133.3,
+    "And she gave this really interesting analogy"
+   ],
+   [
+    2134.7,
+    "that I had asked it to pull back up for me around,"
+   ],
+   [
+    2138.2,
+    "when you go to make a cake,"
+   ],
+   [
+    2140.3,
+    "how do you decide when you're gonna make it from scratch"
+   ],
+   [
+    2142.3,
+    "versus use a kit or a set, I guess, what is it called?"
+   ],
+   [
+    2145.5,
+    "- Yeah, a baking kit."
+   ],
+   [
+    2146.7,
+    "- Or like a starter, whatever."
+   ],
+   [
+    2149,
+    "- A box, a cake box."
+   ],
+   [
+    2151.7,
+    "- Cake mix, cake mix."
+   ],
+   [
+    2154.6,
+    "And she was saying, it really depends,"
+   ],
+   [
+    2156.3,
+    "someone, what we were saying,"
+   ],
+   [
+    2157.1,
+    "what are you trying to get out of it?"
+   ],
+   [
+    2158.6,
+    "If it really just matters,"
+   ],
+   [
+    2161.3,
+    "if you just wanna decorate it nicely for your friend"
+   ],
+   [
+    2163.4,
+    "and that's what you care about, then use the mix."
+   ],
+   [
+    2166.4,
+    "- Totally."
+   ],
+   [
+    2167.2,
+    "- And focus on the decoration and those touches on top."
+   ],
+   [
+    2171.9,
+    "Or if it's really, you wanna go out of your way"
+   ],
+   [
+    2174.7,
+    "to customize it and test out something new"
+   ],
+   [
+    2176.9,
+    "and learn what, see what works"
+   ],
+   [
+    2178.5,
+    "or like build your ability to fully be a baker,"
+   ],
+   [
+    2182.1,
+    "then you wanna do it from scratch."
+   ],
+   [
+    2183.7,
+    "She was saying, so thinking through that use case,"
+   ],
+   [
+    2186.2,
+    "she was like, what I don't wanna see"
+   ],
+   [
+    2188.1,
+    "and when I tell my students to avoid is like,"
+   ],
+   [
+    2190,
+    "instead of doing the cake, like just giving me a Twinkie,"
+   ],
+   [
+    2192.1,
+    "like I don't want that Twinkie, like I don't want that."
+   ],
+   [
+    2195.1,
+    "Like you, like not being thoughtful"
+   ],
+   [
+    2199.5,
+    "about what the outcome you want is"
+   ],
+   [
+    2201.5,
+    "and just kind of like fully outsourcing it to AI"
+   ],
+   [
+    2204.5,
+    "in the cheapest way that requires"
+   ],
+   [
+    2206.7,
+    "the least amount of your thinking possible."
+   ],
+   [
+    2208.1,
+    "Like that's gonna really rarely lead to something"
+   ],
+   [
+    2210,
+    "that anybody wants to engage with."
+   ],
+   [
+    2211.9,
+    "- Oh, I love that analogy."
+   ],
+   [
+    2213.1,
+    "- So yeah, I thought that was a helpful analogy."
+   ],
+   [
+    2214.5,
+    "- Less like drama and tea."
+   ],
+   [
+    2216.9,
+    "- Yeah, sorry, that was my most recent chat."
+   ],
+   [
+    2218.4,
+    "- But honestly, loved it, absolutely loved it."
+   ],
+   [
+    2221.3,
+    "- What's your favorite cake flavor?"
+   ],
+   [
+    2223.3,
+    "- My favorite cake is, what is it?"
+   ],
+   [
+    2226.3,
+    "It's like the one that my mom always used to make"
+   ],
+   [
+    2228.4,
+    "for my birthday, it's like a chocolate pound cake."
+   ],
+   [
+    2230.4,
+    "- Yeah, and that you not only use a cake mix,"
+   ],
+   [
+    2234.5,
+    "but you also use Jell-O and you put it together"
+   ],
+   [
+    2236.7,
+    "and pop it in the oven, it's very easy."
+   ],
+   [
+    2238.3,
+    "- Oh yeah, it's like pudding mix or Jell-O mix."
+   ],
+   [
+    2239.5,
+    "- Yeah, maybe that's the takeaway."
+   ],
+   [
+    2241.4,
+    "Never actually do all the thinking,"
+   ],
+   [
+    2242.7,
+    "just do really small part of it and people will love it."
+   ],
+   [
+    2246,
+    "(both laughing)"
+   ],
+   [
+    2247.9,
+    "All right, that's all"
+   ],
+   [
+    2249.6,
+    "If you made it this far,"
+   ],
+   [
+    2250.9,
+    "please let us know what you liked, what you didn't."
+   ],
+   [
+    2252.7,
+    "We're trying to track better what lands, what doesn't,"
+   ],
+   [
+    2255.3,
+    "any feedback, so we'll."
+   ],
+   [
+    2257.6,
+    "respond, answer, and honestly get really fired up about any emails, comments, any of that"
+   ],
+   [
+    2262.7,
+    "stuff."
+   ],
+   [
+    2263.7,
+    "But we will see you on the flip."
+   ],
+   [
+    2267.1,
+    "Got you."
+   ]
+  ]
+ }
+}

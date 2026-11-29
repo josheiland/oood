@@ -10,6 +10,7 @@
 //   - shows `siteTitles` in place of YouTube's title on the no-JS cards (config.js keeps YouTube's)
 //   - rewrites the list between the episodes:start / episodes:end markers in website/config.js
 //     and the no-JS cards between the same markers in website/index.html
+//   - keeps each episode's `page` (its page on the site, set by scripts/build-episode-pages.js)
 //
 // Run by .github/workflows/sync-site-episodes.yml. Locally: node scripts/sync-site-episodes.js
 // Add --dry-run to print the result without writing. Exits 0 with no changes when YouTube can't be
@@ -30,7 +31,7 @@ const FEEDS = [
 ];
 const UA = 'Mozilla/5.0 (compatible; oood-site-sync/1.0; +https://outofourdepth.com)';
 const DRY_RUN = process.argv.includes('--dry-run');
-const FIELD_ORDER = ['id', 'number', 'title', 'blurb', 'published', 'url', 'thumbnail'];
+const FIELD_ORDER = ['id', 'number', 'title', 'blurb', 'published', 'url', 'page', 'thumbnail'];
 
 function fail(message) {
   console.error(`sync-site-episodes: ${message}`);
@@ -108,14 +109,17 @@ function esc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
+// A card opens the episode's own page on the site when it has one (`page`, written by
+// scripts/build-episode-pages.js), and YouTube in a new tab when it doesn't yet.
 function htmlBlock(episodes, siteTitles = {}) {
   const wave = '<span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>';
   return episodes
     .map((ep, i) => {
       const latest = i === 0;
       const meta = latest ? `${wave}New episode ${ep.number}` : `Episode ${ep.number}`;
+      const link = ep.page ? `href="${esc(ep.page)}"` : `href="${esc(ep.url)}" target="_blank" rel="noopener"`;
       return [
-        `        <a class="ep${latest ? ' ep--latest' : ''}" href="${esc(ep.url)}" target="_blank" rel="noopener">`,
+        `        <a class="ep${latest ? ' ep--latest' : ''}" ${link}>`,
         `          <span class="ep__thumb"><img src="${esc(ep.thumbnail)}" alt="" width="1280" height="720"${latest ? '' : ' loading="lazy"'}></span>`,
         `          <span class="ep__meta label">${meta}</span>`,
         `          <h3 class="ep__title">${esc(siteTitles[ep.id] || ep.title)}</h3>`,
@@ -220,4 +224,6 @@ async function main() {
   if (htmlChanged) fs.writeFileSync(HTML, nextHtml);
 }
 
-main().catch((err) => fail(err.stack || String(err)));
+if (require.main === module) main().catch((err) => fail(err.stack || String(err)));
+
+module.exports = { readConfig, configBlock, htmlBlock, replaceBetween, esc, lit };

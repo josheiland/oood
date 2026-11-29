@@ -1,0 +1,888 @@
+{
+ "id": "y0NH_zvAdEo",
+ "title": "We Can’t Keep Up with AI Either (So We Started a Podcast!)",
+ "lengthSeconds": 681,
+ "description": "We got married a few weeks ago, started our second year of business school at Stanford, and apparently thought now was a great time to start a podcast. About AI. A thing we’re very much still figuring out ourselves.\n\nThis first one is mostly us: who we are, why we’re doing this, and why we think everyone should be learning AI (yes, even the haters). We also talk about running a youth sports nonprofit together, the 15-ish puppies we’ve fostered, and the time Josh had AI make family holiday photos of our future kids on our honeymoon.\n\nWhat should we try next? Drop it in the comments or email hi@outofourdepth.com. We read everything (…there’s not much yet).\n\nChapters\n00:00 Why we’re here\n01:14 Why learn AI together\n02:08 Making it fun and accessible\n03:45 Meet Josh and Mary\n05:01 Run Your City\n06:00 What to expect\n06:48 Curious and skeptical\n08:05 Fun facts\n08:47 The honeymoon AI photo experiment\n10:28 Closing invitation\n\nOut of Our Depth: https://outofourdepth.com\nRun Your City: https://www.runyourcity.org\nAI@GSB: https://www.gsb.stanford.edu/experience/learning/applied-ai\n\nResearch note: when we say women are \"20% behind,\" that's the relative gap in generative AI use from a 2025 analysis of 18 studies: https://www.hbs.edu/ris/Publication%20Files/25023_52957d6c-0378-4796-99fa-aab684b3b2f8.pdf\n\n#AI #LearnAI #AIForBeginners #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/we-cant-keep-up-with-ai-either-so-we-started-a-podcast/id6819080935?i=1000793140137",
+ "spotify": null,
+ "transcript": {
+  "source": "01_EPISODES/E000-why-were-here/captions.srt",
+  "sha256": "8662f5896d01737f9e1144c737d3be99fbdd42c2ed459f7740f1601f84385769",
+  "version": "v11, the published cut (E000 README: captions.srt is the sidecar for the published cut)",
+  "cues": [
+   [
+    0,
+    "Chat was too generous with us."
+   ],
+   [
+    2.8,
+    "'Cause those kids were way better looking"
+   ],
+   [
+    4.8,
+    "than our kids are gonna be."
+   ],
+   [
+    10.7,
+    "And we're live."
+   ],
+   [
+    12.5,
+    "We're doing it."
+   ],
+   [
+    15.1,
+    "Scary."
+   ],
+   [
+    18,
+    "What is up, everyone?"
+   ],
+   [
+    20.5,
+    "We are doing a very quick intro video because we really don't want"
+   ],
+   [
+    23.9,
+    "this to be the start of every video."
+   ],
+   [
+    26.6,
+    "But what we do want to start is a podcast called Out"
+   ],
+   [
+    30.8,
+    "of Our Depth. Because we are out of our depth in a lot of different"
+   ],
+   [
+    34.8,
+    "areas at the moment."
+   ],
+   [
+    36.4,
+    "Literally everything. Pretty much all of them."
+   ],
+   [
+    38.4,
+    "We just got married a couple weeks back."
+   ],
+   [
+    40.4,
+    "We started back up at school at Stanford Business School, where"
+   ],
+   [
+    44.4,
+    "we're now in our second year of two year program."
+   ],
+   [
+    47.4,
+    "And we're running a nonprofit together on top of it all and just"
+   ],
+   [
+    50.6,
+    "trying to figure out in the meantime how to keep up with AI,"
+   ],
+   [
+    53.7,
+    "artificial intelligence."
+   ],
+   [
+    55.8,
+    "So we help to lead programming at the business school to"
+   ],
+   [
+    59.9,
+    "help raise the floor and educate students across the cohort."
+   ],
+   [
+    63.4,
+    "But even still, we find ourselves struggling to keep up with all the"
+   ],
+   [
+    67.2,
+    "developments. And so this podcast, I think, is hopefully going to be"
+   ],
+   [
+    70,
+    "a forcing function for us to-- It's selfish."
+   ],
+   [
+    72.2,
+    "Everything's selfish. But yeah, that's what this podcast"
+   ],
+   [
+    76.3,
+    "is. And we believe that"
+   ],
+   [
+    80,
+    "you've got to learn AI."
+   ],
+   [
+    84.3,
+    "Why do we believe that? Because for a"
+   ],
+   [
+    88.7,
+    "job, for personal, it's such an efficient driver, but"
+   ],
+   [
+    92.6,
+    "also career driver."
+   ],
+   [
+    95.4,
+    "And I think that AI won't replace"
+   ],
+   [
+    99.2,
+    "jobs, but I think it will vastly change them and"
+   ],
+   [
+    103.5,
+    "change the task. And we've got to change with them."
+   ],
+   [
+    105.8,
+    "And I think I'm really passionate about making sure that women"
+   ],
+   [
+    109.4,
+    "adopt. And we're not 20% behind of men in"
+   ],
+   [
+    113.3,
+    "truly adopting."
+   ],
+   [
+    115,
+    "I feel the same thing about nonprofits."
+   ],
+   [
+    117.3,
+    "I think there's a little bit more adoption in nonprofits, but the"
+   ],
+   [
+    120.6,
+    "effective adoption in really using these tools to what they're"
+   ],
+   [
+    124.6,
+    "actually capable of doing is so much lower."
+   ],
+   [
+    127.5,
+    "And then back to what you were saying, I want to make it"
+   ],
+   [
+    131.5,
+    "fun. AI is so bland sometimes."
+   ],
+   [
+    134,
+    "And it's just like, we have a conversation."
+   ],
+   [
+    136.3,
+    "It's like, yada, yada, yada."
+   ],
+   [
+    138.1,
+    "Learn AI or watch certain things."
+   ],
+   [
+    140.9,
+    "And for me, I love following people like Claire Vo,"
+   ],
+   [
+    145.1,
+    "but I haven't found a way to really stay up to date and"
+   ],
+   [
+    149.2,
+    "make it fun. I want the T."
+   ],
+   [
+    151.8,
+    "What's the beef between Elon and Musk or whoever?"
+   ],
+   [
+    155.2,
+    "Well, first, last."
+   ],
+   [
+    157,
+    "We're clearly learning."
+   ],
+   [
+    159.2,
+    "Sam, Elon, I just want it"
+   ],
+   [
+    163.5,
+    "to be fun. I want everyone to learn."
+   ],
+   [
+    165.6,
+    "I want especially the people who, when you say raise the floor, the"
+   ],
+   [
+    168.5,
+    "people who right now are being left behind."
+   ],
+   [
+    172,
+    "I think that's silly."
+   ],
+   [
+    174.5,
+    "Yeah, totally. And I feel like we're in this bubble out in the bay"
+   ],
+   [
+    178,
+    "at Stanford where we're surrounded by so many people thinking about"
+   ],
+   [
+    181.2,
+    "this, literally doing the work."
+   ],
+   [
+    183,
+    "And still it feels like just impossible to keep up because"
+   ],
+   [
+    185.7,
+    "everything's moving so fast. But there is a lot of noise, I think"
+   ],
+   [
+    189.4,
+    "mixed in with like what really matters."
+   ],
+   [
+    191.5,
+    "And so I think we want to use this as an opportunity to just kind of"
+   ],
+   [
+    194.4,
+    "like work together in real time to understand like what's actually"
+   ],
+   [
+    197.7,
+    "worth investing in, which tools should we really be experimenting"
+   ],
+   [
+    200.4,
+    "with versus like, what should we kind of be tuning out and just"
+   ],
+   [
+    203.2,
+    "helping make it feel more manageable, more exciting, more"
+   ],
+   [
+    206.5,
+    "accessible. Yeah, I love it."
+   ],
+   [
+    208.9,
+    "I feel like there's not much else we want to say in the intro other"
+   ],
+   [
+    212.9,
+    "than that. Maybe we should touch like non-profit"
+   ],
+   [
+    217.1,
+    "stuff. Yeah, we can give like just a little bit of basic background,"
+   ],
+   [
+    220.2,
+    "maybe on like Run Your City, some of the like high level learnings"
+   ],
+   [
+    224.6,
+    "there. Yeah, like a fun background."
+   ],
+   [
+    227.6,
+    "We have fun facts about us."
+   ],
+   [
+    229.6,
+    "Jay is from Atlanta."
+   ],
+   [
+    231.8,
+    "His name is Josh. I call him Jay."
+   ],
+   [
+    233.6,
+    "If that's confusing, get over it."
+   ],
+   [
+    235.7,
+    "I'm from Chicago."
+   ],
+   [
+    239.5,
+    "We met at University of Virginia undergrad, both studies systems"
+   ],
+   [
+    243.7,
+    "engineering, then worked at Bain Boston for a few years in"
+   ],
+   [
+    248,
+    "consulting, kind of across different industries, Mary mostly in the"
+   ],
+   [
+    250.9,
+    "healthcare space. I bounced around, but really enjoyed the education"
+   ],
+   [
+    254.5,
+    "space. And so now doing a joint degree here at Stanford, we're both"
+   ],
+   [
+    257.8,
+    "in the business school. And I'm also tacking on an education degree,"
+   ],
+   [
+    261.1,
+    "really interested in intersection of AI with education and how it's"
+   ],
+   [
+    265,
+    "going to change the landscape. And then Mary's super interested in"
+   ],
+   [
+    268.3,
+    "AI and healthcare. Yeah, I love healthcare."
+   ],
+   [
+    271,
+    "I think it feels so fundamental to kind of access"
+   ],
+   [
+    275.3,
+    "and came to Stanford to try to build and"
+   ],
+   [
+    279.8,
+    "learn in this crazy changing time."
+   ],
+   [
+    281.6,
+    "And I think we got married a month ago."
+   ],
+   [
+    284.1,
+    "And so we're learning what that looks like as husband and wife,"
+   ],
+   [
+    287.3,
+    "which still feels so crazy to say."
+   ],
+   [
+    289.3,
+    "We're just babies, or at least I certainly am."
+   ],
+   [
+    293.1,
+    "And I'm excited to go on this journey."
+   ],
+   [
+    296.3,
+    "I think it's like something that we've been thinking about for a"
+   ],
+   [
+    299.5,
+    "while in terms of being a forcing function for us to stay up to"
+   ],
+   [
+    302.8,
+    "date, to learn."
+   ],
+   [
+    304.2,
+    "We do trainings for our non-profit."
+   ],
+   [
+    307.2,
+    "So we lead a nonprofit called Run Your City that I started almost"
+   ],
+   [
+    310,
+    "eight years ago. You're repping, good product"
+   ],
+   [
+    314.1,
+    "placement. And all about introducing kids to sports and specifically"
+   ],
+   [
+    318.2,
+    "the ones that are sidelined."
+   ],
+   [
+    319.7,
+    "And as we think about how to upskill ourselves, but also our"
+   ],
+   [
+    323.8,
+    "team, I think this is something that we've kind of gone back and"
+   ],
+   [
+    327.5,
+    "forth. And like, what if we just kind of broaden it beyond the"
+   ],
+   [
+    331.3,
+    "volunteers in Run Your City? So I said to go on this journey, it'll"
+   ],
+   [
+    333.8,
+    "be a lot of experimentation. We're going to try to do two videos a"
+   ],
+   [
+    336.8,
+    "week. That's what we're committing to and see how that"
+   ],
+   [
+    340.7,
+    "works. And I think I always like to, I sort of have an optimist, but"
+   ],
+   [
+    345.1,
+    "I always like to think of the worst possible scenario and the worst"
+   ],
+   [
+    348.5,
+    "possible scenario is this is useful for literally no one."
+   ],
+   [
+    352,
+    "But we learn along the way."
+   ],
+   [
+    353.8,
+    "And I think that's so freaking fun."
+   ],
+   [
+    355.5,
+    "It's already been fun to try to separate what"
+   ],
+   [
+    359.7,
+    "Elon's first and last name is."
+   ],
+   [
+    361.2,
+    "Totally. Yeah. And I think like Mary said, we're going to try for"
+   ],
+   [
+    364.1,
+    "two episodes a week. We want to experiment and make it as useful as"
+   ],
+   [
+    367.3,
+    "possible for folks. So we won't stick to this, but I think to start,"
+   ],
+   [
+    370.5,
+    "we're going to try to do one that's a little bit more focused on"
+   ],
+   [
+    372.9,
+    "general developments, news, things going on in the AI space,"
+   ],
+   [
+    375.9,
+    "breaking it down, figuring out, you know, separating the signal from"
+   ],
+   [
+    378.9,
+    "the noise. And then the second one, more of a deep dive on a"
+   ],
+   [
+    381.7,
+    "particular topic or tool or kind of going a little bit more hands-on"
+   ],
+   [
+    385.5,
+    "maybe. Yeah. So yeah, we'll start with that."
+   ],
+   [
+    388.1,
+    "We'll play around like talking versus like screen sharing and"
+   ],
+   [
+    392.1,
+    "whatnot. Right now, I kind of feel like the podcast, like I'm"
+   ],
+   [
+    395,
+    "envisioning if I was using something like this, like I mess"
+   ],
+   [
+    399.3,
+    "with Call Her Daddy and I, it's the ability to"
+   ],
+   [
+    403.5,
+    "just like put it on in the way to work and stuff."
+   ],
+   [
+    406.9,
+    "Like I want that version of AI, like how freaking fun and silly"
+   ],
+   [
+    410.7,
+    "would that be? And I also want to like"
+   ],
+   [
+    414.4,
+    "rebrand AI as like, I know there are haters"
+   ],
+   [
+    418.7,
+    "that are like so anti AI and so valid."
+   ],
+   [
+    421.1,
+    "That's not who we're trying to reach, but."
+   ],
+   [
+    423.6,
+    "Hey, let's reach them."
+   ],
+   [
+    425.1,
+    "Why not? Like tomato,"
+   ],
+   [
+    429.1,
+    "tomato, you know, I feel like they're definitely super valid"
+   ],
+   [
+    433.5,
+    "critiques of AI, like in multiple dimensions, right?"
+   ],
+   [
+    436.6,
+    "Like the environmental impact, the effect that it has on the"
+   ],
+   [
+    438.8,
+    "workplace and people's jobs."
+   ],
+   [
+    440.5,
+    "But like, I think the reality is for the vast majority of people,"
+   ],
+   [
+    444.5,
+    "like this is going to change your industry."
+   ],
+   [
+    447.1,
+    "Yeah. And also what's possible in your personal life."
+   ],
+   [
+    450.9,
+    "So like, I think you're doing yourself a disservice to not at least"
+   ],
+   [
+    453.7,
+    "learn about it. Right. And even if it's learning about it, so you"
+   ],
+   [
+    457,
+    "can be more educated and effective in critiquing it."
+   ],
+   [
+    459.1,
+    "Like I just think everybody, any responsible citizen of the world"
+   ],
+   [
+    462.9,
+    "right now needs to be trying to learn about AI."
+   ],
+   [
+    465.7,
+    "I agree. I agree. I think, I think where I get most excited though,"
+   ],
+   [
+    468.7,
+    "is just like pocket of people who want to learn."
+   ],
+   [
+    470.8,
+    "Totally. But the thing is just bland."
+   ],
+   [
+    473,
+    "Like I'm over CS and engineering and AI being like so bland, like"
+   ],
+   [
+    476.7,
+    "let's make it cute. Let's make it creative."
+   ],
+   [
+    479.1,
+    "So you're careful. Like that's what, that's what I get fired up by."
+   ],
+   [
+    482.8,
+    "Cause then he just like, it's a doozy."
+   ],
+   [
+    485,
+    "I'm going to listen to call her daddy instead."
+   ],
+   [
+    487.4,
+    "Yeah. You know, um, any"
+   ],
+   [
+    490.8,
+    "other fun"
+   ],
+   [
+    493.1,
+    "facts."
+   ],
+   [
+    495.3,
+    "Fun facts."
+   ],
+   [
+    497.5,
+    "I inhale caffeine. Josh doesn't touch it."
+   ],
+   [
+    499.8,
+    "Dang, we're not that fun."
+   ],
+   [
+    503.6,
+    "We're not that fun."
+   ],
+   [
+    505.1,
+    "We're kind of fun."
+   ],
+   [
+    506.5,
+    "We're a lot of fun. We fostered probably like 15 puppies at this"
+   ],
+   [
+    510.7,
+    "point. Yeah. We certainly won't be doing that in the near term."
+   ],
+   [
+    514.1,
+    "This background takes enough work to make it look nice."
+   ],
+   [
+    517,
+    "Just us both living here."
+   ],
+   [
+    518.7,
+    "It's usually not that clean."
+   ],
+   [
+    521,
+    "Um, I've been dating for six years before I got married."
+   ],
+   [
+    524.9,
+    "Six now. And took me two years to convince her."
+   ],
+   [
+    528.5,
+    "Recently on our honeymoon, Josh,"
+   ],
+   [
+    532,
+    "um, used chat for a very interesting youth case"
+   ],
+   [
+    536.3,
+    "where he, after maybe one or two happy hours,"
+   ],
+   [
+    540.1,
+    "uploaded two photos of us and we want"
+   ],
+   [
+    544.7,
+    "in a world that is maybe true, maybe not."
+   ],
+   [
+    549.2,
+    "I think I don't want to be held to this, but we, we want four kids."
+   ],
+   [
+    551.4,
+    "I'd leave two girls, two boys, but like who's counting?"
+   ],
+   [
+    554.3,
+    "And he had chat every year, right?"
+   ],
+   [
+    557.4,
+    "Like Thanksgiving photos for us."
+   ],
+   [
+    560.4,
+    "Um, so we saw kind of the future of, uh, kids that will be"
+   ],
+   [
+    564.4,
+    "far, far cuter than from the first kid being born"
+   ],
+   [
+    568.7,
+    "through like us being yeah, uh, elderly, like, you know,"
+   ],
+   [
+    573.1,
+    "family photos."
+   ],
+   [
+    574.5,
+    "It was insane. Like Thanksgiving Christmas cards."
+   ],
+   [
+    578,
+    "Yeah. And we all had to be in groutfits because I'm like over"
+   ],
+   [
+    581.2,
+    "the plaid and fall leaves moment, like it"
+   ],
+   [
+    585.5,
+    "was pretty wild to see."
+   ],
+   [
+    588.7,
+    "It was kind of crazy to see. I kind of loved it."
+   ],
+   [
+    590.6,
+    "I kind of hated it. I don't really know."
+   ],
+   [
+    592.5,
+    "The issue though, is that chat was too generous with us because"
+   ],
+   [
+    596.5,
+    "those kids were like way better looking than our kids are going to"
+   ],
+   [
+    598.7,
+    "be. We were both ugly babies, like Instagram versus reality, like it's your"
+   ],
+   [
+    602.3,
+    "inverse reality. Like that's the yeah."
+   ],
+   [
+    604.9,
+    "Yeah. So now when we actually have kids and we look at it, it's"
+   ],
+   [
+    609.1,
+    "going to be like, Oof. Yeah. Yeah."
+   ],
+   [
+    611.3,
+    "I know. But like you have the like chemicals in your, in your face."
+   ],
+   [
+    615,
+    "So like, like, like in your mind that like rewrap like"
+   ],
+   [
+    619.2,
+    "you. Oh, you mean like we'll still love them even though they're."
+   ],
+   [
+    622,
+    "Yeah. Yeah. Of course. Yeah."
+   ],
+   [
+    623.6,
+    "Unless they're like super ugly. And then we'll love them even more."
+   ],
+   [
+    626.5,
+    "Then we'll ask AI what to do."
+   ],
+   [
+    628.3,
+    "Um, all right. So that's what we can do."
+   ],
+   [
+    631,
+    "Two episodes a week."
+   ],
+   [
+    632.5,
+    "Let us know what would be helpful."
+   ],
+   [
+    634.3,
+    "Yeah. No, please do."
+   ],
+   [
+    635.9,
+    "We have a little website, outofourdepth.com,"
+   ],
+   [
+    639.3,
+    "at hi@outofourdepth.com with any"
+   ],
+   [
+    643.3,
+    "thoughts, reactions and we haven't actually made it."
+   ],
+   [
+    647.5,
+    "But by the time we post it, facts."
+   ],
+   [
+    650.2,
+    "Anyway, I think that's all for now."
+   ],
+   [
+    653.3,
+    "We'll be back soon with just kind of a general overview of the AI"
+   ],
+   [
+    656.8,
+    "landscape and then a little bit of more practical tips on how we get"
+   ],
+   [
+    660.7,
+    "the most use and, uh, make our AI tools most powerful."
+   ],
+   [
+    664.2,
+    "But let's have fun with it. Thanks for your point."
+   ],
+   [
+    666.7,
+    "Yeah. Catch you on the"
+   ],
+   [
+    668.7,
+    "flip."
+   ]
+  ]
+ }
+}

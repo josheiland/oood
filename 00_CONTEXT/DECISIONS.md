@@ -875,3 +875,9 @@ Mary finalized the brand guide and the mascot pair on 25 Nov: Josh in the steel-
 
 Mary picked homepage option A: no mascot on the homepage. The two real photo stickers and their slow float stay. The mascot pair lives on other pages and as the cursor, which still needs her go before it goes live.
 
+
+## 2026-11-29 — Episode pages, structured data, sitemap and llms.txt for search and AI tools (branch only)
+
+After E015's GEO segment, a live check found no robots.txt, sitemap or llms.txt, no structured data, and episode cards that went straight to YouTube; a web search for "Out of Our Depth" podcast AI didn't return the show. Josh approved building fixes on branch `geo-site` (worktree `~/oood-geo-site`) for his review: no push, merge or deploy without him.
+
+Built there: one page per public episode at `/episodes/<number>-<slug>` with summary, chapters and full transcript as plain HTML; homepage cards linking to those pages; `PodcastSeries` and `PodcastEpisode` JSON-LD; `sitemap.xml`, `robots.txt` (no crawler blocked) and a small `llms.txt`; unique titles, descriptions, canonicals and Open Graph tags. Summaries are copied word for word from the published YouTube descriptions; transcripts come from the caption file of the uploaded version named in each episode README. Generator: `scripts/build-episode-pages.js`, inputs in `04_PUBLISHING/site-episode-pages/`. Production is unchanged until Josh merges. Per Josh's brief the pages name the hosts "Josh and Mary Eiland"; the homepage About section still says Mary Blankemeier (see `OPEN_QUESTIONS.md`).

@@ -73,9 +73,14 @@
     list.forEach(function (ep, i) {
       var card = document.createElement('a');
       card.className = 'ep' + (i === 0 ? ' ep--latest' : '');
-      card.href = ep.url;
-      card.target = '_blank';
-      card.rel = 'noopener';
+      // The episode's own page on this site when it has one (config.js `page`), otherwise YouTube.
+      if (ep.page) {
+        card.href = ep.page;
+      } else {
+        card.href = ep.url;
+        card.target = '_blank';
+        card.rel = 'noopener';
+      }
 
       var thumb = document.createElement('span');
       thumb.className = 'ep__thumb';

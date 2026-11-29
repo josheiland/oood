@@ -1,0 +1,2748 @@
+{
+ "id": "NiEnSBPe158",
+ "title": "AI Planned Our Wedding",
+ "lengthSeconds": 2016,
+ "description": "We planned our wedding with AI. Mary gave Josh a trial period... if it got stressful, we would hire a real wedding planner.\n\nIn this episode, we walk through what we actually used it for, from comparing venue packages and building a detailed task tracker to figuring out which linens, hair and makeup felt right. Mary brings the design judgment. Josh gets very into the logistics. Both of us get a little excited about planning another wedding.\n\nWe also share how we built a wedding weekend website with schedules, photo sharing and a few jokes for our guests. Then we talk about using voice memos to organize memories before writing our own vows.\n\nTry this: give AI the details of your next big project, ask what information is missing, and have it turn the plan into tasks with owners and deadlines. Bring examples of what you like when a decision is hard to picture.\n\nWhat's one part of wedding planning you'd want help with? Tell us in the comments or email hi@outofourdepth.com.\n\nChapters\n00:00 Planning our wedding with AI\n02:30 Find the right venue\n03:58 Compare venue packages and costs\n06:09 Questions for the venue tour\n08:01 Build a wedding task tracker\n11:23 Give AI your wedding preferences\n13:35 Keep your planning context up to date\n16:45 Visualize the venue and decor\n20:47 Find hair and makeup that feel like you\n23:53 Build a wedding weekend website\n25:50 Make the weekend easier for guests\n30:11 Connect the website to your guest list\n31:01 Organize memories for your vows\n32:04 Keep wedding planning fun\n\nOut of Our Depth: https://outofourdepth.com\nRun Your City: https://www.runyourcity.org\nAI@GSB: https://www.gsb.stanford.edu/experience/learning/applied-ai\n\nTools we mention\nChatGPT: https://chatgpt.com\nClaude: https://claude.ai\nGemini: https://gemini.google.com\nGranola: https://www.granola.ai\nCanva: https://www.canva.com\nPinterest: https://www.pinterest.com\nZola: https://www.zola.com\n\nRelated episode\nProjects, Connectors & Skills... Take Your AI from Fresh Intern to Full-Time Hire: https://www.youtube.com/watch?v=d-ykZl4WHjo\n\n#AI #Podcast #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/ai-planned-our-wedding/id6819080935?i=1000795827090",
+ "spotify": "https://open.spotify.com/episode/6DOtlzL1eXGOk4Z2SGi1Jt",
+ "transcript": {
+  "source": "01_EPISODES/E006-wedding-planning/captions.srt",
+  "sha256": "800e9014064b7a32619ff78887acf3b3c5758aa57a6ab07e74e6853ac44c8072",
+  "version": "v7, the published final (E006 README: captions are retimed v7 backups)",
+  "cues": [
+   [
+    0,
+    "Mary kindly gave me a trial period."
+   ],
+   [
+    2.8,
+    "She said, like, you know, get the AI cooking."
+   ],
+   [
+    6.6,
+    "Like, if this becomes stressful,"
+   ],
+   [
+    8,
+    "we are going to hire a wedding planner,"
+   ],
+   [
+    9.4,
+    "but let's give it a try."
+   ],
+   [
+    16.9,
+    "What is up? We're back. We're back."
+   ],
+   [
+    20.4,
+    "Triple OD. We haven't said that in a second."
+   ],
+   [
+    22.9,
+    "Don't wear it out. So I'm fired up."
+   ],
+   [
+    25.1,
+    "But I think I might've said I'm fired up in the last episode."
+   ],
+   [
+    27.8,
+    "So let's go with I'm excited."
+   ],
+   [
+    29.6,
+    "Something original. Something original."
+   ],
+   [
+    32.2,
+    "Today, we get to relive our Wedding planning moment."
+   ],
+   [
+    36.4,
+    "And we used AI instead of a wedding planner."
+   ],
+   [
+    40.7,
+    "True. Yeah, we never hired a wedding planner."
+   ],
+   [
+    43.4,
+    "It was kind of... Mainly because..."
+   ],
+   [
+    45.1,
+    "Because I'm too cheap. Because you're too cheap."
+   ],
+   [
+    46.8,
+    "But also, I think you said it from the start."
+   ],
+   [
+    49.3,
+    "We wanted to really enjoy the process."
+   ],
+   [
+    52,
+    "And so you said, hey, let's try it with AI."
+   ],
+   [
+    55.5,
+    "And if it gets stressful at any point, we'll bring in a planner."
+   ],
+   [
+    59.4,
+    "It'll never be too late. And it was so fun."
+   ],
+   [
+    62.9,
+    "We had our stressful moments."
+   ],
+   [
+    64.5,
+    "Yeah, I was gonna say we definitely like it's not like it was never stressful."
+   ],
+   [
+    67,
+    "But overall, I feel like we were able to keep it on the rails enough where it"
+   ],
+   [
+    71.9,
+    "felt more organized than our chaos usually is."
+   ],
+   [
+    74.9,
+    "And I think we like genuinely enjoyed it."
+   ],
+   [
+    76.9,
+    "Like I'm looking back and I think like I kind of miss I kind of miss it."
+   ],
+   [
+    82.1,
+    "And that wouldn't have been the case if I was drafting emails or outlining"
+   ],
+   [
+    86.7,
+    "tasks or manually reviewing budget stuff."
+   ],
+   [
+    89.9,
+    "Yeah, and that's where AI really popped in."
+   ],
+   [
+    92,
+    "[unclear], being our task manager, but also helping us visualize,"
+   ],
+   [
+    96.8,
+    "like, truly, what do yellow napkins versus beige napkins look like?"
+   ],
+   [
+    100.7,
+    "[unclear]? No."
+   ],
+   [
+    102.4,
+    "Like, it missed me with the yellow napkins."
+   ],
+   [
+    103.9,
+    "But the idea of it, like, that was, I think, the hard thing."
+   ],
+   [
+    108.8,
+    "And so we... We want to jump into how we used AI to wedding plan."
+   ],
+   [
+    114.6,
+    "And we've already had a lot of requests from friends of like, you know,"
+   ],
+   [
+    117.2,
+    "getting our templates and all this stuff."
+   ],
+   [
+    119.5,
+    "So we can definitely like package some of that up and yes, you know, include"
+   ],
+   [
+    122.9,
+    "it with this, but in talk through, let's just go through like the timeline."
+   ],
+   [
+    126.4,
+    "Yeah. Back to the very start."
+   ],
+   [
+    128.9,
+    "Also, um, Bride, Groom. I feel like this is the last time."
+   ],
+   [
+    133.5,
+    "Yeah. You can't really read yours, but it has [unclear] groom."
+   ],
+   [
+    135.6,
+    "The last time we get to wear it."
+   ],
+   [
+    136.6,
+    "No, I mean, I think, I think like."
+   ],
+   [
+    138.6,
+    "We'll wear it on our anniversary or at home."
+   ],
+   [
+    140.8,
+    "We can't be going out. Totally."
+   ],
+   [
+    142.7,
+    "Can't be wearing this. Just out for a walk."
+   ],
+   [
+    144.4,
+    "No, no. But maybe."
+   ],
+   [
+    147.2,
+    "Anyways, take us for like help set the scene."
+   ],
+   [
+    150.6,
+    "Yeah, I mean I guess like."
+   ],
+   [
+    152.3,
+    "So we got engaged last July and then pretty quickly."
+   ],
+   [
+    157.3,
+    "July, 2025."
+   ],
+   [
+    159.3,
+    "Yeah, exactly. And then we wanted to pretty quickly start to figure out venue"
+   ],
+   [
+    164.2,
+    "stuff while we were still on the East Coast ish because we were moving from"
+   ],
+   [
+    167.5,
+    "Boston out to the bay. But at that time we were a little bit torn between."
+   ],
+   [
+    173,
+    "That's true. We had to do the wedding."
+   ],
+   [
+    175.3,
+    "Doing it in California and doing it in Virginia."
+   ],
+   [
+    177.1,
+    "And that was going to be like just over a year out"
+   ],
+   [
+    182.4,
+    "from the wedding. And I actually think that's pretty."
+   ],
+   [
+    185.3,
+    "It's not like for a 200 person wedding."
+   ],
+   [
+    187.5,
+    "Yeah, it's true. We didn't have that much time."
+   ],
+   [
+    189.3,
+    "It was like we needed to get cooking."
+   ],
+   [
+    190.6,
+    "Yeah, we kind of needed to find some place."
+   ],
+   [
+    194.4,
+    "Get our act together. Yeah."
+   ],
+   [
+    194.7,
+    "So yeah, I guess the first or one of the earliest times that we used AI was"
+   ],
+   [
+    197.8,
+    "literally just to find different venues for us and give us ideas."
+   ],
+   [
+    202.8,
+    "So I feel like we gave it."
+   ],
+   [
+    203.9,
+    "you know general price range and kind of our high-level vibes and then we"
+   ],
+   [
+    207.8,
+    "asked it to just surface a bunch of options so That then and especially I feel"
+   ],
+   [
+    211.2,
+    "like the big thing especially for you is like you know Look at photos of past"
+   ],
+   [
+    214.1,
+    "ceremonies there to just get a feel for like does this feel like us?"
+   ],
+   [
+    218.3,
+    "And I guess I don't feel."
+   ],
+   [
+    219.2,
+    "And then for you, the big thing was, so then I would look at the photos and"
+   ],
+   [
+    223.1,
+    "feel like California, and I like this, or I don't."
+   ],
+   [
+    225,
+    "And then Virginia, I like this, and I don't."
+   ],
+   [
+    226.5,
+    "It was interesting, because the ones, when going back and forth, the ones I"
+   ],
+   [
+    229.7,
+    "kept going to were like the ones that were styled like California style, but"
+   ],
+   [
+    233.4,
+    "in Virginia and the ones that were styled California style in California."
+   ],
+   [
+    238.4,
+    "But then for you, it's so complicated or it's so like"
+   ],
+   [
+    243.7,
+    "coveted."
+   ],
+   [
+    244.7,
+    "What all the pricing is, what's included, what's not included."
+   ],
+   [
+    247.8,
+    "I know there was one venue that I liked, but you're like, wait, in the"
+   ],
+   [
+    250.6,
+    "details, you actually need a wedding planner."
+   ],
+   [
+    252.6,
+    "And that wasn't our thing."
+   ],
+   [
+    253.5,
+    "But you did that with AI."
+   ],
+   [
+    255.3,
+    "You would take then like What the ones I like."
+   ],
+   [
+    258.4,
+    "And then you would upload all these like 30 page."
+   ],
+   [
+    262.3,
+    "You would basically go and you ask, okay, this venue, can I have your wedding"
+   ],
+   [
+    265.7,
+    "package?"
+   ],
+   [
+    266.6,
+    "And they send you like a 30 page thing and all the details are."
+   ],
+   [
+    269.1,
+    "So confusing. Yeah. Like, can you imagine if you didn't use that?"
+   ],
+   [
+    272.4,
+    "No, there's so much buried in there."
+   ],
+   [
+    273.9,
+    "It would have taken forever to try to read it all and reconcile and get a side"
+   ],
+   [
+    276.8,
+    "by side comparison. So yeah."
+   ],
+   [
+    278,
+    "They want it to be abstract."
+   ],
+   [
+    278.9,
+    "They don't want you to do a side by side comparison."
+   ],
+   [
+    280.8,
+    "Yeah. Yeah. They try to, well, I mean, it's just like there is a lot of"
+   ],
+   [
+    283.1,
+    "complexity."
+   ],
+   [
+    283.8,
+    "So yeah. And they want to sell their story."
+   ],
+   [
+    285.8,
+    "They don't want to sell that it's a bajillion dollars."
+   ],
+   [
+    287.6,
+    "Yeah. It's not like they have like a nice clean rate sheet that makes it super"
+   ],
+   [
+    291.1,
+    "clear what it's going to actually end up costing."
+   ],
+   [
+    292.8,
+    "You can't do like, you know, and like Amazon or REI, you can do like compare"
+   ],
+   [
+    296.5,
+    "these four shoes. You can't do."
+   ],
+   [
+    298.3,
+    "that unless you know New product idea someone please build that."
+   ],
+   [
+    300.9,
+    "Yeah. But yeah, we pretty much had AI help do that for us."
+   ],
+   [
+    303.9,
+    "So because I feel like people also said be careful."
+   ],
+   [
+    306.9,
+    "because the small costs add up."
+   ],
+   [
+    308.3,
+    "And I feel like if we had just looked at the base rate for like renting the"
+   ],
+   [
+    312.4,
+    "venue, that doesn't even scratch the surface, right?"
+   ],
+   [
+    314.4,
+    "There's so many other extra charges and just things to think about."
+   ],
+   [
+    317.5,
+    "So yeah, it was super. super helpful to have a poll in and say, okay, here's"
+   ],
+   [
+    321.4,
+    "the options we like best in California."
+   ],
+   [
+    323,
+    "Here's the ones we like best in Virginia."
+   ],
+   [
+    324.5,
+    "Give us a sense of [unclear]."
+   ],
+   [
+    327.5,
+    "I was, I was giving you stacks."
+   ],
+   [
+    329.8,
+    "of venue options and you were like, yeah, this all looks great."
+   ],
+   [
+    334.2,
+    "I'm going to cook on like what that actually means."
+   ],
+   [
+    336.8,
+    "[unclear]. And you weren't vetoing for design."
+   ],
+   [
+    340.1,
+    "Yeah. Now we definitely had to strike a couple because the cost was a little"
+   ],
+   [
+    343.4,
+    "out of hand. But it was cool too, because we actually were able to, because we"
+   ],
+   [
+    347.7,
+    "could very clearly pick out the differences across them."
+   ],
+   [
+    351.5,
+    "Like we were able to negotiate a little bit with you and say, hey, we really"
+   ],
+   [
+    354.8,
+    "like, you know, at this point we're down to you and a couple others."
+   ],
+   [
+    357.1,
+    "We'd really love to do it with you, but."
+   ],
+   [
+    358.9,
+    "This other venue is offering us a much cheaper rate for X thing."
+   ],
+   [
+    362.5,
+    "Can you be flexible there?"
+   ],
+   [
+    363.6,
+    "Or including a day of planner."
+   ],
+   [
+    366.4,
+    "I forgot about those."
+   ],
+   [
+    369.1,
+    "Okay, so we choose this. venue."
+   ],
+   [
+    371.2,
+    "And then what? And then we went and did a tour of the venue and we"
+   ],
+   [
+    376.5,
+    "had it help us think through like, what are all the questions we should be"
+   ],
+   [
+    380.2,
+    "asking?"
+   ],
+   [
+    380.4,
+    "Because we're both the first sibling in our family to get married."
+   ],
+   [
+    382.9,
+    "It's not like yeah, really we're such newbies Yeah, we like none of"
+   ],
+   [
+    388.3,
+    "our close friends who got married at least until right near our wedding was"
+   ],
+   [
+    391.5,
+    "when they first Oh, yeah, but like at this point a year out."
+   ],
+   [
+    394.2,
+    "We really had idea what to be asking."
+   ],
+   [
+    397,
+    "I help us, you know, go through my research."
+   ],
+   [
+    398.7,
+    "What are all the things we should be asking?"
+   ],
+   [
+    400,
+    "It was so fun in our, both when we were touring the venue."
+   ],
+   [
+    402.7,
+    "And, cause I feel like it's really fun when people ask like, Oh, how much did"
+   ],
+   [
+    408.2,
+    "you guys split? And I definitely did a little bit more, but like, it"
+   ],
+   [
+    413.5,
+    "was like maybe 60, 40. Yeah."
+   ],
+   [
+    416.3,
+    "Like it was, you carried your weight, but it was so fun because when we get,"
+   ],
+   [
+    419.2,
+    "when we do calls like, um, on zoom with the venue or like at the"
+   ],
+   [
+    424.6,
+    "place, I'd be like, okay, like Like, I could ask the questions"
+   ],
+   [
+    430,
+    "that would like bring my childhood dreams to life and you would be like, all"
+   ],
+   [
+    433.9,
+    "right."
+   ],
+   [
+    434.2,
+    "And then if we have one bar, do it."
+   ],
+   [
+    437.1,
+    "And I'm like, how do you know about asking for two bars?"
+   ],
+   [
+    440.1,
+    "But you have, you, I feel like we're so much more into the process, which is"
+   ],
+   [
+    444.7,
+    "so much more fun for me because I think classically, like you haven't been"
+   ],
+   [
+    448.8,
+    "envisioning this day since kindergarten."
+   ],
+   [
+    451.6,
+    "We're like. I don't know."
+   ],
+   [
+    452.9,
+    "And yeah, I do."
+   ],
+   [
+    454.7,
+    "You can fake it to them, but you can't fake it to me."
+   ],
+   [
+    458.9,
+    "But, and I think that's where a lot of guys like, like can be less in the"
+   ],
+   [
+    464.1,
+    "process."
+   ],
+   [
+    464.8,
+    "And that's where almost like the wedding planning planner is like needed to be"
+   ],
+   [
+    468.3,
+    "there."
+   ],
+   [
+    469.2,
+    "And it felt like we were in it so together where I would be like, I can ask my"
+   ],
+   [
+    473.4,
+    "phone questions. And then you would just like freaking [unclear] through all the"
+   ],
+   [
+    477.7,
+    "random."
+   ],
+   [
+    478.3,
+    "Tearing through and I loved it."
+   ],
+   [
+    480.4,
+    "Yeah."
+   ],
+   [
+    481,
+    "Well, Mary was very kind."
+   ],
+   [
+    483,
+    "You have to stop using \"we\" because it's confusing."
+   ],
+   [
+    485.3,
+    "I wanted to ideally not pay for a full- time wedding planner because I felt"
+   ],
+   [
+    490.5,
+    "like, hey, I think by using AI..."
+   ],
+   [
+    493.3,
+    "You're a big DIY guy. Yeah, you know, like do it."
+   ],
+   [
+    495.9,
+    "Then we can save the money, but we can also like actually be involved in all"
+   ],
+   [
+    499.9,
+    "the little decisions and like really make it fit what we are envisioning."
+   ],
+   [
+    503.3,
+    "Right. And so Mary kindly gave me a trial period."
+   ],
+   [
+    507.2,
+    "She said like, you know, get the AI cooking."
+   ],
+   [
+    511.1,
+    "Like if this becomes stressful, we are going to hire a wedding planner, but"
+   ],
+   [
+    514,
+    "let's give it a try. Yeah."
+   ],
+   [
+    515,
+    "So, um, I essentially took, there was a long list of basic kind"
+   ],
+   [
+    520.5,
+    "of generic tasks for wedding prep that."
+   ],
+   [
+    523.1,
+    "our venue provided us with, but there was a lot of other things that weren't"
+   ],
+   [
+    527.3,
+    "on there. That only includes the wedding day."
+   ],
+   [
+    529.7,
+    "So then you have breakfast the day after, you have the welcome party, you have"
+   ],
+   [
+    533.1,
+    "the rehearsal party. Yeah, none of that was So on you, there."
+   ],
+   [
+    536,
+    "I feel like in my mind I was like, I don't know."
+   ],
+   [
+    541.1,
+    "don't know even how, which, like, I don't even know how to start making"
+   ],
+   [
+    545,
+    "progress because there's so many things I could be working on."
+   ],
+   [
+    548.5,
+    "But also there's like, like, where should I do it versus our friends who are"
+   ],
+   [
+    552.4,
+    "like help, like let us help or parents who are like, seriously, tell us what"
+   ],
+   [
+    556,
+    "to do. And I was like, I don't even know."
+   ],
+   [
+    558.4,
+    "And then you popped with a spreadsheet that I can't, you got to share the"
+   ],
+   [
+    563.9,
+    "details because honestly, but talk through it."
+   ],
+   [
+    567.3,
+    "Like, I don't think we need a screen share."
+   ],
+   [
+    569.4,
+    "So pretty much it... It brought me [unclear]."
+   ],
+   [
+    572.9,
+    "I can't even explain. It was like 200 something rows."
+   ],
+   [
+    576.2,
+    "No, but it was 400 rows. Okay."
+   ],
+   [
+    577.8,
+    "It was several hundred rows, very detailed."
+   ],
+   [
+    580.5,
+    "And it was super specific task, kind of, you know, split up by category."
+   ],
+   [
+    584.4,
+    "So ceremony, catering and bar, honeymoon prep, rehearsal dinner,"
+   ],
+   [
+    590.6,
+    "like all the different things in the mix."
+   ],
+   [
+    592.1,
+    "And then it was super specific task."
+   ],
+   [
+    593.8,
+    "I'm a person that is tied to a deadline and then, you know, whatever."
+   ],
+   [
+    597.1,
+    "And in status, like done in progress, not started."
+   ],
+   [
+    600.7,
+    "Yeah. And then priority level."
+   ],
+   [
+    602.8,
+    "It was high, medium, low."
+   ],
+   [
+    605.2,
+    "Ooh. Yeah. I ate that up because then I could look, I had filter by my name."
+   ],
+   [
+    608.8,
+    "Right. I had all the design stuff."
+   ],
+   [
+    610.6,
+    "I didn't have. You can rank it by due dates."
+   ],
+   [
+    611.9,
+    "You can see like, here's what we need to have done when."
+   ],
+   [
+    614.8,
+    "And. I didn't email a single person in our wedding process."
+   ],
+   [
+    620.2,
+    "Well, I definitely sent a lot of emails, but AI didn't help with that."
+   ],
+   [
+    622.7,
+    "No, I mean, you did all of them."
+   ],
+   [
+    624.3,
+    "No, like credit to you. You sent a bajillion."
+   ],
+   [
+    626.5,
+    "You sent like a million. I sent a newsletter to our planning squad, but that"
+   ],
+   [
+    630.6,
+    "was not productive. That was just for fun."
+   ],
+   [
+    633.3,
+    "Yeah. And also like you could then pull from the task tracker, master"
+   ],
+   [
+    637.6,
+    "checklist, whatever we called it."
+   ],
+   [
+    639,
+    "And it could say, okay, here's what we have coming up due this week tied to"
+   ],
+   [
+    642.9,
+    "each person. Reliving it is just so fun."
+   ],
+   [
+    646,
+    "Like I do feel like it was such an unlock and And I think"
+   ],
+   [
+    651.2,
+    "it's such a special time and I think it's like so unknown."
+   ],
+   [
+    655.4,
+    "But I'm really proud of how you like took control of"
+   ],
+   [
+    660.9,
+    "the situation. Like I feel like for me it's like the unknown can sometimes be"
+   ],
+   [
+    664.3,
+    "scary especially in such a big event."
+   ],
+   [
+    666.1,
+    "And you were like, okay, we're just gonna like, like, it's just up to us."
+   ],
+   [
+    671.6,
+    "Like we're gonna make it fun."
+   ],
+   [
+    672.9,
+    "And then if it's not, we're gonna figure out how to make it fun."
+   ],
+   [
+    675.7,
+    "And it really was. Yeah. It was fun."
+   ],
+   [
+    679.1,
+    "It's kind of sad that it's over."
+   ],
+   [
+    680,
+    "We'll have to find a new project."
+   ],
+   [
+    680.9,
+    "I know. Okay, okay, next step."
+   ],
+   [
+    683,
+    "Okay, so you built this..."
+   ],
+   [
+    684.8,
+    "We built out the tracker."
+   ],
+   [
+    685.9,
+    "We used that, I mean, throughout the entire process."
+   ],
+   [
+    688.9,
+    "And the tracker, to be clear, is just like a Google Sheets spreadsheet."
+   ],
+   [
+    691.8,
+    "It's Excel. Yeah. So it's nothing complicated, but having it put together"
+   ],
+   [
+    694.9,
+    "those first 400 rows. And before that, I will say, obviously, we gave it"
+   ],
+   [
+    698.4,
+    "context on we want to do a rehearsal dinner, whatever, two nights before, and"
+   ],
+   [
+    703.3,
+    "the welcome party. [unclear]."
+   ],
+   [
+    704.7,
+    "We want to... What are the small touches that we care about versus what we"
+   ],
+   [
+    708.4,
+    "don't?"
+   ],
+   [
+    709.1,
+    "We were like, we're not going to do gifts forever and that they're going to"
+   ],
+   [
+    712.4,
+    "throw out. Yeah. And again, this is the type of thing where before asking it"
+   ],
+   [
+    715.6,
+    "to build this out, we had it kind of like..."
+   ],
+   [
+    717.4,
+    "Interview us almost of like what other info do you need from us?"
+   ],
+   [
+    720,
+    "What are the things that we're not even thinking about that we need to give"
+   ],
+   [
+    722.7,
+    "you input on like, you know, yeah, are we going to do gifts, gift bags at the"
+   ],
+   [
+    727.1,
+    "hotel?"
+   ],
+   [
+    727.7,
+    "Are we going to do, you know, like we did a breakfast the day after the"
+   ],
+   [
+    730.1,
+    "wedding, which I guess, you know, it's probably not super typical."
+   ],
+   [
+    732.8,
+    "And so we spent a little time going back and forth with it to understand our"
+   ],
+   [
+    735.8,
+    "preferences, what we were imagining."
+   ],
+   [
+    737.1,
+    "Then we had it build out the whole sheet."
+   ],
+   [
+    741.2,
+    "Craziest output, like [unclear]."
+   ],
+   [
+    745.7,
+    "You would be Such a good wedding planner."
+   ],
+   [
+    748.7,
+    "And there's no one that would be more surprising than you."
+   ],
+   [
+    752.7,
+    "More off brand. You hate spending money."
+   ],
+   [
+    755.1,
+    "You're not great at design, which I love because that's like my domain."
+   ],
+   [
+    759.2,
+    "Like all these things. It's insane, but you're actually so good at it because"
+   ],
+   [
+    762.5,
+    "it's the core part of the wedding planner is like asking, keeping"
+   ],
+   [
+    768,
+    "track of tasks like... I think I would need a design partner like you."
+   ],
+   [
+    773.4,
+    "Like I would need a design person to help."
+   ],
+   [
+    775.7,
+    "Bring that. Yeah, of course."
+   ],
+   [
+    777,
+    "Of course. Of course. We can start an agency."
+   ],
+   [
+    779.4,
+    "Yeah. Oh my God. If we plan weddings."
+   ],
+   [
+    782,
+    "Oof."
+   ],
+   [
+    783.4,
+    "That's our next project. I'd love that."
+   ],
+   [
+    785.4,
+    "Okay, sorry. keep [unclear]."
+   ],
+   [
+    786.4,
+    "But yeah, we got to keep moving because there's a lot of..."
+   ],
+   [
+    787.9,
+    "Sorry. I just get so excited."
+   ],
+   [
+    789.4,
+    "I want to sit in the moments and get married again."
+   ],
+   [
+    792.8,
+    "Relive our 12 month journey of prepping with us."
+   ],
+   [
+    797.7,
+    "Yeah. Okay. So yeah, we built up the tracker."
+   ],
+   [
+    799.6,
+    "That was one tool that..."
+   ],
+   [
+    800.8,
+    "Yeah, I was helpful in putting together and also monitoring, maintaining over"
+   ],
+   [
+    804.2,
+    "time."
+   ],
+   [
+    804.7,
+    "Like if something changed, then we could tell it, okay, we're going to go with"
+   ],
+   [
+    808.8,
+    "this size of band. Like, you know, when we were deciding between band and DJ"
+   ],
+   [
+    811.4,
+    "and like update all of the rows accordingly."
+   ],
+   [
+    815.3,
+    "And then in all of our meetings or when we were there at the venue, you were"
+   ],
+   [
+    819.6,
+    "always Granola-ing, which is recording."
+   ],
+   [
+    822,
+    "Yeah. [unclear] consent."
+   ],
+   [
+    823.6,
+    "But that way we could make sure they were things like,"
+   ],
+   [
+    828.4,
+    "we picked out food and they fried."
+   ],
+   [
+    829.9,
+    "They freaking, I almost swore, they freaking forgot what food we picked up."
+   ],
+   [
+    833.8,
+    "Oh yeah, they forgot. When we did our tasting, they forgot which, you know,"
+   ],
+   [
+    837.7,
+    "salads and [unclear] and wines we had chosen."
+   ],
+   [
+    840.2,
+    "So, so also having both this like kind of master checklist and then also"
+   ],
+   [
+    844.9,
+    "recording of when we were talking to people, when we were talking to our"
+   ],
+   [
+    848.3,
+    "parents, when we were talking to each other, then made it."
+   ],
+   [
+    850.9,
+    "So. You could automatically update this."
+   ],
+   [
+    853.5,
+    "AI could automatically update the spreadsheet based off our discussion and it"
+   ],
+   [
+    857.2,
+    "wasn't like every time you have to go back through."
+   ],
+   [
+    859.4,
+    "Yeah, it wasn't a super manual process of like check against the 400 rows that"
+   ],
+   [
+    862.3,
+    "already exist and figure out what needs to be changed."
+   ],
+   [
+    864.5,
+    "It was able to do all that for us, suggesting which rows are no longer"
+   ],
+   [
+    867.6,
+    "relevant, which ones we need to add, et cetera."
+   ],
+   [
+    869.4,
+    "And that's because, tell me if I'm wrong, but we both built projects for our"
+   ],
+   [
+    873.3,
+    "wedding, which is like, um."
+   ],
+   [
+    875.6,
+    "And we built both projects."
+   ],
+   [
+    878,
+    "We connected it to our Google Drive, our Granola, our other tools that we use."
+   ],
+   [
+    884.1,
+    "And then helped us do it."
+   ],
+   [
+    885,
+    "Give like a quick download for people who missed our past episode."
+   ],
+   [
+    888.2,
+    "What's a project? What's a connector?"
+   ],
+   [
+    889.6,
+    "Oh, yeah. And did you use any skills?"
+   ],
+   [
+    891.2,
+    "Yeah. Check out the earlier episode."
+   ],
+   [
+    892.7,
+    "But projects is essentially just a folder where you give it."
+   ],
+   [
+    895.7,
+    "Basic instructions and any relevant files so that it has more information"
+   ],
+   [
+    900.3,
+    "whenever you have a given chat."
+   ],
+   [
+    901.9,
+    "So what type of like it really quickly."
+   ],
+   [
+    904.1,
+    "So here, yeah, it was like, you know, we're going to get married in"
+   ],
+   [
+    906.2,
+    "Charlottesville on September 6, 2026."
+   ],
+   [
+    909,
+    "And we want to do those kind of things we were talking about earlier, you"
+   ],
+   [
+    911.6,
+    "know, two days before welcome party day before bagel breakfast casual,"
+   ],
+   [
+    916.4,
+    "you know, on the lawn at UVA the day after."
+   ],
+   [
+    919.9,
+    "Here's the like general aesthetic."
+   ],
+   [
+    921.8,
+    "We want it to be not too."
+   ],
+   [
+    923.6,
+    "Buttoned up, you know, like pretty casual, our style."
+   ],
+   [
+    925.8,
+    "It's going to be at this venue."
+   ],
+   [
+    927.5,
+    "We wanted it to be like beautiful, but not stiff."
+   ],
+   [
+    931.7,
+    "Yeah. So we give it all those kind of high level preferences and then, yeah,"
+   ],
+   [
+    935.7,
+    "we attached it then to this tracker and had other files keep, you know, the,"
+   ],
+   [
+    940.6,
+    "the brochure, like the document from our venue that gave all the different"
+   ],
+   [
+    945.5,
+    "pricing options and those kinds of things."
+   ],
+   [
+    948.5,
+    "And so gave it some of those core files."
+   ],
+   [
+    949.9,
+    "And then whenever we needed to."
+   ],
+   [
+    951.5,
+    "Ask a question. We could do a chat and it would have all that context already."
+   ],
+   [
+    954.6,
+    "For the connectors, we would have it."
+   ],
+   [
+    956.1,
+    "Like you said, yeah, just integrated with our Google Drive, integrated with"
+   ],
+   [
+    958.8,
+    "our email, integrated with Granola, so it could pull in all that little bit"
+   ],
+   [
+    961.6,
+    "context."
+   ],
+   [
+    962.1,
+    "What were you gonna say? Well, on my project, it's so interesting because our"
+   ],
+   [
+    964.4,
+    "projects definitely represent what we do."
+   ],
+   [
+    965.9,
+    "On my products, I connected it to my Pinterest, where I had like the colors."
+   ],
+   [
+    971.6,
+    "Probably Canva too. Yeah, Canva was in there."
+   ],
+   [
+    974.1,
+    "Like it was a lot more from like a design perspective, and less from what to"
+   ],
+   [
+    977.1,
+    "do."
+   ],
+   [
+    977.4,
+    "It was like help me figure out what our outfits are gonna be, what our color"
+   ],
+   [
+    981.6,
+    "scheme should be. Like it was all about that, which is, it's funny that That"
+   ],
+   [
+    986.2,
+    "even came through."
+   ],
+   [
+    990.9,
+    "[unclear]."
+   ],
+   [
+    991.8,
+    "It even came through in the instructions of my project."
+   ],
+   [
+    995.4,
+    "Of what we actually thought to put in there."
+   ],
+   [
+    996.7,
+    "I didn't connect it to my little drive because there was no reason."
+   ],
+   [
+    999.8,
+    "Yeah. Yeah. So anyways, we had set up the project."
+   ],
+   [
+    1004,
+    "We built out the checklist."
+   ],
+   [
+    1005.3,
+    "Then I think. As we think about going through the steps, one of the pieces was"
+   ],
+   [
+    1008.7,
+    "starting to actually visualize what it's going to look like."
+   ],
+   [
+    1011.5,
+    "Because we were getting all these questions about what, yeah, like you said"
+   ],
+   [
+    1013.3,
+    "earlier, what color napkin do you want?"
+   ],
+   [
+    1014.8,
+    "What color tablecloth? All that."
+   ],
+   [
+    1016.3,
+    "And it was a little bit hard to not be able to see it."
+   ],
+   [
+    1019.6,
+    "It's such because we are doing it from afar."
+   ],
+   [
+    1021.2,
+    "So we're currently in California."
+   ],
+   [
+    1023.3,
+    "We're doing it there. I feel like this is when I wanted to like jump out of"
+   ],
+   [
+    1027.5,
+    "the window. I was so happy because we were we are talking through colors."
+   ],
+   [
+    1031.7,
+    "They also forgot which. Um, Linens we chose."
+   ],
+   [
+    1035.1,
+    "Oh yeah. Cause when we were there for the tasting, they showed a linen and,"
+   ],
+   [
+    1039,
+    "and we were going back and forth and I got to pull it up."
+   ],
+   [
+    1042.1,
+    "Actually we'll drop it in."
+   ],
+   [
+    1044,
+    "No, we won't. No, we won't."
+   ],
+   [
+    1045.7,
+    "Basically I asked chat because there's a lot of photos online of Hazy Mountain"
+   ],
+   [
+    1050.5,
+    "Vineyards."
+   ],
+   [
+    1051.8,
+    "That's where [unclear] got married."
+   ],
+   [
+    1053.5,
+    "No, no, no. I didn't even use a photo online, but I took the photos that we"
+   ],
+   [
+    1056.7,
+    "took when we were doing the walkthrough and it was totally empty."
+   ],
+   [
+    1059.5,
+    "Yeah. Then I looked on their Instagram page when they had Wedding All Done Up."
+   ],
+   [
+    1064.3,
+    "Yeah. And I said, okay, this is it empty."
+   ],
+   [
+    1066,
+    "This is a wedding all done up."
+   ],
+   [
+    1067.9,
+    "We, I then took, oh my God, I'm just remembering all of this."
+   ],
+   [
+    1072,
+    "I then took from our florals, we got like a brochure basically,"
+   ],
+   [
+    1077.6,
+    "or like a sheet that was so not well formatted, but beside the point of like"
+   ],
+   [
+    1082.3,
+    "all the flowers that we're going to do."
+   ],
+   [
+    1083.7,
+    "We're going to do like kind of more minimalist flowers, lilies, like kind of"
+   ],
+   [
+    1087.4,
+    "go with this like light airy."
+   ],
+   [
+    1088.9,
+    "Yeah. Green and white theme."
+   ],
+   [
+    1090.4,
+    "I said these are flowers."
+   ],
+   [
+    1091.3,
+    "So it was going to look a lot different than the wedding on their Instagram."
+   ],
+   [
+    1095.5,
+    "Like help me merge and see what it looks like."
+   ],
+   [
+    1098.4,
+    "It merged and I was shocked."
+   ],
+   [
+    1100.9,
+    "Like it took the tables, the chairs, all that stuff."
+   ],
+   [
+    1105.2,
+    "But then it took out all these crazy flowers that we weren't going to have and"
+   ],
+   [
+    1108,
+    "we're going to do like airy like candles and stuff like that."
+   ],
+   [
+    1111,
+    "And then I was then I could make the winning decision."
+   ],
+   [
+    1113.5,
+    "So then you said show me what it looks like to have this."
+   ],
+   [
+    1115.5,
+    "Tablecloth versus this one."
+   ],
+   [
+    1117.4,
+    "I even put the Canva menus that we did."
+   ],
+   [
+    1120.9,
+    "I even put that in the center."
+   ],
+   [
+    1122.6,
+    "And I said, I took a Pinterest photo of like the double plates in the Canva"
+   ],
+   [
+    1127.9,
+    "menu and I said, OK, show it with beige linens, show it with butter yellow,"
+   ],
+   [
+    1132.8,
+    "Show it with kind of this olive green."
+   ],
+   [
+    1136,
+    "Yeah. And then do the like, tweak the napkins."
+   ],
+   [
+    1138.4,
+    "And it was so fun going through."
+   ],
+   [
+    1140.1,
+    "Like, if I did butter yellow linens, I'd be so mad."
+   ],
+   [
+    1144.4,
+    "I didn't know. I didn't know."
+   ],
+   [
+    1145.9,
+    "Yeah. And I saw it. And the moment I saw it, I didn't have to think twice"
+   ],
+   [
+    1148.4,
+    "about it. Yeah. I feel like for a woman, that's what's like so hard."
+   ],
+   [
+    1151.9,
+    "Isn't like, isn't like a lot of these."
+   ],
+   [
+    1155.8,
+    "Decisions. It's not knowing what's the right decision."
+   ],
+   [
+    1158.2,
+    "And it's just because you can visualize it."
+   ],
+   [
+    1160.2,
+    "Yeah. So once I saw it was so fun."
+   ],
+   [
+    1161.8,
+    "So I'm like this is exactly what it's going to look like."
+   ],
+   [
+    1163.9,
+    "Okay, so super tactically what this looked like when you did it was you just"
+   ],
+   [
+    1167.7,
+    "went into chat or call it whatever you dumped in the photos you mentioned you"
+   ],
+   [
+    1170.9,
+    "said here's a photo of the empty venue."
+   ],
+   [
+    1172.2,
+    "Here's one of it all done up."
+   ],
+   [
+    1174.1,
+    "Here's you know our menu that we've designed on Canva."
+   ],
+   [
+    1177.2,
+    "And we're deciding between these three different whatever four different"
+   ],
+   [
+    1180.4,
+    "colors of tablecloth. Because it's the tablecloth."
+   ],
+   [
+    1183.2,
+    "It's the napkin. Help me see the side by side so I can decide which one I want"
+   ],
+   [
+    1187.3,
+    "and then it would just generate images."
+   ],
+   [
+    1190,
+    "And this is where Claude can't do it."
+   ],
+   [
+    1192.9,
+    "You have to do it on ChatGPT because Gemini."
+   ],
+   [
+    1196.5,
+    "Gemini. Okay my problem with Gemini is you just run out of credits too much."
+   ],
+   [
+    1201,
+    "And I feel you do have to go back and forth a fair amount and that's just"
+   ],
+   [
+    1204.2,
+    "because I don't pay. Pay for Gemini."
+   ],
+   [
+    1207.9,
+    "But I would say it is so worth paying for ChatGPT because it"
+   ],
+   [
+    1212.2,
+    "is so realistic, literally down to the chairs."
+   ],
+   [
+    1216.3,
+    "And for me, I'm pinning all these things on Pinterest that I love."
+   ],
+   [
+    1221,
+    "But we, for instance, weren't going to pay for chairs."
+   ],
+   [
+    1224,
+    "So they had dark brown chairs."
+   ],
+   [
+    1225.2,
+    "And I love something on Pinterest with, you know, light."
+   ],
+   [
+    1228.1,
+    "brown chairs, but like it wasn't going to fit, but I couldn't see that."
+   ],
+   [
+    1231.4,
+    "And I think that's what was like such a relief and made it so fun."
+   ],
+   [
+    1234.5,
+    "It was so easy to visualize exactly what you're talking about."
+   ],
+   [
+    1239.3,
+    "Yeah. I love it. So you use that to inform a lot of the visual aspects that we"
+   ],
+   [
+    1244,
+    "couldn't be there in person to see ourselves."
+   ],
+   [
+    1247,
+    "We also, you used it for your like makeup planning too, right?"
+   ],
+   [
+    1249.4,
+    "Oh my God. Yeah, this was so fun."
+   ],
+   [
+    1251,
+    "So I had photos of me in the wedding"
+   ],
+   [
+    1256.1,
+    "dress."
+   ],
+   [
+    1257.1,
+    "That like weren't great. Like..."
+   ],
+   [
+    1258.8,
+    "And also backing up. We should say that Mary originally, you know, was going"
+   ],
+   [
+    1261.5,
+    "to pay somebody to do her hair and makeup and then tried it and was like, ah,"
+   ],
+   [
+    1264.8,
+    "it doesn't feel like me. I want to see if I can do it myself."
+   ],
+   [
+    1267.6,
+    "And so then it was like, OK, how do you do that?"
+   ],
+   [
+    1269.9,
+    "Right. And I like needed AI for it."
+   ],
+   [
+    1272.1,
+    "And it was so fun because it..."
+   ],
+   [
+    1276,
+    "So I was like, there's a few things."
+   ],
+   [
+    1278.2,
+    "One is doing hair and makeup and two is like the whole moment."
+   ],
+   [
+    1281.5,
+    "So like my dress... It all kind of has to fit together."
+   ],
+   [
+    1285.6,
+    "The dress, the jewelry, the hair and makeup."
+   ],
+   [
+    1287.8,
+    "Like it all needs to work both for the wedding dress and for my second dress."
+   ],
+   [
+    1292.9,
+    "And so I was looking at like what does it look like with my hair down?"
+   ],
+   [
+    1295.6,
+    "What about like a top bun?"
+   ],
+   [
+    1297.1,
+    "What about like what other things?"
+   ],
+   [
+    1299.7,
+    "And how I decided that in all the makeup is I"
+   ],
+   [
+    1305,
+    "uploaded a photo of me and my wedding dress and it wasn't a great photo."
+   ],
+   [
+    1309.3,
+    "And then I on Pinterest found makeup I really liked."
+   ],
+   [
+    1313.6,
+    "Like,"
+   ],
+   [
+    1315.5,
+    "dresses that I really like, but like more like their style."
+   ],
+   [
+    1320.6,
+    "Like, I already chose my dress."
+   ],
+   [
+    1322.3,
+    "Yeah. And I uploaded it. At first I was like, OK, let me see all the options"
+   ],
+   [
+    1326.5,
+    "of makeup, glam, hair, jewelry."
+   ],
+   [
+    1330.9,
+    "And then I started like picking."
+   ],
+   [
+    1332.3,
+    "OK, I actually like like the very simple slick back."
+   ],
+   [
+    1335.6,
+    "Yeah. I like like a very glowy, dewy, dewy."
+   ],
+   [
+    1341.3,
+    "[unclear]. Like natural but full glam."
+   ],
+   [
+    1346.5,
+    "Like, you know what I mean?"
+   ],
+   [
+    1348.6,
+    "Not at all. Not really. And..."
+   ],
+   [
+    1350.1,
+    "I need to visualize also."
+   ],
+   [
+    1351.1,
+    "Like bronze, like a really tan moment."
+   ],
+   [
+    1353.6,
+    "And then I was like, okay, I don't want any jewelry."
+   ],
+   [
+    1356.1,
+    "Yeah. And I could see that all."
+   ],
+   [
+    1358.5,
+    "Like I went through all that in my dress."
+   ],
+   [
+    1360.6,
+    "I could literally see. And I was like, oh, I need I need more tan there."
+   ],
+   [
+    1364.5,
+    "Like I'm going to need a self tan."
+   ],
+   [
+    1366.1,
+    "And even down like the self tanning, I'm like, do I self tan?"
+   ],
+   [
+    1369.3,
+    "Do I go in and do it? And it was like teaching."
+   ],
+   [
+    1372,
+    "I mean, talking to the whole thing."
+   ],
+   [
+    1374,
+    "And I was going back and forth."
+   ],
+   [
+    1376.1,
+    "And it's crazy seeing yourself in a wedding dress with like your hair and your"
+   ],
+   [
+    1380.3,
+    "makeup done exactly how you want."
+   ],
+   [
+    1382.3,
+    "So it gave me so much confidence to do it all."
+   ],
+   [
+    1386,
+    "And then I think also I just got better at doing makeup, which was so fun."
+   ],
+   [
+    1390.9,
+    "I felt like I was in control."
+   ],
+   [
+    1392,
+    "I wasn't going to be surprised by, you know, like what the makeup artist did."
+   ],
+   [
+    1397.9,
+    "And my twin, the actual wedding day, then did my makeup and she knew exactly"
+   ],
+   [
+    1402.7,
+    "what I wanted. I sent her all my photos."
+   ],
+   [
+    1404.8,
+    "She knew I had all the makeup and it was just such an amazing process."
+   ],
+   [
+    1408.8,
+    "So fun. And what I didn't expect."
+   ],
+   [
+    1411.1,
+    "I was like, my hair and makeup girls better be like, yeah, I'm good to like"
+   ],
+   [
+    1414.7,
+    "spend a lot on them because you want to feel good."
+   ],
+   [
+    1417.4,
+    "And yeah, and it was so fun to like be able to do it yourself."
+   ],
+   [
+    1420.5,
+    "And it's sort of like the planner situation where it's like then we saved a"
+   ],
+   [
+    1423,
+    "good bit of money, but also allowed you to customize it so much to exactly"
+   ],
+   [
+    1426.7,
+    "what you wanted. Yeah. And take out some of the uncertainty and a lot of those"
+   ],
+   [
+    1430.3,
+    "just back and forth that you would have had to do with the makeup artist."
+   ],
+   [
+    1433.2,
+    "Yeah. Yeah. Amazing. Maybe the one other big area that we can share that we"
+   ],
+   [
+    1438.7,
+    "use it is to actually build out the web app for the weekend of the wedding."
+   ],
+   [
+    1443.7,
+    "I mean, it was, I definitely needed your design review."
+   ],
+   [
+    1446.5,
+    "I took the first pass, but you took the first pass, but, but there were some"
+   ],
+   [
+    1451.2,
+    "small things for sure. You know, like, oh, we want the mountain silhouette to"
+   ],
+   [
+    1454.5,
+    "be a little different. I was so shocked when you showed me because"
+   ],
+   [
+    1459.2,
+    "the design was so good. Yeah."
+   ],
+   [
+    1462.1,
+    "Do you want a screenshot and talk through how you built it?"
+   ],
+   [
+    1464.4,
+    "Yeah. Maybe I'll pull it up really quick."
+   ],
+   [
+    1466.3,
+    "Let's see here. So this, so we had like on Zola, we made like your classic"
+   ],
+   [
+    1471.3,
+    "wedding website, whatever."
+   ],
+   [
+    1473.1,
+    "And then this is what Josh made for our people the"
+   ],
+   [
+    1477.9,
+    "weekend of the wedding. So this was supposed to be like..."
+   ],
+   [
+    1483,
+    "So you don't miss the buses."
+   ],
+   [
+    1485.2,
+    "You can share photos. You can see the schedule."
+   ],
+   [
+    1487.9,
+    "Like everything basically if I was attending a wedding I would need because"
+   ],
+   [
+    1490.9,
+    "you even made it so that it could be, oh I can't, I can't, I can't ruin the"
+   ],
+   [
+    1495.2,
+    "surprise."
+   ],
+   [
+    1495.6,
+    "You got to talk to it. I just remembered such a good feature."
+   ],
+   [
+    1499.3,
+    "I love it. Yeah, it was really the idea was just give something to everybody"
+   ],
+   [
+    1504.8,
+    "the weekend of so they'd..."
+   ],
+   [
+    1506,
+    "Stay in the loop. Can easily see what's going on."
+   ],
+   [
+    1508.8,
+    "See the other folks that are coming in case they want to reach out about"
+   ],
+   [
+    1511.2,
+    "catching up or that kind of thing."
+   ],
+   [
+    1513.9,
+    "And also share photos. That's something that we had heard from a couple of"
+   ],
+   [
+    1517.3,
+    "folks is, you know, like create a shared album or something like that."
+   ],
+   [
+    1520.6,
+    "But it's hard because."
+   ],
+   [
+    1521.6,
+    "And I always like friggin don't see the shared request for like eight years"
+   ],
+   [
+    1524.1,
+    "later."
+   ],
+   [
+    1524.7,
+    "Yeah. And there were all these online sites that I found that are, you know,"
+   ],
+   [
+    1527.6,
+    "you could pay them, but it's like it shouldn't be that complicated."
+   ],
+   [
+    1530.2,
+    "I really just want a Google Drive folder and I want people to be able to drop"
+   ],
+   [
+    1532.6,
+    "it in there. Yeah. And so that's what we built out or what Claude built out"
+   ],
+   [
+    1536.4,
+    "really."
+   ],
+   [
+    1537.4,
+    "So yeah, it just has like a super basic homepage here."
+   ],
+   [
+    1541.6,
+    "Cute little photo. Oh my God, it says Married."
+   ],
+   [
+    1543.2,
+    "Previously, I think it said we're getting married."
+   ],
+   [
+    1544.7,
+    "Oh, whoa, that's crazy. That's crazy."
+   ],
+   [
+    1547.2,
+    "It updated."
+   ],
+   [
+    1548.9,
+    "Dang, Claude, cook. Okay."
+   ],
+   [
+    1550.7,
+    "So yeah, it had like super high level schedule so people could just see at a"
+   ],
+   [
+    1553.9,
+    "glance what's going on, one of the buses, et cetera, with a link to a more"
+   ],
+   [
+    1557.1,
+    "full schedule with,"
+   ],
+   [
+    1559,
+    "you know, where you can add the events to your calendar."
+   ],
+   [
+    1560.9,
+    "This is what I loved. You could add all the events automatically with the"
+   ],
+   [
+    1565.1,
+    "click of a button to your calendar, which for the me of the world that forgets"
+   ],
+   [
+    1569.1,
+    "what time they need to be anywhere is such an online."
+   ],
+   [
+    1572.9,
+    "Yeah. And it had, you know, clickable address where it takes you straight to"
+   ],
+   [
+    1576.2,
+    "the Google Maps link. So you could use it really easily live when you're"
+   ],
+   [
+    1580.6,
+    "trying to get somewhere, you know, whatever had some little jokes that we've."
+   ],
+   [
+    1584.7,
+    "threw in there, threw out to make it fun to give a visual."
+   ],
+   [
+    1588.3,
+    "So like here, we were having our event at one of the gardens by the lawn at"
+   ],
+   [
+    1592.7,
+    "UVA."
+   ],
+   [
+    1592.9,
+    "The gardens are all numbered with Roman numerals, and it's kind of confusing."
+   ],
+   [
+    1595.7,
+    "And so I literally just asked chat again, because chats better visuals, like"
+   ],
+   [
+    1599.5,
+    "make a little graphic that shows because they're what, you know, this didn't"
+   ],
+   [
+    1603.1,
+    "exist."
+   ],
+   [
+    1603.2,
+    "I gave it a map that you."
+   ],
+   [
+    1604.8,
+    "provides of the different gardens."
+   ],
+   [
+    1606.4,
+    "And I said, call out where people should be going to help them get oriented."
+   ],
+   [
+    1610.9,
+    "In this design that goes along with our website, it was so freaking cute."
+   ],
+   [
+    1615.5,
+    "And so both in the design perspective, but also the little, you glazed over"
+   ],
+   [
+    1618.8,
+    "it, but the little jokes and stuff, I think that was so fun for me to feel"
+   ],
+   [
+    1624.1,
+    "like people were like, Seeing our personality and like, it just felt like"
+   ],
+   [
+    1629.3,
+    "sweet, like attire for breakfast, [unclear] outfit, sweats, jammies, all cozies"
+   ],
+   [
+    1633.4,
+    "welcome."
+   ],
+   [
+    1634,
+    "They're like the early bus being like the practical line drawn out, lame one."
+   ],
+   [
+    1639.2,
+    "Like it was just, it felt very, um, us in a way that like,"
+   ],
+   [
+    1645.3,
+    "there's no way we can do a customer website without."
+   ],
+   [
+    1648,
+    "Yeah. And I think a lot of it gets back to the like personalization pieces"
+   ],
+   [
+    1651.1,
+    "that we chatted about in the last episode of we obviously like."
+   ],
+   [
+    1653.7,
+    "Claude would not have spit out, you know, all the cozies welcome as entire."
+   ],
+   [
+    1657.8,
+    "It's because we train it on your voice and my voice that it really kind of"
+   ],
+   [
+    1662.7,
+    "sounds and feels more like us."
+   ],
+   [
+    1665.2,
+    "You know, and it pulled in, we gave it a couple of photos that we liked from"
+   ],
+   [
+    1668.1,
+    "the engagement shoot and it pulled them in throughout."
+   ],
+   [
+    1670.8,
+    "You know, it had this cool idea for the bottom mountains because it's kind of"
+   ],
+   [
+    1674.4,
+    "like the venue vibe in Virginia."
+   ],
+   [
+    1676.9,
+    "So, yeah, we had the schedule, we had a list of who all is coming."
+   ],
+   [
+    1681.1,
+    "So again, folks could see and."
+   ],
+   [
+    1682.9,
+    "Link up with other people or plan rides, that kind of thing."
+   ],
+   [
+    1687.9,
+    "And then we had our little things to do in Charlottesville."
+   ],
+   [
+    1689.9,
+    "Just some recs for people."
+   ],
+   [
+    1691.4,
+    "Some of our favorite spots from when we were there, along with little, again,"
+   ],
+   [
+    1695,
+    "little descriptions. My favorite coffee shop in Josh said, where Mary claimed"
+   ],
+   [
+    1699.8,
+    "she studied."
+   ],
+   [
+    1701.9,
+    "So that was a fun touch."
+   ],
+   [
+    1705.3,
+    "And then, yeah, the share photo link, which ended up being awesome, where"
+   ],
+   [
+    1707.7,
+    "people could just drop videos, drop photos from throughout."
+   ],
+   [
+    1713,
+    "FAQs so that we didn't have to get a bunch of messages."
+   ],
+   [
+    1715.8,
+    "This is so funny. I forget."
+   ],
+   [
+    1718.2,
+    "The FAQs, there was like a few answers that you embedded that like chirped at"
+   ],
+   [
+    1723.5,
+    "me."
+   ],
+   [
+    1724.3,
+    "I thought they were similar."
+   ],
+   [
+    1725.1,
+    "It was this little thing."
+   ],
+   [
+    1725.8,
+    "So we wanted a little Easter egg."
+   ],
+   [
+    1727.4,
+    "I mean, at this point we were just having fun with it."
+   ],
+   [
+    1729.1,
+    "Yeah, clearly. I mean, the whole thing was having fun."
+   ],
+   [
+    1730.9,
+    "Yeah. So there's this like, you know, the kind of suggested text in the search"
+   ],
+   [
+    1734.4,
+    "bar here on the FAQ says."
+   ],
+   [
+    1735.9,
+    "Try quote bus or quote photos, quote dress code or quote Mary said what?"
+   ],
+   [
+    1741.8,
+    "And that one, like if you search Mary said what, then a new item pops up that"
+   ],
+   [
+    1746.8,
+    "like isn't normally in the list."
+   ],
+   [
+    1749.5,
+    "And it says like. Who knows what it was this time?"
+   ],
+   [
+    1753.6,
+    "It's kind of like a non-answer."
+   ],
+   [
+    1754.9,
+    "Just like, I don't know. Just like silly little random silly little touches"
+   ],
+   [
+    1757.6,
+    "like that."
+   ],
+   [
+    1759.5,
+    "And then yeah, we also had a link to join a WhatsApp."
+   ],
+   [
+    1761.5,
+    "So we just, it was just the idea was one place where people can go for all the"
+   ],
+   [
+    1764.2,
+    "information they need during the weekend."
+   ],
+   [
+    1765.6,
+    "Yeah. One place to make it easier."
+   ],
+   [
+    1767.4,
+    "I think this is like, it goes back to what, when I get so fired up about AI."
+   ],
+   [
+    1771.2,
+    "This example is a use case of AI that"
+   ],
+   [
+    1776.2,
+    "brought our favorite people in the whole wide world."
+   ],
+   [
+    1779.6,
+    "Together in a way that they can think less about the logistics."
+   ],
+   [
+    1783.4,
+    "They can know who's there and be more excited about the moment."
+   ],
+   [
+    1786.9,
+    "And ideally have a few laughs along the way."
+   ],
+   [
+    1789.4,
+    "That we would obviously do in person, but like this is only additive."
+   ],
+   [
+    1794.9,
+    "And it was also just like so fun."
+   ],
+   [
+    1797.7,
+    "Like it does really feel like us."
+   ],
+   [
+    1801.1,
+    "And the way that. I think this feels like us more than the Zola website that"
+   ],
+   [
+    1805.5,
+    "we spent so long doing. Totally."
+   ],
+   [
+    1807.9,
+    "Because you're going through these templates and you're like, well, this"
+   ],
+   [
+    1809.8,
+    "little thing isn't, you know."
+   ],
+   [
+    1811.4,
+    "Yeah. In retrospect, I probably would have just."
+   ],
+   [
+    1813.6,
+    "We probably would have just built the website ourselves instead of using Zola"
+   ],
+   [
+    1816.6,
+    "off the bat. But what was helpful is, so like how we actually made this is we"
+   ],
+   [
+    1820.6,
+    "went into Claude and we said, here's our Zola website that we made previously"
+   ],
+   [
+    1823.2,
+    "for RSVPs and initial invite and all that."
+   ],
+   [
+    1827.2,
+    "You know, use similar styling."
+   ],
+   [
+    1828.6,
+    "So it borrowed a lot of the same colors and fonts and all that."
+   ],
+   [
+    1831.5,
+    "So it felt consistent. And we gave it access and said, you know, tie this back"
+   ],
+   [
+    1836.5,
+    "to our guest list, you know, who else coming."
+   ],
+   [
+    1838.5,
+    "So it wasn't like, you know, in the who's coming list, it wasn't like I was"
+   ],
+   [
+    1840.8,
+    "typing any of this. It pulled it in and it was actually great too because as"
+   ],
+   [
+    1844.7,
+    "we updated the guest list, as people were not able to come for whatever reason"
+   ],
+   [
+    1848.5,
+    "or we added new folks, this would stay live."
+   ],
+   [
+    1851.5,
+    "So I never had to go in and make all the tweaks."
+   ],
+   [
+    1853.4,
+    "I would just tell it, update to be the latest based on our sheet."
+   ],
+   [
+    1857,
+    "Our people [unclear] low-key."
+   ],
+   [
+    1858.6,
+    "Yeah, so that was either because I didn't build it."
+   ],
+   [
+    1861.2,
+    "That was another way we use AI, maybe the one last one that comes to mind for"
+   ],
+   [
+    1866.2,
+    "me that we can hit on is, you know, there were a couple of different things"
+   ],
+   [
+    1870.8,
+    "where we were trying to write, you know, like a thank you speech or, you know,"
+   ],
+   [
+    1874.8,
+    "for our vows where we wanted to be deeply personal, like we wanted to do the"
+   ],
+   [
+    1878.9,
+    "writing, but for both of us."
+   ],
+   [
+    1880.8,
+    "It was like, okay, there's so many things that we could include here."
+   ],
+   [
+    1884,
+    "We both on Granola recorded our vows for the first time and it was like 45"
+   ],
+   [
+    1888.9,
+    "minutes."
+   ],
+   [
+    1889.8,
+    "You can't do vows for 45 minutes."
+   ],
+   [
+    1891.5,
+    "Yeah, exactly. So we just, you just did a voice memo where each like brain"
+   ],
+   [
+    1893.7,
+    "dump."
+   ],
+   [
+    1894,
+    "I think you were on a walk."
+   ],
+   [
+    1895,
+    "I was like on the bike. Just, you know, thinking through like."
+   ],
+   [
+    1896.7,
+    "I came back crying."
+   ],
+   [
+    1898.7,
+    "Just talking through like, here are all my favorite memories."
+   ],
+   [
+    1901.1,
+    "Here are the things that I love about Mary."
+   ],
+   [
+    1902.7,
+    "Here are, you know, the qualities that I most admire."
+   ],
+   [
+    1905.5,
+    "Whatever. Brain dumping all those things, giving them down."
+   ],
+   [
+    1908.8,
+    "And then, you know, being able to go in and say, okay, pull out from me a list"
+   ],
+   [
+    1912.7,
+    "of what are all the memories that I mentioned?"
+   ],
+   [
+    1915.5,
+    "What are all the qualities?"
+   ],
+   [
+    1917.3,
+    "Like, organize my brain dump?"
+   ],
+   [
+    1919.2,
+    "And then it was like, okay, now I feel much more prepared to start the actual"
+   ],
+   [
+    1922.3,
+    "writing process. I love that."
+   ],
+   [
+    1924.5,
+    "Sweet. This is one of my favorite episodes."
+   ],
+   [
+    1926.3,
+    "I think it kind of makes me want to plan another wedding."
+   ],
+   [
+    1930.2,
+    "Another wedding. [unclear]."
+   ],
+   [
+    1932.7,
+    "But I think that my biggest takeaway is, one,"
+   ],
+   [
+    1938,
+    "we kind of crushed the process."
+   ],
+   [
+    1939.7,
+    "We had actually so much fun."
+   ],
+   [
+    1941.2,
+    "And two, that would not have been fun in any way."
+   ],
+   [
+    1945.1,
+    "No shot. Without AI. Yeah."
+   ],
+   [
+    1946.9,
+    "It did so much of the manual work."
+   ],
+   [
+    1948.6,
+    "Like, can you imagine? Like, looking through the budget documents, pulling"
+   ],
+   [
+    1951,
+    "together, helping us keep track of our expenses, helping us just, yeah,"
+   ],
+   [
+    1954.3,
+    "remember, because there's so many little things."
+   ],
+   [
+    1956.3,
+    "Yeah. It's such a good news case."
+   ],
+   [
+    1957.8,
+    "Just being on top of everything."
+   ],
+   [
+    1959.6,
+    "It made such a difference."
+   ],
+   [
+    1960.7,
+    "I frickin' love it. All right."
+   ],
+   [
+    1963.2,
+    "The last thing I say, if someone out there is watching this and wants"
+   ],
+   [
+    1968.5,
+    "like..."
+   ],
+   [
+    1969.1,
+    "Blank templates. Or I think it would be so fun to try to redo this for"
+   ],
+   [
+    1972.6,
+    "someone."
+   ],
+   [
+    1973.2,
+    "Yeah, we could package it all up."
+   ],
+   [
+    1974.5,
+    "We could package it based off of what they want."
+   ],
+   [
+    1976.6,
+    "And it would be, it's such a relatively low lift for"
+   ],
+   [
+    1982,
+    "like so much reward."
+   ],
+   [
+    1984.6,
+    "And so hopefully if you're getting married or if you're just dreaming about"
+   ],
+   [
+    1989,
+    "your wedding, which is me and me before our wedding and probably me for the"
+   ],
+   [
+    1992.5,
+    "rest of my life, hopefully this is helpful."
+   ],
+   [
+    1995.5,
+    "It was so much fun. Yeah."
+   ],
+   [
+    1999.2,
+    "I love it. Thanks for joining us."
+   ],
+   [
+    2003.4,
+    "Bye, bugs."
+   ]
+  ]
+ }
+}

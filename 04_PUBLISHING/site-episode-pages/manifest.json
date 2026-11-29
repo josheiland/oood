@@ -1,0 +1,133 @@
+{
+  "_about": "Which published episode gets a page at /episodes/<number>-<slug> on outofourdepth.com, and which caption file is the transcript of the version actually on YouTube. Read by scripts/build-episode-pages.js. Keep slugs stable once live: they are the page URLs. 'folder' and 'captions' are relative to 01_EPISODES/. 'version' records which cut the captions match and where that was confirmed. Set 'captions' to null when the repo has no transcript for the uploaded version. Optional 'summary' overrides the automatic summary, and must be copied word for word from the published description (the build refuses anything else).",
+  "episodes": [
+    {
+      "id": "y0NH_zvAdEo",
+      "slug": "we-cant-keep-up-with-ai-either",
+      "folder": "E000-why-were-here",
+      "captions": "captions.srt",
+      "version": "v11, the published cut (E000 README: captions.srt is the sidecar for the published cut)",
+      "spotify": null
+    },
+    {
+      "id": "d-ykZl4WHjo",
+      "slug": "skills-projects-connectors-explained",
+      "folder": "E001-make-ai-useful",
+      "captions": "captions.srt",
+      "version": "v3, the published cut (E001 README)",
+      "spotify": null
+    },
+    {
+      "id": "cp4P_2t5rRQ",
+      "slug": "chatgpt-vs-claude-vs-gemini",
+      "folder": "E002-ai-basics",
+      "captions": "captions.srt",
+      "version": "the 2026-10-03 no-pop-up re-upload; same timing as the original, so one caption file covers both (E002 README)",
+      "spotify": null
+    },
+    {
+      "id": "rxethT04zMY",
+      "slug": "what-is-an-ai-agent",
+      "folder": "E003-ai-agents",
+      "captions": "captions.srt",
+      "version": "R05, the published upload (E003 README: captions match R04/R05)",
+      "spotify": null
+    },
+    {
+      "id": "Fby7CJC9i-Q",
+      "slug": "chatgpt-running-coach",
+      "folder": "E004-el-cruce",
+      "captions": "captions.srt",
+      "version": "v15, the published master (E004 README: matching v15 captions.srt)",
+      "spotify": "https://open.spotify.com/episode/31L1WLMdNXnnuanczp47TD"
+    },
+    {
+      "id": "_d-hzc6Lt5c",
+      "slug": "make-ai-sound-like-you",
+      "folder": "E005-personalization",
+      "captions": "captions.srt",
+      "version": "v3, the exact upload (E005 README)",
+      "spotify": "https://open.spotify.com/episode/5DY1QIYRKqVVFxibRGktpY"
+    },
+    {
+      "id": "NiEnSBPe158",
+      "slug": "ai-planned-our-wedding",
+      "folder": "E006-wedding-planning",
+      "captions": "captions.srt",
+      "version": "v7, the published final (E006 README: captions are retimed v7 backups)",
+      "spotify": "https://open.spotify.com/episode/6DOtlzL1eXGOk4Z2SGi1Jt"
+    },
+    {
+      "id": "82qlgC3QcEw",
+      "slug": "learn-ai-without-feeling-behind",
+      "folder": "E007-ai-learning",
+      "captions": "captions.srt",
+      "version": "v10, the launch cut (E007 README: ASR-assisted backup with five unclear phrases)",
+      "spotify": null
+    },
+    {
+      "id": "lGp5szF6HI4",
+      "slug": "will-ai-take-our-jobs-agi",
+      "folder": "E008-agi",
+      "captions": "ready/captions-draft.srt",
+      "version": "v8 / vFINAL, the cut Josh approved (E008 ready/README: four uncertain word groups remain)",
+      "spotify": null
+    },
+    {
+      "id": "yhVYY1N7hDg",
+      "slug": "art-of-personalization-workshop",
+      "folder": null,
+      "captions": null,
+      "version": "bonus workshop recording; no transcript of this upload is in the repo",
+      "spotify": null
+    },
+    {
+      "id": "V_DVa4fi3q0",
+      "slug": "claude-skills-tutorial",
+      "folder": "E009-personalization-tutorial",
+      "captions": "captions.srt",
+      "version": "v8, the published final (E009 README). The folder number differs from the public number because the bonus went out first",
+      "spotify": null
+    },
+    {
+      "id": "cH2al7Y1QKA",
+      "slug": "ai-for-students",
+      "folder": "E010-ai-for-busy-students",
+      "captions": "captions.srt",
+      "version": "vf (byte-identical to v3.2), the published master (E010 README: machine draft with 63 flagged spots)",
+      "spotify": "https://open.spotify.com/episode/5OdMxwFucs4JurH1XEFT04"
+    },
+    {
+      "id": "NKtHzD6y60s",
+      "slug": "ai-environment",
+      "folder": "E012-ai-environment",
+      "captions": "captions.srt",
+      "version": "v8, the published cut (E012 README)",
+      "spotify": null
+    },
+    {
+      "id": "IWYHJ2VxDNA",
+      "slug": "jensen-huang-scandal",
+      "folder": "E013-nvidia-jensen",
+      "captions": "captions.srt",
+      "version": "v3, the published master (E013 README)",
+      "spotify": null
+    },
+    {
+      "id": "B7CdxJTgh_0",
+      "slug": "ai-personal-assistants",
+      "folder": "E014-personal-agents",
+      "captions": "captions.srt",
+      "version": "v9, the published cut (E014 README: the captions are the v9 package files)",
+      "spotify": null
+    },
+    {
+      "id": "gq_7Z7tkadc",
+      "slug": "hack-cyber-monday-with-ai",
+      "folder": "E015-cyber-monday",
+      "captions": "captions.srt",
+      "version": "v3d, the live re-upload (E015 README: local records are the v3d versions)",
+      "spotify": "https://open.spotify.com/episode/3WRm7fsHOGKGhJtzUPc2yY"
+    }
+  ]
+}

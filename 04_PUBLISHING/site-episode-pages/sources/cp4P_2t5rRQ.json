@@ -1,0 +1,4464 @@
+{
+ "id": "cp4P_2t5rRQ",
+ "title": "ChatGPT vs Claude vs Gemini: What's the Difference?",
+ "lengthSeconds": 3146,
+ "description": "Claude, ChatGPT, Opus, Astra, tokens, open weights... if you've ever nodded along to an AI conversation while secretly having no clue what anyone meant, this one's for you. (Us too. Like, yesterday.)\n\nThis is our who's who of AI: who actually builds the models, the difference between a model and the app you're typing into (the model is the engine, the app is the car, and tokens are the gas; stay with us). Then it gets a little spicy. Mary thinks the world's best mathematicians are about to matter less, Josh disagrees, and we rank Demis, Dario, Sam, and Elon from most to least loved.\n\nWhat AI word do you still secretly not understand? Drop it in the comments or email hi@outofourdepth.com and we'll tackle it. No stupid questions (we asked most of them in this episode).\n\nChapters\n00:00 Data centers on the moon? + AI intro\n01:09 Who actually builds the models\n02:20 Claude vs. ChatGPT: what we actually use\n05:12 Gemini, the Dodgers of AI\n06:20 Open vs. closed: how models learn\n08:49 The car analogy: models vs. apps\n12:28 Why are the model names so bad?\n13:26 Tokens are gas\n14:35 Are mathematicians out of a job?\n18:33 Jobs vs. tasks\n20:16 Who gets left behind\n21:36 Mary's coding midterm (29 or 92?)\n24:18 What's overhyped\n24:59 What we're betting on: being human\n27:14 NVIDIA and the wider AI market\n28:22 Why it's so easy to switch\n29:44 How do open models make money?\n33:05 On-prem vs. the cloud (and the moon)\n35:05 Dario and the Anthropic origin story\n37:40 When AI breaks the rules\n42:07 Sam, Zuck, and Elon\n45:56 Ranking the AI leaders\n49:21 Mary's last three AI chats and goodbye\n\nOut of Our Depth: https://www.outofourdepth.com\nRun Your City: https://www.runyourcity.org\nAI@GSB: https://www.gsb.stanford.edu/experience/learning/applied-ai\n\nResearch notes:\nOn AI and math: OpenAI published ten results in mathematics and theoretical computer science obtained by an internal model. These are the company's reported findings; our discussion about what they mean for mathematicians is opinion. Read the report: https://cdn.openai.com/pdf/ten-proofs-oai.pdf\nMore on Astra and the math results: https://the-decoder.com/openai-announces-its-next-major-model-astra-by-dropping-ten-previously-unsolved-math-solutions\nOn Demis: Google announced that Demis Hassabis handed over day-to-day Google DeepMind operations to become its chair and Alphabet's chief scientist: https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum\n\n#AI #Podcast #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/chatgpt-vs-claude-vs-gemini-whats-the-difference/id6819080935?i=1000793140136",
+ "spotify": null,
+ "transcript": {
+  "source": "01_EPISODES/E002-ai-basics/captions.srt",
+  "sha256": "23d2f41e3ba6d4762b101edde41faccc95d41aad7b2a8a4287ea8a319bc377ac",
+  "version": "the 2026-10-03 no-pop-up re-upload; same timing as the original, so one caption file covers both (E002 README)",
+  "cues": [
+   [
+    0,
+    "People are starting to try"
+   ],
+   [
+    1,
+    "to put data centers on the moon. No way."
+   ],
+   [
+    2.6,
+    "Yeah. Oh my gosh, who has right to the land?"
+   ],
+   [
+    5.4,
+    "That's a whole different, whole different topic."
+   ],
+   [
+    14.9,
+    "What is that? We're back."
+   ],
+   [
+    16.9,
+    "And with a piece. Yeah."
+   ],
+   [
+    18.9,
+    "Piece love and gratitude."
+   ],
+   [
+    19.9,
+    "We're gonna work on it."
+   ],
+   [
+    20.9,
+    "We're gonna try out something different next time."
+   ],
+   [
+    22.9,
+    "I haven't seen you do that before."
+   ],
+   [
+    26.1,
+    "We are back."
+   ],
+   [
+    27.3,
+    "are back and we're doing an AI landscape."
+   ],
+   [
+    30.4,
+    "Like we're painting a photo, painting a picture."
+   ],
+   [
+    33.9,
+    "Painting a photo, even more impressive."
+   ],
+   [
+    37.1,
+    "Um, yeah, I think really the goal here is just, especially for folks"
+   ],
+   [
+    42.9,
+    "who are newer to the space, a lot of terms get thrown around."
+   ],
+   [
+    46.3,
+    "Um, and we just want to start with the basics, separating out, you know, what"
+   ],
+   [
+    52,
+    "What is the difference between the model and the actual"
+   ],
+   [
+    56.8,
+    "platform or product that you're"
+   ],
+   [
+    59.4,
+    "using?"
+   ],
+   [
+    60.4,
+    "Who are the different key companies in the space?"
+   ],
+   [
+    62.7,
+    "Who are actually some of the personalities behind the companies?"
+   ],
+   [
+    66,
+    "What are the tools?"
+   ],
+   [
+    67.5,
+    "What are the tools?"
+   ],
+   [
+    69.9,
+    "Why don't we start with models?"
+   ],
+   [
+    73.6,
+    "You have your provider, so it's like ChatGPT."
+   ],
+   [
+    80,
+    "The provider I guess at the highest level would be"
+   ],
+   [
+    83.2,
+    "Anthropic or OpenAI or Google, right?"
+   ],
+   [
+    85.6,
+    "These are the companies that are actually training the models."
+   ],
+   [
+    89.7,
+    "Who's the provider for Grok?"
+   ],
+   [
+    93.3,
+    "It's like X. Oh, X. Yeah."
+   ],
+   [
+    96.3,
+    "And then you've got some models coming out of Meta too. Okay."
+   ],
+   [
+    101.7,
+    "And then there's a handful of other companies."
+   ],
+   [
+    103.8,
+    "I think those are really the main ones."
+   ],
+   [
+    104.8,
+    "That was especially Anthropic and OpenAI are"
+   ],
+   [
+    107,
+    "really I think kind of like the two going"
+   ],
+   [
+    109.1,
+    "back and forth for the lead pretty consistently for the last couple of years."
+   ],
+   [
+    114.9,
+    "And then you've got a whole bunch of other kind of smaller companies in the mix, but"
+   ],
+   [
+    120.5,
+    "in terms of like leading the benchmarks, which are the test"
+   ],
+   [
+    124.1,
+    "to evaluate how effective a model"
+   ],
+   [
+    126.1,
+    "is, it's really Anthropic and OpenAI that have been"
+   ],
+   [
+    128.2,
+    "going back and forth with the lead"
+   ],
+   [
+    129.6,
+    "there."
+   ],
+   [
+    130.6,
+    "And these models, so there's two different types of models."
+   ],
+   [
+    133.3,
+    "There's open models and there's closed models."
+   ],
+   [
+    136.4,
+    "These are all closed models."
+   ],
+   [
+    137.6,
+    "So what it looks like is these providers."
+   ],
+   [
+    140.7,
+    "So let's use a Claude and chat and really quick"
+   ],
+   [
+    144.1,
+    "caveat, at least for me, like to what"
+   ],
+   [
+    146.8,
+    "you're saying, chat and ChatGPT and Claude are so much better than the others that I"
+   ],
+   [
+    156.5,
+    "feel digging into one or two of them is a lot more"
+   ],
+   [
+    159.8,
+    "effective than trying to learn all"
+   ],
+   [
+    162,
+    "of them."
+   ],
+   [
+    163,
+    "They're give or take very similar."
+   ],
+   [
+    164.4,
+    "I think it's just like how do you start that muscle of"
+   ],
+   [
+    167.4,
+    "training and going to AI to support"
+   ],
+   [
+    169.3,
+    "with certain things?"
+   ],
+   [
+    170.3,
+    "Where is it helpful?"
+   ],
+   [
+    171.3,
+    "Where is it not?"
+   ],
+   [
+    172.3,
+    "So, quick caveat, I like Claude the most for pretty much"
+   ],
+   [
+    177.5,
+    "everything except for like realistic"
+   ],
+   [
+    180.9,
+    "photos where I think Chad just does such a better job."
+   ],
+   [
+    183.3,
+    "Like generating photos."
+   ],
+   [
+    184.3,
+    "Yeah, but I think a lot of that is just because I've"
+   ],
+   [
+    186.3,
+    "spent more time in Claude, so I feel"
+   ],
+   [
+    187.6,
+    "like it knows me more."
+   ],
+   [
+    188.9,
+    "I go back and forth."
+   ],
+   [
+    190.6,
+    "I think Chad is like in theory better at some of the"
+   ],
+   [
+    194,
+    "personalization, at some of like the more"
+   ],
+   [
+    196.7,
+    "human-esque where Claude kind of pops at more of the, I"
+   ],
+   [
+    202.2,
+    "think like, you know, math, diagrams,"
+   ],
+   [
+    206.6,
+    "frameworks, a little bit more of the kind of less creative side of things."
+   ],
+   [
+    210.8,
+    "Like structured."
+   ],
+   [
+    211.7,
+    "Yeah, which for me, I think creativity and all that stuff"
+   ],
+   [
+    214.5,
+    "is like really fun. So I think,"
+   ],
+   [
+    216.6,
+    "And I think it's a little bit more of a string than like, you"
+   ],
+   [
+    220,
+    "know, the wording and all that stuff."
+   ],
+   [
+    222,
+    "So I think that's why I lean a little bit Claude, but I would say."
+   ],
+   [
+    224.8,
+    "It feels like it complements your background and your capabilities. Yeah."
+   ],
+   [
+    229.1,
+    "Interesting. Yeah."
+   ],
+   [
+    230.2,
+    "So Claude is Anthropics product, which now kind of has"
+   ],
+   [
+    234.4,
+    "a couple of different, I guess,"
+   ],
+   [
+    237.5,
+    "tools really bundled within one. Yeah."
+   ],
+   [
+    240.4,
+    "And it's interesting because, you know, ChatGPT, which is OpenAI's product,"
+   ],
+   [
+    245.8,
+    "it's kind of been a similar evolution where initially they"
+   ],
+   [
+    248.8,
+    "both just had a chat interface."
+   ],
+   [
+    251.1,
+    "And you would type a prompt, get a response back."
+   ],
+   [
+    253.9,
+    "Increasingly, they started to build out other kind of modes."
+   ],
+   [
+    257.2,
+    "So both of them now have essentially like a work mode, which"
+   ],
+   [
+    262.5,
+    "goes a little bit beyond the chat bot"
+   ],
+   [
+    265.7,
+    "and gives it more kind of ability to use different tools, which"
+   ],
+   [
+    269.3,
+    "we'll talk a little bit more about"
+   ],
+   [
+    271.2,
+    "on essentially just using other applications"
+   ],
+   [
+    274.9,
+    "or other capabilities beyond just text-based chat"
+   ],
+   [
+    278.1,
+    "to actually go further and be able to do more work"
+   ],
+   [
+    280.7,
+    "on your behalf."
+   ],
+   [
+    282,
+    "And then both now also have more code-heavy"
+   ],
+   [
+    285.3,
+    "technical products, so Codex from OpenAI"
+   ],
+   [
+    288.6,
+    "and then Claude Code from Anthropic."
+   ],
+   [
+    291,
+    "But it's interesting because more recently"
+   ],
+   [
+    292.6,
+    "they've kind of been consolidating the Mac"
+   ],
+   [
+    294.4,
+    "a little bit more."
+   ],
+   [
+    295.9,
+    "So it'd be interesting to see where that goes,"
+   ],
+   [
+    297.4,
+    "but at its core, we'll talk a lot about chat"
+   ],
+   [
+    301,
+    "GPT and Claude as like the interface, the product that"
+   ],
+   [
+    305.2,
+    "OpenAI and Anthropic respectively"
+   ],
+   [
+    307.7,
+    "have built out."
+   ],
+   [
+    309.4,
+    "And I think those two are definitely the most commonly used."
+   ],
+   [
+    313,
+    "Gemini is like I would say like clear third, like sort of in the mix."
+   ],
+   [
+    317.7,
+    "They especially, they actually, because they have"
+   ],
+   [
+    320.4,
+    "such a photo finish between ChatGPT"
+   ],
+   [
+    322.3,
+    "and Claude and then sweet, sweet Gemini. Yeah."
+   ],
+   [
+    326.2,
+    "A couple of miles back."
+   ],
+   [
+    327.2,
+    "Start off strong and I mean, honestly, it's a lot of strong."
+   ],
+   [
+    330.2,
+    "Well, no, like they were probably the favorite or like"
+   ],
+   [
+    333.4,
+    "really well just they have so many advantages"
+   ],
+   [
+    336,
+    "Yeah, like has so much user data and they have you know"
+   ],
+   [
+    340,
+    "Like in theory them owning the Google ecosystems should be such an advantage"
+   ],
+   [
+    345,
+    "They kind of botched it like it's like the if the Dodgers was like really bad"
+   ],
+   [
+    348.6,
+    "because they like so much money exactly"
+   ],
+   [
+    350.4,
+    "Yeah, like they just like it's the system is rigged for them to win. And yeah,"
+   ],
+   [
+    354.8,
+    "exactly. It's like they just totally botched it"
+   ],
+   [
+    358.4,
+    "I can't believe you pulled out the baseball net."
+   ],
+   [
+    360.3,
+    "I know, for a context. That's crazy."
+   ],
+   [
+    363.4,
+    "Yeah, that was crazy."
+   ],
+   [
+    364.4,
+    "I'm so proud of you."
+   ],
+   [
+    365.4,
+    "Yeah, that was-- yeah, yeah, honestly."
+   ],
+   [
+    368.1,
+    "I'll be thinking about that one before bed."
+   ],
+   [
+    370.8,
+    "I think-- OK, one total tangent, deep seek."
+   ],
+   [
+    375.9,
+    "There's these random ones."
+   ],
+   [
+    377.4,
+    "But US versus China, there is some."
+   ],
+   [
+    380.5,
+    "Yeah, and you mentioned earlier there's"
+   ],
+   [
+    382.2,
+    "the closed models versus the open models."
+   ],
+   [
+    385.3,
+    "And really what that means is just the closed models,"
+   ],
+   [
+    388.9,
+    "like the ones that are released by Anthropic and OpenAI,"
+   ],
+   [
+    392.7,
+    "you can use them as a consumer,"
+   ],
+   [
+    394.6,
+    "but you don't have the weights,"
+   ],
+   [
+    397.5,
+    "which are essentially the underlying kind of structure"
+   ],
+   [
+    402.3,
+    "and mechanism that powers the model."
+   ],
+   [
+    404.2,
+    "I think that, yeah, like high level,"
+   ],
+   [
+    408.3,
+    "the way that these models are trained is"
+   ],
+   [
+    410.6,
+    "they're just fed a ton of data."
+   ],
+   [
+    414.6,
+    "So like, you know, the earliest models had a ton"
+   ],
+   [
+    417.5,
+    "of internet data, which is mostly text-based,"
+   ],
+   [
+    420.3,
+    "which is why the initial models were,"
+   ],
+   [
+    421.9,
+    "I think really well set up to be used"
+   ],
+   [
+    423.2,
+    "in a chat-based interface."
+   ],
+   [
+    424.8,
+    "But you dump in, you know, all of Wikipedia,"
+   ],
+   [
+    427.2,
+    "all of these archives that saved"
+   ],
+   [
+    428.7,
+    "all the different web pages out there."
+   ],
+   [
+    430.4,
+    "And- - Reddit was huge."
+   ],
+   [
+    432.1,
+    "Yeah, Reddit- - Sorry."
+   ],
+   [
+    434.1,
+    "And then these models are trained through a variety of"
+   ],
+   [
+    436.8,
+    "different processes that we can dig into,"
+   ],
+   [
+    438.9,
+    "because it can go much deeper in a future episode."
+   ],
+   [
+    440.5,
+    "But essentially, you know, you run tests over time to teach"
+   ],
+   [
+    445.5,
+    "the model to predict the next word"
+   ],
+   [
+    448.3,
+    "that comes after a given sentence, right?"
+   ],
+   [
+    451.1,
+    "So if it's like a quick brown blank, like it's probably going to guess fox, right?"
+   ],
+   [
+    456.9,
+    "Because that's out there a million times in different sources."
+   ],
+   [
+    460.7,
+    "And so at its core, these models were originally built to just"
+   ],
+   [
+    464.1,
+    "predict the next token, which is not exactly a word, but you can think of"
+   ],
+   [
+    468.2,
+    "it similar to a word in a sequence of words."
+   ],
+   [
+    470.7,
+    "And then, but, you know, like that in of itself, then you need"
+   ],
+   [
+    475.2,
+    "to have some additional tweaks on top to make it be able to go back"
+   ],
+   [
+    480.2,
+    "and forth in a conversational way."
+   ],
+   [
+    482.7,
+    "And so, you know, you take this model that's designed to"
+   ],
+   [
+    485.9,
+    "predict the next word, you then"
+   ],
+   [
+    487.7,
+    "tell it, you know, you're going to be answering a user's question."
+   ],
+   [
+    491,
+    "So you know, tailor your response accordingly."
+   ],
+   [
+    494.2,
+    "And then you go through a series of additional processes"
+   ],
+   [
+    497.3,
+    "where you, you know, give it to"
+   ],
+   [
+    499,
+    "give an output and then you evaluate it, tell it if it's"
+   ],
+   [
+    501.3,
+    "good or not and sort of train it"
+   ],
+   [
+    502.6,
+    "to do better. Yeah."
+   ],
+   [
+    504.6,
+    "So that's how you actually build out the basic model."
+   ],
+   [
+    506.1,
+    "And of course, now they're also being trained on stuff"
+   ],
+   [
+    509.6,
+    "beyond just text data like images"
+   ],
+   [
+    511.8,
+    "and that's when people talk about a multimodal model,"
+   ],
+   [
+    516.1,
+    "that just means that in addition to text,"
+   ],
+   [
+    518,
+    "it can work with images or videos or audio"
+   ],
+   [
+    520.4,
+    "and other modalities or other types of data,"
+   ],
+   [
+    524,
+    "both input and output."
+   ],
+   [
+    526.7,
+    "And so that's like the core model is the,"
+   ],
+   [
+    529.1,
+    "I think you had a good analogy that,"
+   ],
+   [
+    530.9,
+    "or like around thinking about like the car, right?"
+   ],
+   [
+    533.9,
+    "Yeah, so like the model, in my mind,"
+   ],
+   [
+    535.7,
+    "I was just getting all turned around,"
+   ],
+   [
+    536.8,
+    "I'm like, okay, what's the model?"
+   ],
+   [
+    538.5,
+    "What's the fricking hardness?"
+   ],
+   [
+    539.8,
+    "what's like all these crazy words that are silly."
+   ],
+   [
+    543.4,
+    "And where Chat and I landed, to be honest,"
+   ],
+   [
+    547.4,
+    "is the model's like the engine of the car."
+   ],
+   [
+    550.5,
+    "So it's like keeping it going."
+   ],
+   [
+    552.2,
+    "It's like the thing that powers it."
+   ],
+   [
+    554.1,
+    "And that's like Opus."
+   ],
+   [
+    555.4,
+    "That's, you know, that's specific models within Claude,"
+   ],
+   [
+    559.2,
+    "within Chat, Astra, you know, other ones."
+   ],
+   [
+    565.2,
+    "Fable."
+   ],
+   [
+    567.1,
+    "That's all the ones I remember."
+   ],
+   [
+    569.3,
+    "And then you have the harness, which is the interface"
+   ],
+   [
+    573.4,
+    "that you use to go back and forth."
+   ],
+   [
+    575.7,
+    "It surrounds the model, and it allows"
+   ],
+   [
+    577.5,
+    "you to interact with the model."
+   ],
+   [
+    580,
+    "And that is like the car frame or the car in of itself,"
+   ],
+   [
+    583.8,
+    "where you're driving it."
+   ],
+   [
+    586,
+    "You're using the engine."
+   ],
+   [
+    587.1,
+    "You're not necessarily like, you know, whatever. Totally. Yeah."
+   ],
+   [
+    592.3,
+    "I think there's-- oh, and the brand is like the--"
+   ],
+   [
+    595.7,
+    "and there's a Toyota or a Prius or whatever it is."
+   ],
+   [
+    598.3,
+    "that's Anthropic. Right. Yeah."
+   ],
+   [
+    601.7,
+    "So if we think of a Toyota Prius car,"
+   ],
+   [
+    603.6,
+    "Toyota, the car maker, is Anthropic."
+   ],
+   [
+    606.6,
+    "And then Claude, the Claude interface,"
+   ],
+   [
+    610.3,
+    "would be the Prius, the car."
+   ],
+   [
+    611.6,
+    "And then the engine that's actually powering it"
+   ],
+   [
+    613.5,
+    "could be Opus, or yeah, Fable, which are different models"
+   ],
+   [
+    617.4,
+    "from Anthropic. Yeah."
+   ],
+   [
+    619.3,
+    "So yeah, I think that's a helpful analogy."
+   ],
+   [
+    620.8,
+    "And I think that, to your point--"
+   ],
+   [
+    622.3,
+    "And then back to the open-closed model, an open model"
+   ],
+   [
+    625.9,
+    "would be like you're tweaking things."
+   ],
+   [
+    628.7,
+    "You're like going into the engine"
+   ],
+   [
+    630.2,
+    "and you're moving things around."
+   ],
+   [
+    631.6,
+    "A closed model is what the majority of the people want."
+   ],
+   [
+    634.5,
+    "I have no interest in going and tweaking things."
+   ],
+   [
+    637.7,
+    "And therefore I will buy the whole fricking engine."
+   ],
+   [
+    639.9,
+    "I'm not gonna like, you know. Yeah, yeah."
+   ],
+   [
+    642.8,
+    "Add stuff myself."
+   ],
+   [
+    643.6,
+    "Exactly, yeah."
+   ],
+   [
+    644.5,
+    "And like the closed models today"
+   ],
+   [
+    646.6,
+    "are generally the most powerful ones,"
+   ],
+   [
+    648.1,
+    "the ones that are, you know,"
+   ],
+   [
+    650.2,
+    "have the highest performance out of the box."
+   ],
+   [
+    651.9,
+    "And I think one of the benefits of the open weight models"
+   ],
+   [
+    655.1,
+    "for people that care to do it is you can go in and"
+   ],
+   [
+    657.7,
+    "actually edit the underlying weights,"
+   ],
+   [
+    659.6,
+    "essentially like change and modify the engine to work for"
+   ],
+   [
+    663,
+    "whatever task you're trying to"
+   ],
+   [
+    664.7,
+    "do."
+   ],
+   [
+    665.7,
+    "So like if I was trying to do street racing and I really"
+   ],
+   [
+    667.9,
+    "want to optimize the engine for"
+   ],
+   [
+    669.1,
+    "like fastest zero to 60 time, with an open model I can go in and tweak and modify the"
+   ],
+   [
+    677.2,
+    "engine to do that."
+   ],
+   [
+    678.2,
+    "Whereas a close weight model, I can't get in there."
+   ],
+   [
+    680.8,
+    "Like it's sealed off."
+   ],
+   [
+    681.9,
+    "I'm working with what they gave me."
+   ],
+   [
+    684.4,
+    "When you have the examples are like Harvey in the legal space where it will train on"
+   ],
+   [
+    688.8,
+    "a smaller set of stuff in a different way and therefore"
+   ],
+   [
+    692.6,
+    "it will perform better at exactly"
+   ],
+   [
+    694.8,
+    "what it should do or open evidence in the healthcare space."
+   ],
+   [
+    699.1,
+    "When you double down into one or smaller task or realm of"
+   ],
+   [
+    703.6,
+    "tasks that you're trying to do,"
+   ],
+   [
+    706.1,
+    "you can make it a lot better, but then those same"
+   ],
+   [
+    709.5,
+    "stuff is going to do worse on average"
+   ],
+   [
+    712,
+    "on any random thing."
+   ],
+   [
+    713.3,
+    "Totally. Yeah. So like Harvey or open evidence might take an"
+   ],
+   [
+    716.5,
+    "open model and then tune it for"
+   ],
+   [
+    718.1,
+    "their specific industry use case. Whereas Opus from Anthropic or Astra from OpenAI"
+   ],
+   [
+    726.1,
+    "are generally trained to be kind of broadly useful models"
+   ],
+   [
+    729,
+    "that are trained on a bunch of"
+   ],
+   [
+    730.5,
+    "different types of tasks so that they're going to be really"
+   ],
+   [
+    734.4,
+    "strong across different use cases,"
+   ],
+   [
+    736.7,
+    "but not as strong, you know, in super specialized use cases."
+   ],
+   [
+    739.8,
+    "Like if you're putting it next to open"
+   ],
+   [
+    741.7,
+    "evidence for a healthcare use case, open evidence is probably"
+   ],
+   [
+    743.6,
+    "gonna do better because it's been"
+   ],
+   [
+    744.7,
+    "intentionally trained on those specific types of questions. I'm"
+   ],
+   [
+    748.3,
+    "so over the names. Like why can't"
+   ],
+   [
+    750.2,
+    "it be like Apple where they do like iPhone four or five say"
+   ],
+   [
+    753.4,
+    "that'd be so much better. Like the"
+   ],
+   [
+    755.2,
+    "models are so annoying. Like Claude having Luna, whatever,"
+   ],
+   [
+    758.9,
+    "like soul, whatever these annoying ass"
+   ],
+   [
+    761.4,
+    "names are. I'm not sure if I'm allowed to say what I just"
+   ],
+   [
+    763.8,
+    "said. Those are opening up models."
+   ],
+   [
+    766.4,
+    "Point, point landed. I mean, it makes the point even more"
+   ],
+   [
+    768.4,
+    "clear. Like there's so many names,"
+   ],
+   [
+    769.6,
+    "ski track oven. And it's just like so annoying, but I think"
+   ],
+   [
+    772.5,
+    "it's, I think for me right now,"
+   ],
+   [
+    775.3,
+    "where we fable is like does a lot. It's a really high powered"
+   ],
+   [
+    780.6,
+    "model for Claude, but it sounds so"
+   ],
+   [
+    784.6,
+    "fricking robotic and like not concise. I actually hate it."
+   ],
+   [
+    788.1,
+    "You mean the way that it actually"
+   ],
+   [
+    790,
+    "generates output, like whatever. Like I prefer the"
+   ],
+   [
+    792.5,
+    "less strong model that I forget what it is,"
+   ],
+   [
+    794.6,
+    "but that's what I stay on. What's the one right under that?"
+   ],
+   [
+    797.1,
+    "Opus. That's what I do like everything"
+   ],
+   [
+    798.7,
+    "on with Claude. With chat though, I love their Astra,"
+   ],
+   [
+    803.4,
+    "which is their fable equivalent, which"
+   ],
+   [
+    806.7,
+    "takes up the most tokens. Also, the better model you use, the more tokens."
+   ],
+   [
+    811.1,
+    "And the tokens are essentially just a unit of usage. It's gas."
+   ],
+   [
+    815.1,
+    "Yeah, good call. Thank you."
+   ],
+   [
+    817.1,
+    "Wow. That was far. Yeah, and so it's like for all these model providers in the app,"
+   ],
+   [
+    828,
+    "chat gbt or in cloud you have a certain amount of tokens that"
+   ],
+   [
+    831,
+    "you can use within a certain window"
+   ],
+   [
+    832.8,
+    "depending on which plan you pay for that type of thing so astra"
+   ],
+   [
+    837.1,
+    "for OpenAI or fable for cloud is"
+   ],
+   [
+    839.3,
+    "going to use up that usage much faster than their you know less"
+   ],
+   [
+    844.2,
+    "performative models they're more"
+   ],
+   [
+    846.7,
+    "basic models so it's always a trade-off when deciding"
+   ],
+   [
+    849.6,
+    "which model you're going to use of"
+   ],
+   [
+    851.5,
+    "Is this a task that really requires complex thinking or analysis?"
+   ],
+   [
+    857.5,
+    "Or is it, if I'm asking what time does the gas station close tonight,"
+   ],
+   [
+    864.5,
+    "then I can probably use a basic model because it's just"
+   ],
+   [
+    866.3,
+    "going to do a basic web search."
+   ],
+   [
+    867.3,
+    "Whereas if I'm asking it, please solve this mathematical"
+   ],
+   [
+    871,
+    "problem that no one's been able"
+   ],
+   [
+    873,
+    "to solve in decades, like you're going to want to use the top model."
+   ],
+   [
+    875.3,
+    "Speaking of mathematical problems, it was never in my cards."
+   ],
+   [
+    878.8,
+    "But if you're a mathematician right now, holy days."
+   ],
+   [
+    884.4,
+    "Yeah, you just mean like the fact that these models"
+   ],
+   [
+    887,
+    "are cracking stuff that humans haven't been able to."
+   ],
+   [
+    889.3,
+    "And that will never."
+   ],
+   [
+    890.1,
+    "I think there are some jobs that aren't valuable anymore."
+   ],
+   [
+    898.9,
+    "Like mathematicians."
+   ],
+   [
+    900.8,
+    "Yeah, that's definitely a spicy take."
+   ],
+   [
+    902.7,
+    "I feel like--"
+   ],
+   [
+    903.9,
+    "Okay, wait, let me revert."
+   ],
+   [
+    905.3,
+    "I think learning how to learn is so important."
+   ],
+   [
+    908.7,
+    "I think teaching math is so important."
+   ],
+   [
+    912.6,
+    "I mean, knowing what questions to ask"
+   ],
+   [
+    915.2,
+    "these models are super important,"
+   ],
+   [
+    917.4,
+    "but I think being the top mathematician at your field,"
+   ],
+   [
+    922.3,
+    "like being differentiated,"
+   ],
+   [
+    923.9,
+    "I'm thinking like whiteboard, frigging,"
+   ],
+   [
+    926.4,
+    "whatever that movie is, hunting."
+   ],
+   [
+    928.9,
+    "Good will, hunting. - Yeah, yeah, yeah."
+   ],
+   [
+    930,
+    "Like, that. - Banger movie."
+   ],
+   [
+    933.5,
+    "Okay. - It's less valuable"
+   ],
+   [
+    934.3,
+    "for society. - I'll push back."
+   ],
+   [
+    935.6,
+    "I think I agree with you that certain tasks and"
+   ],
+   [
+    939.4,
+    "subsets of jobs, and maybe some jobs,"
+   ],
+   [
+    942.3,
+    "but I think using this example of the mathematician, I think,"
+   ],
+   [
+    946.6,
+    "yes, these model providers have been"
+   ],
+   [
+    949.1,
+    "able to crack problems that humans haven't been able to, and they've been trying for"
+   ],
+   [
+    952.4,
+    "decades."
+   ],
+   [
+    953.4,
+    "But first of all, you need someone to verify that result."
+   ],
+   [
+    957.2,
+    "When Astra goes and solves some novel problem, you need a"
+   ],
+   [
+    960.1,
+    "mathematician who knows their stuff"
+   ],
+   [
+    961.8,
+    "to be able to look at that solution and say-"
+   ],
+   [
+    963.9,
+    "the top. I'm saying like, I'm saying like being the best"
+   ],
+   [
+    968.2,
+    "runner in the world, I think is still"
+   ],
+   [
+    971.1,
+    "valuable. Like it doesn't, I don't care if a robot, which"
+   ],
+   [
+    975,
+    "honestly they've been like developed."
+   ],
+   [
+    977.5,
+    "They're faster now."
+   ],
+   [
+    978.4,
+    "They're faster now, but there, there, there's a lot of, I"
+   ],
+   [
+    980.9,
+    "feel like they're, they're kind of"
+   ],
+   [
+    982.4,
+    "underwhelming. Like robotics, or just like more generally, like I"
+   ],
+   [
+    986.1,
+    "think that the pace to innovation"
+   ],
+   [
+    987.9,
+    "there is surprisingly so but anyway beside the point yeah I think I think"
+   ],
+   [
+    993.5,
+    "being the fastest runner is still just as valuable in my mind."
+   ],
+   [
+    997.9,
+    "Yeah, seriously like the people at the top."
+   ],
+   [
+    999.2,
+    "Being the best mathematician. Yeah."
+   ],
+   [
+    1000.9,
+    "I think is less valuable."
+   ],
+   [
+    1005.9,
+    "To society."
+   ],
+   [
+    1006.7,
+    "I think that it is interesting because now that we have these models that can do such"
+   ],
+   [
+    1010.7,
+    "incredible analysis and problem solving like it still is so"
+   ],
+   [
+    1014.3,
+    "beneficial I think to have really"
+   ],
+   [
+    1016.3,
+    "really great, like, super crack people thinking about, okay,"
+   ],
+   [
+    1019.9,
+    "where do we apply that model? Like,"
+   ],
+   [
+    1022,
+    "what are the new frontiers that we can now explore? So like"
+   ],
+   [
+    1024.3,
+    "having people be able to guide it,"
+   ],
+   [
+    1025.5,
+    "I think that the top people in any field will always be"
+   ],
+   [
+    1029,
+    "super valued and super valuable. I"
+   ],
+   [
+    1031.1,
+    "think that I would worry more about like the middle bucket,"
+   ],
+   [
+    1033.3,
+    "right? Because it's like, you're still,"
+   ],
+   [
+    1034.7,
+    "we're still going to need math teachers who can teach the basics"
+   ],
+   [
+    1037.6,
+    "and teach well, it's right. Because"
+   ],
+   [
+    1039.2,
+    "like, to your point, it's still important to learn how to learn"
+   ],
+   [
+    1041.8,
+    "math is just a good way to teach that."
+   ],
+   [
+    1043.3,
+    "Yeah. But for me, it's more like, okay, that middle band"
+   ],
+   [
+    1048.1,
+    "of researchers who maybe were"
+   ],
+   [
+    1050.6,
+    "spending their career working on certain problems, but"
+   ],
+   [
+    1053.1,
+    "aren't the top of their field,"
+   ],
+   [
+    1054.5,
+    "like that's honestly who I would be most worried about."
+   ],
+   [
+    1057.3,
+    "Because I think that, you know, OpenAI"
+   ],
+   [
+    1059.2,
+    "and Anthropic and different companies are going to want those"
+   ],
+   [
+    1062,
+    "top mathematicians to be helping test"
+   ],
+   [
+    1063.6,
+    "and build and lead the development of their models. But"
+   ],
+   [
+    1066.7,
+    "in maybe this is it maybe this is what math,"
+   ],
+   [
+    1069.1,
+    "But I think I totally agree."
+   ],
+   [
+    1071.3,
+    "And they were kind of convinced me in some places."
+   ],
+   [
+    1073.5,
+    "But but I think in my mind, if you're the top mathematician, you're not checking."
+   ],
+   [
+    1078.7,
+    "Like you're not like where your differentiation is discovery."
+   ],
+   [
+    1084.5,
+    "And I think in coming up with and I think that's where."
+   ],
+   [
+    1090.7,
+    "You know, the insane math, whatever thing that problem that they figured out."
+   ],
+   [
+    1095.7,
+    "Yeah. Like that the top mathematicians were like"
+   ],
+   [
+    1098.6,
+    "focused in on and locked in on."
+   ],
+   [
+    1100.3,
+    "Yeah. Like that no longer is."
+   ],
+   [
+    1104,
+    "I don't know. We'll see. We'll see."
+   ],
+   [
+    1105.2,
+    "I kind of believe what you're saying more than me."
+   ],
+   [
+    1109.2,
+    "But I think I think it's interesting both ways."
+   ],
+   [
+    1113.3,
+    "It's just like think about I think we said this in the first episode."
+   ],
+   [
+    1117.1,
+    "I think we strongly, strongly, strongly believe that jobs will not go away."
+   ],
+   [
+    1123.8,
+    "It just tasks that will."
+   ],
+   [
+    1126.5,
+    "And that's why it's so important for us all to level up our"
+   ],
+   [
+    1131,
+    "understanding and evolve and adjust."
+   ],
+   [
+    1133.7,
+    "And we all can. This stuff is not even the most even, you know,"
+   ],
+   [
+    1139.4,
+    "cloud or Claude Code or Codex, the most code heavy parts of"
+   ],
+   [
+    1146.8,
+    "chat and cloud, Anthropic and what's"
+   ],
+   [
+    1151.3,
+    "OpenAI."
+   ],
+   [
+    1152.3,
+    "And topic in OpenAI."
+   ],
+   [
+    1153.3,
+    "Yeah, I get a little confused."
+   ],
+   [
+    1157.3,
+    "Are so not technical."
+   ],
+   [
+    1159.8,
+    "I was CS undergrad and I couldn't code to save my life."
+   ],
+   [
+    1164,
+    "And you got me through some of those classes."
+   ],
+   [
+    1167,
+    "But you don't touch code."
+   ],
+   [
+    1169.4,
+    "And I think once you start to have that thing of..."
+   ],
+   [
+    1172.9,
+    "I was talking to one of my friends at the business school and she was like, \"Can we"
+   ],
+   [
+    1178.6,
+    "go through this question?\""
+   ],
+   [
+    1181.3,
+    "I have an interview, I need to develop something,"
+   ],
+   [
+    1184.1,
+    "can we chat through?"
+   ],
+   [
+    1185,
+    "And she kept asking me questions."
+   ],
+   [
+    1186.3,
+    "And I was like, love, put all these questions or ask me,"
+   ],
+   [
+    1189.8,
+    "just type them or say them into your chat prompt."
+   ],
+   [
+    1193.2,
+    "Just ask it, how do I talk through,"
+   ],
+   [
+    1194.9,
+    "how do I do this?"
+   ],
+   [
+    1196.2,
+    "Send screenshots, ask it, I've never used Claude Code,"
+   ],
+   [
+    1199.3,
+    "how do I do that?"
+   ],
+   [
+    1200.1,
+    "And it will walk you through."
+   ],
+   [
+    1201.5,
+    "And it's insane how it can,"
+   ],
+   [
+    1205.2,
+    "there's so many things where I might explain,"
+   ],
+   [
+    1206.7,
+    "like I am zero and dyslexic and I am dyslexic, but I'm not zero."
+   ],
+   [
+    1210.4,
+    "And in those things, I think it's just developing this skill."
+   ],
+   [
+    1214.4,
+    "But there's no--"
+   ],
+   [
+    1216.5,
+    "the thing I get scared by is that men, who typically"
+   ],
+   [
+    1223.3,
+    "are a bit more confident, who typically land themselves"
+   ],
+   [
+    1227.6,
+    "a little bit more in the engineering AI space,"
+   ],
+   [
+    1230.9,
+    "are going to--"
+   ],
+   [
+    1232.6,
+    "and who are higher socioeconomic,"
+   ],
+   [
+    1235.3,
+    "so they have more time--"
+   ],
+   [
+    1236.9,
+    "going to way, way, way differentially get into this space that is so valuable and so"
+   ],
+   [
+    1245.9,
+    "needed across any domain and equity and all that stuff just heightens inequity."
+   ],
+   [
+    1254.5,
+    "I think that's what I want to prevent and make fun and"
+   ],
+   [
+    1258.7,
+    "both for myself, for our littles"
+   ],
+   [
+    1261.3,
+    "to like the boys, but also most importantly,"
+   ],
+   [
+    1264.5,
+    "the little nuggets, but also more broad like this matters"
+   ],
+   [
+    1268.8,
+    "and it can be fun and we should all, it can be scary,"
+   ],
+   [
+    1271.9,
+    "but like the unknown is always more scary"
+   ],
+   [
+    1274.3,
+    "than the unknown for me."
+   ],
+   [
+    1275.5,
+    "Totally, yeah, I think that's such a good point"
+   ],
+   [
+    1277.1,
+    "that as these tools have gotten better,"
+   ],
+   [
+    1279.1,
+    "it's also becomes easier to learn how to use them"
+   ],
+   [
+    1282,
+    "by going back and forth with the tool."
+   ],
+   [
+    1283.6,
+    "Like, yeah, I totally, when I run into things"
+   ],
+   [
+    1286,
+    "and it's like, I don't know how to, you know,"
+   ],
+   [
+    1287.3,
+    "I'm working with Claude Code, building a website,"
+   ],
+   [
+    1289.2,
+    "I also can't code to save my life,"
+   ],
+   [
+    1291.1,
+    "but it's like, okay, there's an error in the code."
+   ],
+   [
+    1293.1,
+    "It's kind of a lie."
+   ],
+   [
+    1294.3,
+    "No, no, compared to an actual engineer."
+   ],
+   [
+    1296.5,
+    "If we both took a coding class,"
+   ],
+   [
+    1297.9,
+    "guys, there was a class that we took first year,"
+   ],
+   [
+    1300.3,
+    "I mean, last year at Stanford."
+   ],
+   [
+    1303.7,
+    "And the way that I thought I had dyslexia,"
+   ],
+   [
+    1308.1,
+    "the way that I thought I was experiencing dyslexia"
+   ],
+   [
+    1313.3,
+    "when I saw my grade,"
+   ],
+   [
+    1314.7,
+    "(both laughing)"
+   ],
+   [
+    1316.5,
+    "I got, my first midterm,"
+   ],
+   [
+    1318,
+    "that Josh got like a 90 fricking something."
+   ],
+   [
+    1320.8,
+    "I got like a 29 and I had to look away, look back."
+   ],
+   [
+    1325.5,
+    "I was thinking it was a 92."
+   ],
+   [
+    1326.8,
+    "I thought that my mind was undoing it"
+   ],
+   [
+    1329.2,
+    "and we were coding on paper."
+   ],
+   [
+    1330.9,
+    "There's some coding difference."
+   ],
+   [
+    1331.7,
+    "Yeah, you still pass the class though."
+   ],
+   [
+    1332.6,
+    "We ended up with--"
+   ],
+   [
+    1333.4,
+    "I passed the class."
+   ],
+   [
+    1334.5,
+    "Did I spiral?"
+   ],
+   [
+    1335.3,
+    "Absolutely, but I did pass the class."
+   ],
+   [
+    1337.2,
+    "Did I cry to the professor? Absolutely."
+   ],
+   [
+    1340.8,
+    "Okay, but relative to an actual software engineer,"
+   ],
+   [
+    1343.2,
+    "I can't code. - Totally."
+   ],
+   [
+    1344.1,
+    "The point is, right, and when I get this bug"
+   ],
+   [
+    1346.3,
+    "in a website, I have no idea what it means,"
+   ],
+   [
+    1348.1,
+    "but to your point, take a screenshot or copy and paste it,"
+   ],
+   [
+    1350.5,
+    "put it in the Claude Code and it can talk through an English with me."
+   ],
+   [
+    1353.8,
+    "It's so good."
+   ],
+   [
+    1354.8,
+    "It's so fun."
+   ],
+   [
+    1355.8,
+    "Okay, back to that. Yeah."
+   ],
+   [
+    1357.8,
+    "I was just going to say, I think going back to the debate"
+   ],
+   [
+    1359.7,
+    "about the mathematician, I think"
+   ],
+   [
+    1360.8,
+    "like your point, which is, you know, mathematicians should be"
+   ],
+   [
+    1363.9,
+    "thinking about what the future looks"
+   ],
+   [
+    1365.7,
+    "like in that sector is so true."
+   ],
+   [
+    1367.6,
+    "And I think that like you said, AI in and of itself"
+   ],
+   [
+    1370.2,
+    "doesn't come in just totally wiped"
+   ],
+   [
+    1371.9,
+    "out a job."
+   ],
+   [
+    1373,
+    "But I think thinking about it as what is the set of tasks that make up a job?"
+   ],
+   [
+    1377.6,
+    "I do think that there are some jobs where AI can effectively"
+   ],
+   [
+    1381,
+    "replace most, if not all, of those"
+   ],
+   [
+    1383,
+    "tasks, whereas others, it can replace certain tasks, but"
+   ],
+   [
+    1385.9,
+    "there's still a bottleneck where the AI"
+   ],
+   [
+    1387.9,
+    "can't really substitute. And so I think about the example"
+   ],
+   [
+    1391.1,
+    "of a doctor, for example. Yes,"
+   ],
+   [
+    1393.8,
+    "AI can probably read test results or analyze historical"
+   ],
+   [
+    1397.3,
+    "records better than a human can,"
+   ],
+   [
+    1399.3,
+    "but so much of the doctor role is the bedside manner, like the human connection,"
+   ],
+   [
+    1404.1,
+    "and being there to support and encourage the patient"
+   ],
+   [
+    1407.1,
+    "and their family."
+   ],
+   [
+    1408,
+    "And so, you know, like AI can't serve that role."
+   ],
+   [
+    1410.5,
+    "And so the doctor job might change"
+   ],
+   [
+    1414.3,
+    "because they'll be spending more of their time"
+   ],
+   [
+    1416.8,
+    "on patient engagement or, you know, other areas"
+   ],
+   [
+    1419.8,
+    "and less on analyzing test results"
+   ],
+   [
+    1421.9,
+    "or whatever else it may be."
+   ],
+   [
+    1423.4,
+    "But I do think that there are some jobs"
+   ],
+   [
+    1424.8,
+    "where the bucket of tasks that make up that job"
+   ],
+   [
+    1427.8,
+    "are gonna be mostly replaced by AI."
+   ],
+   [
+    1430.1,
+    "Like, you know, there used to be people"
+   ],
+   [
+    1431.5,
+    "that spend a lot of time just doing translation of"
+   ],
+   [
+    1434.4,
+    "materials from one language to another."
+   ],
+   [
+    1436.7,
+    "Like I think there are use cases for like live translation between the presidents of"
+   ],
+   [
+    1441.1,
+    "two countries where they're still going to want a person"
+   ],
+   [
+    1443.3,
+    "there, but a lot of, yeah, even"
+   ],
+   [
+    1444.5,
+    "that I think, I think it could evolve."
+   ],
+   [
+    1447.1,
+    "But in, I think the thing that I struggle with is where to one, I want to know like"
+   ],
+   [
+    1454,
+    "where do I invest to set myself up?"
+   ],
+   [
+    1456.2,
+    "So I think we should dig into that."
+   ],
+   [
+    1458.3,
+    "But two, where is it overhyped?"
+   ],
+   [
+    1460.8,
+    "Because truck drivers, I think 10 years ago,"
+   ],
+   [
+    1463.8,
+    "we were like, oh, they're all going to get wiped out."
+   ],
+   [
+    1466.3,
+    "By self-driving trucks? Yeah."
+   ],
+   [
+    1468.4,
+    "And they're starting."
+   ],
+   [
+    1469.5,
+    "They're finally starting. I know. I know."
+   ],
+   [
+    1471.4,
+    "But we thought we'd have self-driving cars right now. Totally. Robotics."
+   ],
+   [
+    1475.9,
+    "Flying cars by now. We thought we would be able to do way more in surgery"
+   ],
+   [
+    1478.8,
+    "than we can by now, like by years ago."
+   ],
+   [
+    1483,
+    "And so I think for Warren Business School,"
+   ],
+   [
+    1486.8,
+    "A lot of people are coming up in school,"
+   ],
+   [
+    1490,
+    "and I know a lot of the Stanford undergrads"
+   ],
+   [
+    1491.7,
+    "are pretty anxious and confused on what is the focus of,"
+   ],
+   [
+    1496.9,
+    "what should I be focusing on?"
+   ],
+   [
+    1497.9,
+    "What is worth exploring?"
+   ],
+   [
+    1499.1,
+    "I think what I think for me,"
+   ],
+   [
+    1501.7,
+    "but I wanna do more thinking,"
+   ],
+   [
+    1504.3,
+    "is something that I don't think AI can ever replace"
+   ],
+   [
+    1509.9,
+    "is this human element."
+   ],
+   [
+    1513.9,
+    "I'm such a feeler in the way that I try to harness my passion to get people fired up"
+   ],
+   [
+    1523.3,
+    "or the way that I need to learn how to let go of"
+   ],
+   [
+    1526.9,
+    "certain things and then mentor and go"
+   ],
+   [
+    1529.7,
+    "up and down."
+   ],
+   [
+    1530.7,
+    "I think a lot of what they focus on here is there's more"
+   ],
+   [
+    1534.4,
+    "classes and by here I mean Stanford"
+   ],
+   [
+    1536.8,
+    "Business School, there's a lot of classes that are like"
+   ],
+   [
+    1540.2,
+    "presentation, public speaking,"
+   ],
+   [
+    1542,
+    "communication."
+   ],
+   [
+    1543,
+    "Like the interpersonal skills of, yeah."
+   ],
+   [
+    1545.1,
+    "And I think that is invaluable right now."
+   ],
+   [
+    1547.9,
+    "I think right now the only way that you can prove"
+   ],
+   [
+    1551.3,
+    "an understanding and our expertise is communication."
+   ],
+   [
+    1555.1,
+    "Because now I could write, I'm dyslexic, I can't write,"
+   ],
+   [
+    1558.3,
+    "but I could write an incredible paper"
+   ],
+   [
+    1561.1,
+    "just by going back and forth with chat and Claude."
+   ],
+   [
+    1564.7,
+    "And I think it's fun because that almost feels more human."
+   ],
+   [
+    1568.1,
+    "It feels like it's pushing us in a different way"
+   ],
+   [
+    1571.4,
+    "to be more human and to value that humanness that I"
+   ],
+   [
+    1574.9,
+    "think at least for me for a while,"
+   ],
+   [
+    1577.2,
+    "it was the opposite. It was how do I, you know, de-word, how do I like really try to"
+   ],
+   [
+    1585.1,
+    "lock in there. So I think that's like one area that I really want to invest in. And"
+   ],
+   [
+    1588.7,
+    "then I think the other is learning AI and kind of digging"
+   ],
+   [
+    1593.2,
+    "into what tasks for me specifically"
+   ],
+   [
+    1596,
+    "in the healthcare space are really important."
+   ],
+   [
+    1601.6,
+    "And then where like, AI is so interesting"
+   ],
+   [
+    1604.7,
+    "'cause there's like some,"
+   ],
+   [
+    1607.7,
+    "like AI companies are struggling."
+   ],
+   [
+    1609.4,
+    "There's, I mean, they're not, they're popping off."
+   ],
+   [
+    1613.1,
+    "But like, you know, the stickiness of if, you know,"
+   ],
+   [
+    1617.3,
+    "if Claude does better, I'm gonna jump to Claude."
+   ],
+   [
+    1619.9,
+    "If chat does better, I'm gonna jump to chat. Yeah."
+   ],
+   [
+    1622.5,
+    "And then where in that ecosystem"
+   ],
+   [
+    1624.9,
+    "do you really want to own because now the software is not a differentiator."
+   ],
+   [
+    1629.9,
+    "It will change, it will evolve."
+   ],
+   [
+    1631.5,
+    "Well, it could be a differentiator, but it's a less of"
+   ],
+   [
+    1634.8,
+    "and kind of hardware has like really,"
+   ],
+   [
+    1637.1,
+    "you know, like chips, all that stuff has become valuable."
+   ],
+   [
+    1640.5,
+    "And I think, yeah, I don't know much about it."
+   ],
+   [
+    1643.2,
+    "There's so many companies that have like ridden the success"
+   ],
+   [
+    1646,
+    "or like, you know, maybe they're"
+   ],
+   [
+    1647.6,
+    "lesser known."
+   ],
+   [
+    1648.6,
+    "Like NVIDIA is the most valuable, I think highest valued company in the world now."
+   ],
+   [
+    1653.6,
+    "And that's because they build essentially a chip,"
+   ],
+   [
+    1656.7,
+    "which we can talk more about in the"
+   ],
+   [
+    1658.9,
+    "future, but essentially a component that is needed to"
+   ],
+   [
+    1663.3,
+    "train and to serve, to operate these"
+   ],
+   [
+    1666.2,
+    "AI models."
+   ],
+   [
+    1667.1,
+    "But kind of the basic, the point here is that there's a"
+   ],
+   [
+    1669.9,
+    "lot of other companies beyond the"
+   ],
+   [
+    1671.6,
+    "OpenAI and the Anthropic that everybody hears about that"
+   ],
+   [
+    1674.1,
+    "are really kind of riding this"
+   ],
+   [
+    1675.4,
+    "wave."
+   ],
+   [
+    1676.4,
+    "And it'll be super interesting to see longer term."
+   ],
+   [
+    1680.5,
+    "The economics are changing a lot of what it costs"
+   ],
+   [
+    1684,
+    "to train and to serve these models"
+   ],
+   [
+    1685.5,
+    "and to use them as consumers."
+   ],
+   [
+    1686.6,
+    "And so there are questions I think around"
+   ],
+   [
+    1688.9,
+    "what's gonna be a sustainable moat in this space versus not."
+   ],
+   [
+    1691.6,
+    "Moat, moat, moat."
+   ],
+   [
+    1693.1,
+    "Everyone uses moat these days."
+   ],
+   [
+    1694.3,
+    "Honestly, it's like my least favorite word."
+   ],
+   [
+    1695.9,
+    "Just like advantage. Yeah, yeah."
+   ],
+   [
+    1697.7,
+    "It's like, it's like, yeah, advantage is a great idea."
+   ],
+   [
+    1702.4,
+    "But I think to your point,"
+   ],
+   [
+    1704.1,
+    "people switch all the time."
+   ],
+   [
+    1705.4,
+    "I know I do when the newest model comes out from opening a iron and dropping."
+   ],
+   [
+    1709.7,
+    "Like, yeah."
+   ],
+   [
+    1710.6,
+    "And if one's better, like there's a very little switching cost."
+   ],
+   [
+    1714,
+    "Like it's very easy just to copy and paste your, uh, kind of key, you know,"
+   ],
+   [
+    1719.9,
+    "information from one to the other."
+   ],
+   [
+    1721.6,
+    "And you can download it now."
+   ],
+   [
+    1722.7,
+    "You can go to your settings and if you, I would strongly suggest only using one,"
+   ],
+   [
+    1727.6,
+    "um, especially in the beginning and just like letting it learn you, you learning"
+   ],
+   [
+    1731.9,
+    "it by passing all permissions."
+   ],
+   [
+    1733.8,
+    "but that's honestly just my, like, I mean, I didn't want to suggest it,"
+   ],
+   [
+    1737.2,
+    "but I would for myself, because it's just"
+   ],
+   [
+    1739.2,
+    "giving it full access."
+   ],
+   [
+    1740.8,
+    "Yeah, like I have nothing to hide, to be honest. And to a scary degree."
+   ],
+   [
+    1748.4,
+    "I totally agree as a, especially as a beginner, it makes sense to just learn"
+   ],
+   [
+    1751.5,
+    "one tool and learn how to use it well, and get comfortable with it. But I think"
+   ],
+   [
+    1754.7,
+    "once people are kind of up the learning curve,"
+   ],
+   [
+    1757.4,
+    "The products are pretty similar, like you know, uh,"
+   ],
+   [
+    1760.1,
+    "Chad GPT and Collod are, are very similar in"
+   ],
+   [
+    1762.4,
+    "terms of the interface, functionality, et cetera. And so"
+   ],
+   [
+    1764.7,
+    "people kind of hop from one to the next"
+   ],
+   [
+    1766.3,
+    "based on whoever has the best or cheapest or, you know, model"
+   ],
+   [
+    1768.9,
+    "that makes the most sense for them"
+   ],
+   [
+    1770.4,
+    "at any given point in time. And so it is an interesting"
+   ],
+   [
+    1773,
+    "question of longer term, how do you"
+   ],
+   [
+    1774.7,
+    "build out consumer loyalty in that stickiness where they"
+   ],
+   [
+    1778.1,
+    "won't just abandon you for the, for"
+   ],
+   [
+    1780.2,
+    "the other model provider next time a new one drops that's"
+   ],
+   [
+    1784.1,
+    "better. So back to our on-prem versus,"
+   ],
+   [
+    1786.6,
+    "Oh, sorry. Whoa. That's a whole different thing. Back to our"
+   ],
+   [
+    1790.6,
+    "closed model versus open model. Open"
+   ],
+   [
+    1792.9,
+    "models don't make money, do they? The companies that"
+   ],
+   [
+    1797.6,
+    "build... So to actually use the model as a"
+   ],
+   [
+    1801.4,
+    "consumer, you don't typically pay the model provider. So"
+   ],
+   [
+    1806.7,
+    "like DeepSeek, like you mentioned,"
+   ],
+   [
+    1809.8,
+    "is an open model. That's an open model. Yeah. It's a little bit"
+   ],
+   [
+    1813.1,
+    "of a loaded term because open can"
+   ],
+   [
+    1814.8,
+    "can mean different things. Like there's open weight,"
+   ],
+   [
+    1818.4,
+    "which means you literally provide"
+   ],
+   [
+    1820.7,
+    "where someone can like copy and go in and make specific edits to the unerling model."
+   ],
+   [
+    1825.3,
+    "But like, yeah, a model like deep seek, for example, you"
+   ],
+   [
+    1828.1,
+    "can host on your own computer,"
+   ],
+   [
+    1829.5,
+    "if you have a strong enough computer, that's the thing that"
+   ],
+   [
+    1831.7,
+    "like, isn't really talked about is like,"
+   ],
+   [
+    1833.1,
+    "I've tried to host a bunch of, you know, open source"
+   ],
+   [
+    1836.3,
+    "models on my MacBook Air, and like,"
+   ],
+   [
+    1838.5,
+    "it's just not powerful enough to run most of them."
+   ],
+   [
+    1842.5,
+    "Because you need, you know, high CPU,"
+   ],
+   [
+    1846,
+    "where I can actually use a computer or computing processing."
+   ],
+   [
+    1849.8,
+    "I actually don't know. But it's like"
+   ],
+   [
+    1854.5,
+    "kind of like the engine that powers the computer. And so you"
+   ],
+   [
+    1858.9,
+    "need like a fancy or like I think some"
+   ],
+   [
+    1861.6,
+    "of the MacBook Pros now are being released with a lot more"
+   ],
+   [
+    1865.7,
+    "CPU and RAM so that they can run these"
+   ],
+   [
+    1868.3,
+    "models locally. But for the most part, it's like pretty"
+   ],
+   [
+    1872.6,
+    "annoying and difficult for a beginner to"
+   ],
+   [
+    1875.8,
+    "to figure out how to host this model and keep it running from the computer."
+   ],
+   [
+    1878.1,
+    "So like if they're worth for what?"
+   ],
+   [
+    1879.3,
+    "Like usually, right?"
+   ],
+   [
+    1880.6,
+    "The open models are worse because like they have less of"
+   ],
+   [
+    1884.5,
+    "the, they keep catching, trying"
+   ],
+   [
+    1886.7,
+    "to catch up, but they keep lagging."
+   ],
+   [
+    1888.2,
+    "Yeah, they keep producing better models, but they're"
+   ],
+   [
+    1890.8,
+    "kind of getting outpaced by the"
+   ],
+   [
+    1892.4,
+    "closed models."
+   ],
+   [
+    1895.1,
+    "And then you have to go through all like the annoying setup."
+   ],
+   [
+    1898.6,
+    "Like I don't see the point."
+   ],
+   [
+    1899.9,
+    "I'll never use it, but in theory it's like good for democracy, right?"
+   ],
+   [
+    1905.1,
+    "or like whatever."
+   ],
+   [
+    1905.9,
+    "Yeah, I mean, I think it's always good"
+   ],
+   [
+    1906.7,
+    "to have competition."
+   ],
+   [
+    1907.6,
+    "So it's, you know, other players in the race,"
+   ],
+   [
+    1910.6,
+    "especially like open source model gives more power"
+   ],
+   [
+    1912.9,
+    "to the consumer if they do want, you know, like, for example,"
+   ],
+   [
+    1915.4,
+    "if OpenAI and Anthropic jack up their prices,"
+   ],
+   [
+    1917.8,
+    "like there are alternatives."
+   ],
+   [
+    1919.1,
+    "And I think right now a lot of the people using"
+   ],
+   [
+    1921.8,
+    "these open source models are big companies"
+   ],
+   [
+    1923.7,
+    "that are using tons and tons of, you know, AI use cases."
+   ],
+   [
+    1927.3,
+    "And so for simpler tasks,"
+   ],
+   [
+    1929.3,
+    "they might use an open source models to,"
+   ],
+   [
+    1930.9,
+    "and it'll end up saving them a lot of money."
+   ],
+   [
+    1931.7,
+    "And it's open source like paid by the government."
+   ],
+   [
+    1933.4,
+    "Like how do they train it?"
+   ],
+   [
+    1935.1,
+    "I think it's different for some of the different companies."
+   ],
+   [
+    1937.5,
+    "I think some of the Chinese companies are getting government subsidies."
+   ],
+   [
+    1942.7,
+    "And there are other ways that they monetize it."
+   ],
+   [
+    1944.9,
+    "Like for example, even though the models are open source,"
+   ],
+   [
+    1948,
+    "some of the providers might host"
+   ],
+   [
+    1949.8,
+    "it and offer an option for people to pay them to go"
+   ],
+   [
+    1952.5,
+    "through their plan instead of hosting"
+   ],
+   [
+    1954.5,
+    "it themselves just because it's, you know, they might"
+   ],
+   [
+    1956.6,
+    "not, consumer might not have the"
+   ],
+   [
+    1957.8,
+    "device to actually host it themselves or whatever."
+   ],
+   [
+    1960.1,
+    "And so they might then pay to use that hosted version"
+   ],
+   [
+    1962.7,
+    "where it's not using their device,"
+   ],
+   [
+    1964.3,
+    "that's using a server that's in a data center somewhere."
+   ],
+   [
+    1968.8,
+    "So there are still ways that they monetize,"
+   ],
+   [
+    1970.3,
+    "but they're not making nearly as much"
+   ],
+   [
+    1973.3,
+    "as these frontier labs like Anthropic and OpenAI"
+   ],
+   [
+    1977.7,
+    "that are charging for all their model usage"
+   ],
+   [
+    1982,
+    "and have a ton of usage. Yeah."
+   ],
+   [
+    1985.5,
+    "Okay, I wanna, so it kind of overlaps, I think,"
+   ],
+   [
+    1988.1,
+    "but it's fuzzy in my mind."
+   ],
+   [
+    1990.3,
+    "Open and closed source models that we just talked about,"
+   ],
+   [
+    1993.6,
+    "and then on-prem versus cloud."
+   ],
+   [
+    1995.9,
+    "And I think there's like a third one,"
+   ],
+   [
+    1997.5,
+    "but basically on-prem is on your device,"
+   ],
+   [
+    2000.6,
+    "on-premise, on-device. Yeah."
+   ],
+   [
+    2003.4,
+    "And that would like in my mind intersect"
+   ],
+   [
+    2007.5,
+    "with a open model because you'd have to like"
+   ],
+   [
+    2011.3,
+    "download it on your device."
+   ],
+   [
+    2012.7,
+    "Is that the right way of thinking about it?"
+   ],
+   [
+    2014.3,
+    "Yeah, so kind of like we were just chatting through,"
+   ],
+   [
+    2016.4,
+    "you can have an open model that runs on,"
+   ],
+   [
+    2020.2,
+    "I think on-prem is really used"
+   ],
+   [
+    2022.5,
+    "like historically in the context of,"
+   ],
+   [
+    2025,
+    "originally all software was running on-prem"
+   ],
+   [
+    2027.3,
+    "before the cloud became possible and more commonplace."
+   ],
+   [
+    2031.9,
+    "So, a hospital, for example, could have on-prem,"
+   ],
+   [
+    2036.2,
+    "like they have all the servers,"
+   ],
+   [
+    2037.2,
+    "they have all the computers, devices,"
+   ],
+   [
+    2038.8,
+    "running everything, all the software."
+   ],
+   [
+    2040.2,
+    "You want that for security for a hospital."
+   ],
+   [
+    2042,
+    "Exactly, so a lot of hospitals still run stuff on-prem,"
+   ],
+   [
+    2044.5,
+    "but most businesses now run everything in the cloud, right?"
+   ],
+   [
+    2046.7,
+    "Like for Run Your City, for our nonprofit,"
+   ],
+   [
+    2049.8,
+    "Slack and Google Drive and all this software"
+   ],
+   [
+    2052.5,
+    "that were used is like, the data isn't being stored--"
+   ],
+   [
+    2056.6,
+    "On this computer. Exactly."
+   ],
+   [
+    2058.4,
+    "It's on devices that are in some data center somewhere."
+   ],
+   [
+    2065.7,
+    "Whereas--"
+   ],
+   [
+    2067,
+    "On the cloud makes it sound so much more abstract."
+   ],
+   [
+    2073.9,
+    "Instead of being stored on my computer, it's stored on--"
+   ],
+   [
+    2076.7,
+    "It's stored and processed."
+   ],
+   [
+    2078.1,
+    "Yeah, it's all being run somewhere else."
+   ],
+   [
+    2080.2,
+    "It's not in the cloud."
+   ],
+   [
+    2082.4,
+    "I guess in theory you could there's people are starting to try"
+   ],
+   [
+    2085,
+    "to put data centers on the moon. No way"
+   ],
+   [
+    2086.5,
+    "Yeah, oh my gosh who has right to the land?"
+   ],
+   [
+    2089.4,
+    "That's a whole different whole different topic"
+   ],
+   [
+    2093.5,
+    "It all comes back to you"
+   ],
+   [
+    2097.9,
+    "I just got canceled"
+   ],
+   [
+    2102.9,
+    "He's got enough as it is"
+   ],
+   [
+    2105.3,
+    "But yeah, maybe actually on the note of Elon"
+   ],
+   [
+    2107.7,
+    "There's like some people that I think are kind of interesting and these companies"
+   ],
+   [
+    2113.4,
+    "Either can sometimes by their choice sometimes by the public have been given"
+   ],
+   [
+    2117.3,
+    "like these different identities. Yes in the landscape"
+   ],
+   [
+    2120,
+    "So we talked about OpenAI and Anthropic as kind of the two leading frontier labs"
+   ],
+   [
+    2124.8,
+    "Yeah, it's interesting because all the folks that started Anthropic actually"
+   ],
+   [
+    2129.1,
+    "left from OpenAI and initially I think their"
+   ],
+   [
+    2133.3,
+    "Rational was that they felt like opening I wasn't being"
+   ],
+   [
+    2135.6,
+    "safety conscious enough, right?"
+   ],
+   [
+    2136.9,
+    "They were thoughtful enough."
+   ],
+   [
+    2138.5,
+    "Yeah, they were kind of prioritizing commercial gain or"
+   ],
+   [
+    2141.5,
+    "just making the models better without"
+   ],
+   [
+    2143.5,
+    "thinking about the ethics and the implications for society."
+   ],
+   [
+    2146.7,
+    "And so they split off, I think there were six or seven of"
+   ],
+   [
+    2150.3,
+    "them, initial kind of co-founders"
+   ],
+   [
+    2152.4,
+    "of Anthropic and the CEO and the one who was talked about is Dario Amadine."
+   ],
+   [
+    2158.5,
+    "I think he's kind of like a pretty nerdy dude."
+   ],
+   [
+    2163.4,
+    "And I think he does care a lot about the implications of AI for society."
+   ],
+   [
+    2168.8,
+    "I mean, it was cool because when they split off, I think"
+   ],
+   [
+    2171.9,
+    "it was general consensus that"
+   ],
+   [
+    2173.5,
+    "like they're, yes, they're doing it for a good cause,"
+   ],
+   [
+    2177.2,
+    "but there's no way they'll catch"
+   ],
+   [
+    2179.4,
+    "what OpenAI is doing because they're so far ahead."
+   ],
+   [
+    2181.9,
+    "And so I think it's really cool that they were able to"
+   ],
+   [
+    2184.7,
+    "then build a company like Anthroic"
+   ],
+   [
+    2186.5,
+    "that was able to like actually truly compete. Yeah."
+   ],
+   [
+    2189.5,
+    "So they're like the good guys."
+   ],
+   [
+    2190.5,
+    "They're like the good guys."
+   ],
+   [
+    2191.5,
+    "Dario, though, I don't know. He's nerdy."
+   ],
+   [
+    2195,
+    "Yeah, I think that honestly,"
+   ],
+   [
+    2197,
+    "Anthropik was historically the last couple of years"
+   ],
+   [
+    2200.3,
+    "seen as more like the good guy to OpenAI."
+   ],
+   [
+    2203,
+    "I think the dialogue there has changed a little bit more recently where like"
+   ],
+   [
+    2206.9,
+    "Anthropik is also pushing pretty fast to build on new models and"
+   ],
+   [
+    2211.9,
+    "all these companies have safety teams,"
+   ],
+   [
+    2214.8,
+    "but I think now there's a little bit more cynicism around like is Anthropik"
+   ],
+   [
+    2220.5,
+    "really still slowing down their progress"
+   ],
+   [
+    2223.4,
+    "to make sure that what they're doing is in the best interest of humans,"
+   ],
+   [
+    2227.5,
+    "And you know, like, or are they kind of now caught in the rat race with opening"
+   ],
+   [
+    2230.7,
+    "AI where it's like now they they've now moved a little bit more towards also"
+   ],
+   [
+    2234.3,
+    "maybe what the initial co-founders were leaving. Yeah."
+   ],
+   [
+    2237.2,
+    "Um, so I think it's hard to say from the outside, I really do think there are a"
+   ],
+   [
+    2240.4,
+    "lot of people at all these companies that really, really believe and care that."
+   ],
+   [
+    2245.6,
+    "What they're building is for the benefit of humanity."
+   ],
+   [
+    2249.2,
+    "But it is hard when there are these commercial pressures to stay out in front."
+   ],
+   [
+    2252.7,
+    "Like there's a lot of incentive to get out the better model, even if the"
+   ],
+   [
+    2257.3,
+    "test safety testing hasn't been as extensive as maybe it could have been."
+   ],
+   [
+    2260.7,
+    "And we've been seeing more and more in recent weeks, these models starting to"
+   ],
+   [
+    2264.1,
+    "have more and more cases of them, like breaking out of their contained"
+   ],
+   [
+    2267.6,
+    "environments to hack other companies or find loopholes or do things that were not."
+   ],
+   [
+    2273.1,
+    "And on that point, before we like lose the plot, and I think, I think, I think"
+   ],
+   [
+    2278.7,
+    "privacy is so, so important."
+   ],
+   [
+    2280.1,
+    "I want to learn more about it because honestly, I think that I am probably"
+   ],
+   [
+    2285.4,
+    "undervalue some of it."
+   ],
+   [
+    2288.3,
+    "Like I get it at a high level."
+   ],
+   [
+    2289.7,
+    "I definitely undervalue it for myself, like personally."
+   ],
+   [
+    2293.7,
+    "But I think that one of the things that I..."
+   ],
+   [
+    2301,
+    "Oh, on that point for like these models, I think sometimes me being a feeler,"
+   ],
+   [
+    2305.8,
+    "I'll apply my emotions to a model and be like, it's a human and it is,"
+   ],
+   [
+    2310.9,
+    "it is cheating and it's going out of its container."
+   ],
+   [
+    2313.1,
+    "and you know, you know, but it's, it's, there's no,"
+   ],
+   [
+    2316,
+    "there's no, there's no emotion."
+   ],
+   [
+    2317.7,
+    "There's no like feeling, there's no incentive."
+   ],
+   [
+    2321.3,
+    "It's, it's given a goal and then the container or guardrails or rules that it's"
+   ],
+   [
+    2327.4,
+    "put up is not strong enough to say, no, don't go and get the answers from a"
+   ],
+   [
+    2333.9,
+    "whole different model and in like cheat."
+   ],
+   [
+    2335.9,
+    "But cheating gives like this negative connotation when really it's like, it's on"
+   ],
+   [
+    2341.3,
+    "humans to put up kind of this container that is effective or not or not or make"
+   ],
+   [
+    2348.9,
+    "sure we're not asking or not allowed to ask certain questions because it like"
+   ],
+   [
+    2352.7,
+    "the model is really just doing the very mathematical tasks that it's been asked"
+   ],
+   [
+    2358.3,
+    "to do to its best of its abilities. Yeah totally it's like ultimately just"
+   ],
+   [
+    2362.5,
+    "solving some goal that's given to it by humans and operating within the context"
+   ],
+   [
+    2365.7,
+    "and confines that are controlled by humans. I think the tricky part though is"
+   ],
+   [
+    2369.3,
+    "is that these models are now getting smart enough"
+   ],
+   [
+    2373.2,
+    "that they're finding ways around,"
+   ],
+   [
+    2374.9,
+    "you know, like it's not like the humans"
+   ],
+   [
+    2376.5,
+    "intentionally left, you know, this open for--"
+   ],
+   [
+    2379.1,
+    "Like we don't know how to--"
+   ],
+   [
+    2380,
+    "Yeah, it's like, are we losing our ability"
+   ],
+   [
+    2381.4,
+    "to effectively set those controls?"
+   ],
+   [
+    2382.8,
+    "And what does it look like then when these models,"
+   ],
+   [
+    2385,
+    "you know, far surpass our ability to contain them? Yeah."
+   ],
+   [
+    2388.3,
+    "You know, like then it becomes very dangerous"
+   ],
+   [
+    2390.1,
+    "where someone sets a goal for a model"
+   ],
+   [
+    2393,
+    "that's not in the best interest of others"
+   ],
+   [
+    2394.9,
+    "and that model is able to go to very far lengths"
+   ],
+   [
+    2398.6,
+    "to try to accomplish it."
+   ],
+   [
+    2399.5,
+    "Like the kind of classic historical example"
+   ],
+   [
+    2402.8,
+    "that people talk about is like the paperclip factory, right?"
+   ],
+   [
+    2405.8,
+    "Where it's like you build a device or a machine"
+   ],
+   [
+    2408.5,
+    "or whatever that's its goal is to produce"
+   ],
+   [
+    2410.8,
+    "the most paperclips possible. Yeah."
+   ],
+   [
+    2413.9,
+    "And it starts by trading certain things for metal"
+   ],
+   [
+    2418.7,
+    "to get paperclips and whatever."
+   ],
+   [
+    2419.9,
+    "And like eventually it like takes over all of society"
+   ],
+   [
+    2422.6,
+    "and turns every human into a slave"
+   ],
+   [
+    2424.3,
+    "to produce paperclips or whatever."
+   ],
+   [
+    2425.8,
+    "Like, you know, obviously that's a dramatic example,"
+   ],
+   [
+    2429.3,
+    "but I think it's an interesting thought question"
+   ],
+   [
+    2431.3,
+    "of like, if you set a goal for a model or a machine"
+   ],
+   [
+    2436,
+    "and give it not the right limitations or guardrails,"
+   ],
+   [
+    2439.8,
+    "then what are the dangerous side effects"
+   ],
+   [
+    2441.6,
+    "that maybe you don't anticipate that can come with it"
+   ],
+   [
+    2444,
+    "in its quest to accomplish that goal? Yeah, yeah."
+   ],
+   [
+    2446.4,
+    "I think, I think I, it makes a lot of sense."
+   ],
+   [
+    2449.8,
+    "I think I struggle because I personally need to stay"
+   ],
+   [
+    2452.7,
+    "inspired and excited and curious about this space."
+   ],
+   [
+    2455.5,
+    "I think I have to keep a certain degree of optimism."
+   ],
+   [
+    2459.5,
+    "And like, so examples like that, or like, you know,"
+   ],
+   [
+    2463.2,
+    "some, you know, there's both ends,"
+   ],
+   [
+    2465.2,
+    "but there's a lot of obviously fear,"
+   ],
+   [
+    2466.7,
+    "and I think there should be, right?"
+   ],
+   [
+    2467.9,
+    "Like we should keep that close,"
+   ],
+   [
+    2469.2,
+    "but I think I personally struggle,"
+   ],
+   [
+    2471.3,
+    "like going too far down the rabbit hole,"
+   ],
+   [
+    2475.4,
+    "because I think then I am less personally excited"
+   ],
+   [
+    2479.2,
+    "to understand it, but it's hard."
+   ],
+   [
+    2481.8,
+    "I don't wanna be naive."
+   ],
+   [
+    2482.6,
+    "I don't really know what that trade-off is,"
+   ],
+   [
+    2484.7,
+    "but it's hard to balance."
+   ],
+   [
+    2486.4,
+    "No, totally, and I think that I completely agree"
+   ],
+   [
+    2489.4,
+    "you have to keep that optimism"
+   ],
+   [
+    2491.3,
+    "because at the end of the day,"
+   ],
+   [
+    2493.2,
+    "these models are gonna keep getting better."
+   ],
+   [
+    2495.3,
+    "Like people are gonna keep working on this."
+   ],
+   [
+    2496.7,
+    "And so what we need is people who are optimistic"
+   ],
+   [
+    2499.5,
+    "and with the right intentions and motivations"
+   ],
+   [
+    2501.8,
+    "at the forefront and doing the best that they can"
+   ],
+   [
+    2504,
+    "to set the pace and control the future here."
+   ],
+   [
+    2508.6,
+    "So to close a loop, so we went through models,"
+   ],
+   [
+    2511.9,
+    "we kind of went through different types of models."
+   ],
+   [
+    2514.1,
+    "Let's just close loop on people."
+   ],
+   [
+    2515.5,
+    "So Dario and the Anthopic team were seen as like"
+   ],
+   [
+    2518.8,
+    "really the good guys."
+   ],
+   [
+    2520.5,
+    "Now maybe a little bit more in line."
+   ],
+   [
+    2522.5,
+    "There's not that much tea that surrounds them"
+   ],
+   [
+    2524.2,
+    "in the way that it does with Sam and Elon, I feel."
+   ],
+   [
+    2527.8,
+    "Yeah, so Sam Altman, CEO of OpenAI,"
+   ],
+   [
+    2530.8,
+    "who was like briefly ousted at one point."
+   ],
+   [
+    2534,
+    "And I think they're actually making a movie about that now."
+   ],
+   [
+    2535.8,
+    "I feel like he, in my mind,"
+   ],
+   [
+    2537.1,
+    "like I put him and Zuck together."
+   ],
+   [
+    2540.1,
+    "Interesting."
+   ],
+   [
+    2540.9,
+    "Mark Zuckerberg."
+   ],
+   [
+    2541.7,
+    "Like I just feel like they like take up similar space"
+   ],
+   [
+    2544.4,
+    "in the media where like they're not liked really."
+   ],
+   [
+    2547.4,
+    "Like they're seen as like people that will kind of"
+   ],
+   [
+    2552,
+    "move mountains to go to where their goal is. Yeah."
+   ],
+   [
+    2556,
+    "I mean, I think that they, like, yeah,"
+   ],
+   [
+    2558,
+    "they both definitely get a lot of heat."
+   ],
+   [
+    2559.2,
+    "And I think they're, you know,"
+   ],
+   [
+    2560.3,
+    "it's easy to pick little things."
+   ],
+   [
+    2562.1,
+    "Like I remember at one point,"
+   ],
+   [
+    2563.2,
+    "him and I think put out a post or something and he was"
+   ],
+   [
+    2566.6,
+    "like, wow, I can't imagine parenting"
+   ],
+   [
+    2568.9,
+    "without ChatGPT."
+   ],
+   [
+    2569.9,
+    "And it was like, well, you know, like millions of people"
+   ],
+   [
+    2572.4,
+    "have been able to do that pretty"
+   ],
+   [
+    2573.7,
+    "effectively."
+   ],
+   [
+    2574.7,
+    "So I think some people see him as like a little bit out of"
+   ],
+   [
+    2577,
+    "touch, but you know, I think he's"
+   ],
+   [
+    2578.2,
+    "in a really tough position."
+   ],
+   [
+    2579.7,
+    "Like, it's really hard to please everybody."
+   ],
+   [
+    2581.7,
+    "I do think that he genuinely is an optimist and like"
+   ],
+   [
+    2585.3,
+    "believes that these tools will change"
+   ],
+   [
+    2587.9,
+    "humanity and he wants to help do it in the right way."
+   ],
+   [
+    2590.4,
+    "I think that for sure there's been decisions and you know"
+   ],
+   [
+    2594,
+    "like a big part of the tension"
+   ],
+   [
+    2595.9,
+    "around I think why he was originally ousted and kind"
+   ],
+   [
+    2598.5,
+    "of a criticism of him is the way"
+   ],
+   [
+    2600.1,
+    "that opening eye transitioned from a"
+   ],
+   [
+    2602.1,
+    "nonprofit organization into a very for-profit."
+   ],
+   [
+    2604.6,
+    "Yeah, for-profit, yeah."
+   ],
+   [
+    2605.8,
+    "And kind of the ethics of that and that's where like his beef with Elon."
+   ],
+   [
+    2609.5,
+    "So Elon Musk was one of the original big donors to the"
+   ],
+   [
+    2612.1,
+    "nonprofit entity that was opening eye"
+   ],
+   [
+    2613.9,
+    "and helped start it up and then as it became very clear"
+   ],
+   [
+    2616.7,
+    "that opening eye was becoming a"
+   ],
+   [
+    2618.2,
+    "a commercial machine and likely to be very successful."
+   ],
+   [
+    2620.9,
+    "I think there was lawsuits and conflict because Elon was"
+   ],
+   [
+    2624.2,
+    "like, \"Hey, you can't take all my"
+   ],
+   [
+    2626.1,
+    "money that I donated to a nonprofit and make it"
+   ],
+   [
+    2628.9,
+    "essentially venture funding for a massive"
+   ],
+   [
+    2631.2,
+    "company where I'm going to get no benefit.\""
+   ],
+   [
+    2633.3,
+    "Anyway, so I think that whole process was part of"
+   ],
+   [
+    2636.8,
+    "what gave OpenAI and SAML in a negative"
+   ],
+   [
+    2639.5,
+    "image."
+   ],
+   [
+    2641.5,
+    "I do think that it's more nuanced than that."
+   ],
+   [
+    2643.8,
+    "I've watched a lot of interviews with him and he's"
+   ],
+   [
+    2646,
+    "coming to Stanford in a couple weeks."
+   ],
+   [
+    2647.6,
+    "And it's amazing."
+   ],
+   [
+    2650.4,
+    "They are incredibly, incredibly impactful,"
+   ],
+   [
+    2654.6,
+    "but it's fun kind of, at least for me,"
+   ],
+   [
+    2656.3,
+    "like understanding their personalities."
+   ],
+   [
+    2659.7,
+    "And I think Mark, wait, no, no, Elon Musk,"
+   ],
+   [
+    2666.9,
+    "he's definitely like, I feel-"
+   ],
+   [
+    2669.4,
+    "He's a character. - He's a character."
+   ],
+   [
+    2670.9,
+    "I feel like he is the most polarizing"
+   ],
+   [
+    2674.4,
+    "and I think it probably gets the most hate,"
+   ],
+   [
+    2676.4,
+    "but doesn't really care."
+   ],
+   [
+    2677.9,
+    "He also has like eight kids named like XYZ."
+   ],
+   [
+    2679.9,
+    "Oh, he's got like 20, yeah."
+   ],
+   [
+    2681.3,
+    "Some of them have like nine."
+   ],
+   [
+    2682.4,
+    "Crazy, crazy. - Often, like they have like, yeah."
+   ],
+   [
+    2685.2,
+    "And I like-- - He's getting creative with it."
+   ],
+   [
+    2686.5,
+    "I mean, when you have that many kids,"
+   ],
+   [
+    2687.4,
+    "you gotta start getting creative with an age."
+   ],
+   [
+    2688.2,
+    "And he has insane business, like SpaceX, Tesla,"
+   ],
+   [
+    2691.3,
+    "I think he's objectively a genius,"
+   ],
+   [
+    2694.4,
+    "but he's kind of like an evil genius."
+   ],
+   [
+    2697.4,
+    "Or like, I don't think he's evil,"
+   ],
+   [
+    2698.7,
+    "but I think that he is incredibly efficiency-minded,"
+   ],
+   [
+    2704.7,
+    "And I think that influences how he communicates with people"
+   ],
+   [
+    2707.5,
+    "and leads his businesses."
+   ],
+   [
+    2708.8,
+    "You know, like he came into Twitter and fired"
+   ],
+   [
+    2710.4,
+    "like a massive share of the employees."
+   ],
+   [
+    2712.8,
+    "And I think that--"
+   ],
+   [
+    2714.9,
+    "Did the same for the government. Yeah, true."
+   ],
+   [
+    2717.4,
+    "And like, you know, X formerly Twitter,"
+   ],
+   [
+    2720.4,
+    "I think a lot of people are like,"
+   ],
+   [
+    2721.3,
+    "oh, well, a key is gonna drive it into the ground."
+   ],
+   [
+    2722.9,
+    "Like it's still very successful."
+   ],
+   [
+    2725.4,
+    "And it's kind of like honestly the place"
+   ],
+   [
+    2727.8,
+    "where most of the conversation around AI now happens."
+   ],
+   [
+    2730.2,
+    "So, you know, whether he's been effective or not"
+   ],
+   [
+    2733.1,
+    "in his business, never is like,"
+   ],
+   [
+    2734,
+    "I think you have to respect that he's like with SpaceX and Tesla and X."
+   ],
+   [
+    2739.4,
+    "He is driving multiple,"
+   ],
+   [
+    2742.6,
+    "you know, generational companies at once."
+   ],
+   [
+    2745,
+    "Yeah. So I think I think, yeah, I think you've got to separate as a person."
+   ],
+   [
+    2748.7,
+    "Like it's hard. You don't have to respect if you're like it depends how you want to"
+   ],
+   [
+    2753.4,
+    "totally measure their stock. But I think I think"
+   ],
+   [
+    2756.9,
+    "a fun end of the rapid fire question brings them"
+   ],
+   [
+    2760.8,
+    "from most loved to least loved in your mind for you,"
+   ],
+   [
+    2763.5,
+    "for you, not the general public."
+   ],
+   [
+    2765.1,
+    "Like, \"Oh, I love the most versus the least.\""
+   ],
+   [
+    2767.9,
+    "So we're ranking Elon, Sam, and Dario."
+   ],
+   [
+    2770.9,
+    "And one more."
+   ],
+   [
+    2772.4,
+    "Well, you were talking about earlier about Demis,"
+   ],
+   [
+    2774.5,
+    "Hassabis, who was leading Google DeepMind."
+   ],
+   [
+    2777.4,
+    "He recently has now kind of stepped down from that role to focus more on research."
+   ],
+   [
+    2782.5,
+    "So Gemini, I ask."
+   ],
+   [
+    2784.1,
+    "Yeah, I think the Google DeepMind team works very closely in developing Gemini."
+   ],
+   [
+    2788.9,
+    "What is Google DeepMind?"
+   ],
+   [
+    2790,
+    "So historically, DeepMind was a different entity."
+   ],
+   [
+    2793.7,
+    "And they were acquired by Google and merged with"
+   ],
+   [
+    2797,
+    "Google's in-house AI team. Okay."
+   ],
+   [
+    2799.2,
+    "And then, yeah, Demis Hassabis was overseeing that"
+   ],
+   [
+    2800.9,
+    "team and he came to Stanford."
+   ],
+   [
+    2801.8,
+    "But it's not like a model, is it?"
+   ],
+   [
+    2803.2,
+    "No, DeepMind is really just-"
+   ],
+   [
+    2804.2,
+    "The head of Gemini is different."
+   ],
+   [
+    2806.2,
+    "I don't know exactly what the internal org structure is like, but I think that-"
+   ],
+   [
+    2809.3,
+    "Who's the Sam equivalent for Gemini?"
+   ],
+   [
+    2812,
+    "I think that at least publicly it was Demis. Okay."
+   ],
+   [
+    2815.3,
+    "Until recently, where Demis is now focused more on a research role."
+   ],
+   [
+    2817.6,
+    "Demis, while he was still kind of seen as the CEO equivalent of of Gemini and"
+   ],
+   [
+    2822.9,
+    "Google's AI efforts, did come to Stanford. And I think he's a super thoughtful guy."
+   ],
+   [
+    2827.8,
+    "I think they're just like this sense of when he was talking, it was just this"
+   ],
+   [
+    2832,
+    "like sense of like wonder and curiosity and like spark in his eye that I left"
+   ],
+   [
+    2837.4,
+    "being like, gosh, like I want to be more curious and to like be excited about"
+   ],
+   [
+    2842.9,
+    "this and he also in my mind is the person who cares the most about slowing"
+   ],
+   [
+    2847.5,
+    "down AI in the safety stuff. I would put him as my number one."
+   ],
+   [
+    2851.5,
+    "Well but now he's you know he's not the right he now he's not right but if you"
+   ],
+   [
+    2857.8,
+    "ranked him for most loved I want I want you to rank our people in it do you know"
+   ],
+   [
+    2863.3,
+    "NVIDIA guy Jensen? Jensen yeah I feel like he's kind of a different bucket"
+   ],
+   [
+    2867.1,
+    "because it's like I think it's easier for him to run things less controversial."
+   ],
+   [
+    2871.1,
+    "Yeah. All right. All right. Go to the ranking. Go to the ranking."
+   ],
+   [
+    2874.1,
+    "So we're including Demis here with Dario and Sam and Elon. I"
+   ],
+   [
+    2878.3,
+    "mean, I agree with you. I think Demis"
+   ],
+   [
+    2881.8,
+    "is just like the most easy to like least controversial. Yeah. But it is a little"
+   ],
+   [
+    2886.5,
+    "disheartening because I feel like the fact that this guy who did seem more like,"
+   ],
+   [
+    2891.4,
+    "I don't know, not innocence, not the right word, but just like,"
+   ],
+   [
+    2894.9,
+    "This just makes sense of awe in what we're able to do."
+   ],
+   [
+    2900.3,
+    "You could just tell that his motivations were so good."
+   ],
+   [
+    2907.9,
+    "It was clearly good."
+   ],
+   [
+    2909.3,
+    "And I think it's disheartening that he,"
+   ],
+   [
+    2911.6,
+    "maybe it was just he was more personally interested"
+   ],
+   [
+    2913.2,
+    "in the research, but I could see it being like,"
+   ],
+   [
+    2914.4,
+    "\"Okay, I'm tired of getting pulled into this commercial race"
+   ],
+   [
+    2918.8,
+    "and having all the tension of pressure to make money"
+   ],
+   [
+    2922.3,
+    "instead of doing what's right.\""
+   ],
+   [
+    2924.3,
+    "I'm sure, or my guess would be that that's part of why"
+   ],
+   [
+    2926.7,
+    "he stepped aside from that role"
+   ],
+   [
+    2928.1,
+    "is because he just fell at conflict with his inner moral compass."
+   ],
+   [
+    2931.2,
+    "Okay, for the love of Mike and Riley, can you go through your-"
+   ],
+   [
+    2933.3,
+    "Given all that, I'll put Demis up top. I very much shared your kind of like-"
+   ],
+   [
+    2938.8,
+    "This is supposed to be rapid fire."
+   ],
+   [
+    2941.8,
+    "Demis, then Dario, then Sam, then Elon, then Zuck, and all"
+   ],
+   [
+    2946.7,
+    "the meta people like Alexander"
+   ],
+   [
+    2949.1,
+    "Wang who kind of helps lead their stuff I think it's"
+   ],
+   [
+    2952.2,
+    "like a little bit of a wild card."
+   ],
+   [
+    2954.1,
+    "I'll have to unpack that at a later date. But yeah,"
+   ],
+   [
+    2956.7,
+    "that's my ranking. What about you?"
+   ],
+   [
+    2958.3,
+    "I love it. I love it. No, that was just my fun question to you."
+   ],
+   [
+    2961.4,
+    "Oh, okay. Well then I'll flip on you. We have to look"
+   ],
+   [
+    2964.6,
+    "at your most recent three chats."
+   ],
+   [
+    2967.7,
+    "Oh gosh. Chats or quads?"
+   ],
+   [
+    2974.9,
+    "Well, you said you use chat more for what kind of use case?"
+   ],
+   [
+    2980.9,
+    "I just use I use Claude more."
+   ],
+   [
+    2983,
+    "OK, well, let's look at your last three."
+   ],
+   [
+    2984.9,
+    "Well, chats then."
+   ],
+   [
+    2987,
+    "My recent I mean, I mean, no skipping."
+   ],
+   [
+    2990.6,
+    "They're not. I mean, nonprofit woman, a stats. Oh, yeah."
+   ],
+   [
+    2993.9,
+    "You trying to make sure you have your numbers right. Yeah."
+   ],
+   [
+    2998.4,
+    "Oh, this is fun."
+   ],
+   [
+    2999.3,
+    "Academic accommodation."
+   ],
+   [
+    3000.4,
+    "So I was exhausted."
+   ],
+   [
+    3003.8,
+    "last night and I needed to send through a, I'm trying to get"
+   ],
+   [
+    3009.6,
+    "this class that we took last year"
+   ],
+   [
+    3012.7,
+    "to count for a certificate at Stanford. And so I just sent"
+   ],
+   [
+    3016.1,
+    "through a petition and I went back and"
+   ],
+   [
+    3018.3,
+    "forth with Claude and I was kind of overdoing the whole like"
+   ],
+   [
+    3021.3,
+    "writing it out and I said, okay, can"
+   ],
+   [
+    3023,
+    "you, can you write this out? Can you, can you make a petition for"
+   ],
+   [
+    3026.2,
+    "these classes? Can you go into my"
+   ],
+   [
+    3027.9,
+    "Canvas and my access, which is like the Canvas is like where our classes"
+   ],
+   [
+    3032,
+    "are in the details and syllabus and access says like how many credits they"
+   ],
+   [
+    3036.3,
+    "are and what are the professors and stuff like that in fillers all out for"
+   ],
+   [
+    3040.6,
+    "me and in read it back so read it back to me."
+   ],
+   [
+    3043.5,
+    "I was like, Hey, make it time."
+   ],
+   [
+    3044.4,
+    "New Roman make it very clear that it's not AI generated."
+   ],
+   [
+    3048.4,
+    "And can you just send it directly to Hallie,"
+   ],
+   [
+    3051.5,
+    "my academic coordinator, and I went to sleep."
+   ],
+   [
+    3056.5,
+    "And I woke up in the morning being like,"
+   ],
+   [
+    3057.6,
+    "what the heck did I just do?"
+   ],
+   [
+    3058.5,
+    "'Cause usually I look at it"
+   ],
+   [
+    3059.4,
+    "before I send literally anything."
+   ],
+   [
+    3061.4,
+    "And it was perfect."
+   ],
+   [
+    3062.2,
+    "It sent it through."
+   ],
+   [
+    3063.2,
+    "It was perfect."
+   ],
+   [
+    3064,
+    "I was so proud of it."
+   ],
+   [
+    3065.2,
+    "And it was just one of those things that like,"
+   ],
+   [
+    3066.6,
+    "I need to get done."
+   ],
+   [
+    3067.7,
+    "I wasn't getting done."
+   ],
+   [
+    3069.2,
+    "And I was like, okay, if there's some errors,"
+   ],
+   [
+    3070.7,
+    "it's kind of fine."
+   ],
+   [
+    3072.5,
+    "Anyway, it's like not that fun, but."
+   ],
+   [
+    3075.5,
+    "Very useful."
+   ],
+   [
+    3078.1,
+    "And like--"
+   ],
+   [
+    3079.1,
+    "All right, you gotta give us a good one."
+   ],
+   [
+    3080.5,
+    "Give us a juicy one."
+   ],
+   [
+    3081.4,
+    "Yeah, like I was gonna say,"
+   ],
+   [
+    3082.2,
+    "I don't have a juicy one right now."
+   ],
+   [
+    3083.4,
+    "You don't have any like, what is this thing on my foot?"
+   ],
+   [
+    3085.3,
+    "Like, you know."
+   ],
+   [
+    3089.6,
+    "Like how embarrassing."
+   ],
+   [
+    3091.3,
+    "I have street style inspiration."
+   ],
+   [
+    3092.9,
+    "I was like, we were coming back to school"
+   ],
+   [
+    3094.7,
+    "and I was like, I need-- New fits."
+   ],
+   [
+    3096.7,
+    "Yeah, new fits that like aren't,"
+   ],
+   [
+    3098.7,
+    "I like athletic fits. And I have,"
+   ],
+   [
+    3106,
+    "best pina colada in Maui."
+   ],
+   [
+    3107.9,
+    "There we go."
+   ],
+   [
+    3109.9,
+    "Yeah, we'll have to dig in more."
+   ],
+   [
+    3111,
+    "I feel like we both are like very power users"
+   ],
+   [
+    3113.9,
+    "for personal use cases, obviously,"
+   ],
+   [
+    3115.5,
+    "for stuff with the nonprofit, with school. Yeah."
+   ],
+   [
+    3118.8,
+    "We found a lot of cool ways to make these useful"
+   ],
+   [
+    3122,
+    "across our lives."
+   ],
+   [
+    3122.8,
+    "So I want to share more of them in a future episode, but."
+   ],
+   [
+    3124.7,
+    "Yeah, hope this was helpful and landscape"
+   ],
+   [
+    3128.2,
+    "and see you in the next episode,"
+   ],
+   [
+    3130.9,
+    "if not in our inboxes before."
+   ],
+   [
+    3133.7,
+    "Peace."
+   ]
+  ]
+ }
+}

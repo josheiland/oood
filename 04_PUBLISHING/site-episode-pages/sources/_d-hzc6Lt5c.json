@@ -1,0 +1,2420 @@
+{
+ "id": "_d-hzc6Lt5c",
+ "title": "How to Make AI Actually Sound Like You",
+ "lengthSeconds": 2018,
+ "description": "In this episode, we work through how to make AI’s writing and designs reflect your voice, taste, and brand.\n\nMary shares how she built Run Your City’s design system by asking for options, reacting to examples, and refining what felt right. Josh walks through teaching AI his writing style with real emails, Slack messages, and feedback, then adapting those instructions for different audiences.\n\nWe also get into AI’s role in Mary’s painting process, borrowing visual inspiration, and how we use reusable skills in our grant applications while keeping people involved in the final review.\n\nTry this: ask your AI for three versions, explain what you like and what feels off, and turn those choices into instructions you can reuse.\n\nChapters\n00:00 Personal site, personal style\n01:05 Make AI reflect your brand\n05:41 Design that feels like you\n07:33 From design system to reusable skill\n09:44 How to get started\n11:48 AI in Mary's creative process\n15:46 Borrow inspiration\n17:31 Write for the person reading\n19:14 Teach AI your writing style\n25:05 Audience, format and feedback\n28:20 Our grant-writing workflow\n32:11 Keep the human review\n\nOut of Our Depth: https://outofourdepth.com\nRun Your City: https://www.runyourcity.org\nAI@GSB: https://www.gsb.stanford.edu/experience/learning/applied-ai\nIdeas for a future episode: hi@outofourdepth.com\n\nTools and resources\nWinning Writing skills: https://github.com/kalyvask/winning-writing\nHumanizer skill: https://github.com/blader/humanizer\nClaude Design: https://claude.com/product/design\n\nTry it yourself\nSet up a design system in Claude Design: https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design\nCreate your own Claude skill: https://support.claude.com/en/articles/12512198-how-to-create-custom-skills\n\nRelated episode\nProjects, Connectors & Skills… Take Your AI from Fresh Intern to Full-Time Hire: https://www.youtube.com/watch?v=d-ykZl4WHjo\n\n#AI #LearnAI #AIPodcast #OutOfOurDepth",
+ "descriptionSource": "YouTube watch page, read 2026-11-29",
+ "apple": "https://podcasts.apple.com/us/podcast/how-to-make-ai-actually-sound-like-you/id6819080935?i=1000794547001",
+ "spotify": "https://open.spotify.com/episode/5DY1QIYRKqVVFxibRGktpY",
+ "transcript": {
+  "source": "01_EPISODES/E005-personalization/captions.srt",
+  "sha256": "878b90c86b9bac35377caa3dcb7a43fef7e117cb1296046cd0647efb2b817f6f",
+  "version": "v3, the exact upload (E005 README)",
+  "cues": [
+   [
+    0.4,
+    "Say, hey, I want a personal website."
+   ],
+   [
+    2.5,
+    "Look at my LinkedIn or here's my resume."
+   ],
+   [
+    5.7,
+    "I am quiet, but enthusiastic about"
+   ],
+   [
+    10.9,
+    "fricking F1. Could not describe me less,"
+   ],
+   [
+    21.8,
+    "What is up? We're back. We're back."
+   ],
+   [
+    25.9,
+    "New glasses, new pod."
+   ],
+   [
+    28.5,
+    "I'm very sophisticated. Thank you so much."
+   ],
+   [
+    31,
+    "It's all live. Still can't read."
+   ],
+   [
+    32.7,
+    "But we have a good episode today."
+   ],
+   [
+    35.4,
+    "Design Words, How to Personalize AI."
+   ],
+   [
+    38.5,
+    "And you can use it for us, but we have used it for Run Your City, the"
+   ],
+   [
+    42.7,
+    "nonprofit."
+   ],
+   [
+    43.2,
+    "We've used it. I use it nearly every day."
+   ],
+   [
+    46,
+    "It is. So amazing and it's so fun and honestly it's one of my favorite things"
+   ],
+   [
+    50.3,
+    "I've done with AI. Yeah, I love it."
+   ],
+   [
+    52.2,
+    "I'm excited to see more and learn from you on what you've done on the visual"
+   ],
+   [
+    54.9,
+    "side because I feel like I still have a lot to learn there."
+   ],
+   [
+    58.4,
+    "So maybe let's dive into it."
+   ],
+   [
+    59.6,
+    "Let's do it. Sweet. So do you want to just chat through?"
+   ],
+   [
+    62.1,
+    "I know you pulled together a brand guide, style guide."
+   ],
+   [
+    65.9,
+    "I'm still not really sure what that means."
+   ],
+   [
+    67.6,
+    "Can you talk us through? It's a design system."
+   ],
+   [
+    70.3,
+    "A design system. Yes."
+   ],
+   [
+    72.8,
+    "And so where we were and the point of this Episode is we"
+   ],
+   [
+    78.4,
+    "have done so much work as we've scaled our nonprofit to build that system to"
+   ],
+   [
+    83.6,
+    "increase our efficiency. And one of it, one of that is making the words, the"
+   ],
+   [
+    89.3,
+    "feel of the nonprofit consistent throughout where we can use it."
+   ],
+   [
+    93.1,
+    "And also our team and our volunteers can use it."
+   ],
+   [
+    96.8,
+    "And so part of it is building something that works for us."
+   ],
+   [
+    99.8,
+    "Part of it is building something which works for them."
+   ],
+   [
+    102.9,
+    "The reason. We needed the design system when we started was the website."
+   ],
+   [
+    108.1,
+    "So we are going from a Wix website where you drag and drop everything to"
+   ],
+   [
+    112.1,
+    "building one from scratch."
+   ],
+   [
+    114.5,
+    "We've talked a little bit about that, but when we were doing that, Claude"
+   ],
+   [
+    118.5,
+    "design is so obvious, like visually, like you have, like all the fonts I could"
+   ],
+   [
+    123.3,
+    "just like pinpoint immediately."
+   ],
+   [
+    125,
+    "And I think that's something that when you're building something for a"
+   ],
+   [
+    128,
+    "company, you want it to be unique and feel like you."
+   ],
+   [
+    130.9,
+    "So I tried a few others and we were just looking at a It sounds like OpenAI"
+   ],
+   [
+    135.4,
+    "can do something similar. I'm sure Gemini can, maybe in a few others."
+   ],
+   [
+    139.8,
+    "I found Claude Design the best."
+   ],
+   [
+    141.8,
+    "It literally is a separate pop-up."
+   ],
+   [
+    143.9,
+    "You go to your Claude, then you hit design it, and it's a whole different"
+   ],
+   [
+    147,
+    "interface."
+   ],
+   [
+    148.4,
+    "Interface. Yeah."
+   ],
+   [
+    149.9,
+    "I love it. I was looking back through, and I was like, okay, how did I build"
+   ],
+   [
+    155.4,
+    "it?"
+   ],
+   [
+    155.7,
+    "It built out a little."
+   ],
+   [
+    158.7,
+    "How we built this guide in our brand guide."
+   ],
+   [
+    162,
+    "Like with the fun, with the fun, like interactive, um, like diamonds and"
+   ],
+   [
+    167.6,
+    "dots and the things that like are so fun."
+   ],
+   [
+    169.7,
+    "I just like eat it up. But so taking, taking us back to the website"
+   ],
+   [
+    175.3,
+    "creation."
+   ],
+   [
+    176.7,
+    "Um, we wanted kind of a brand refresh."
+   ],
+   [
+    180.3,
+    "So I started with, um, and this is kind of a process throughout."
+   ],
+   [
+    184.3,
+    "It's like, I ask for something, whether it's starting with."
+   ],
+   [
+    187.1,
+    "Hey, I think our font is outdated."
+   ],
+   [
+    189.7,
+    "Or we need to kind of tweak our colors."
+   ],
+   [
+    194.7,
+    "They feel a little stale. Like, can we brighten them up a bit?"
+   ],
+   [
+    198.2,
+    "Can we make them a or modern, whatever the question is, ask it, and he always"
+   ],
+   [
+    201.9,
+    "asks to see like three to six versions of what it is."
+   ],
+   [
+    205.9,
+    "So let me see, of the main font with different [unclear], and I go through so"
+   ],
+   [
+    210.5,
+    "many, like so many. So like you'll have it visually show you an example"
+   ],
+   [
+    213.5,
+    "sentence in... in Six different fonts and you'll say, I like this one the"
+   ],
+   [
+    217.8,
+    "best."
+   ],
+   [
+    218.1,
+    "Let's use that. Yeah, and because we use our website for like pretty much"
+   ],
+   [
+    221.7,
+    "everything, I would do it in that form."
+   ],
+   [
+    225.3,
+    "So I would see the font on the homepage."
+   ],
+   [
+    228.4,
+    "You would have it like mock up an actual website page."
+   ],
+   [
+    231,
+    "You could see it within the context in the context of what it'll actually do"
+   ],
+   [
+    234.3,
+    "in life. Yeah. And then and then I react and I say, I love this."
+   ],
+   [
+    237.7,
+    "It's [unclear]. [unclear]."
+   ],
+   [
+    239,
+    "Hey, I like this font, but I I don't love this, whatever it is."
+   ],
+   [
+    242,
+    "And I like don't hold back."
+   ],
+   [
+    243.3,
+    "Like I, you know, and then I lock it in."
+   ],
+   [
+    246.4,
+    "So, hey, I like this one. Let's go to the next one."
+   ],
+   [
+    249.1,
+    "And so it gave me the kind of like what I provided the back and forth and"
+   ],
+   [
+    253,
+    "where I locked. So I was said the old brand guide with the colors we used to"
+   ],
+   [
+    258.4,
+    "have like Poppins font or like voice."
+   ],
+   [
+    261.9,
+    "And the reason I was doing our voice wasn't even the words."
+   ],
+   [
+    265.4,
+    "That's that's your thing. And you'll go into it."
+   ],
+   [
+    268.9,
+    "But because like. The design, the color should bring that out."
+   ],
+   [
+    272.1,
+    "Like how we try to be very like concise and clear, but like empowering and fun"
+   ],
+   [
+    277.4,
+    "and sweet. All of that should be input to the design."
+   ],
+   [
+    281.6,
+    "Yeah. And it does. And that's also fun."
+   ],
+   [
+    284.9,
+    "I go back and forth. And when you're going through this process, is it telling"
+   ],
+   [
+    288.9,
+    "you, okay, like here's the next thing I need from you?"
+   ],
+   [
+    291.4,
+    "Like, is it walking you through this or are you having to proactively tell it?"
+   ],
+   [
+    294.4,
+    "Here's the things I want to cover."
+   ],
+   [
+    295.8,
+    "Yeah, no, it's similar when I did it for the podcast."
+   ],
+   [
+    299,
+    "If I say, hey, build a whole design system, yes, it will give like a bunch of"
+   ],
+   [
+    302.8,
+    "different things. But it's similar to all AI in that like"
+   ],
+   [
+    308.3,
+    "the first version of everything."
+   ],
+   [
+    310.9,
+    "So when I say a bunch of different things, I'm talking LinkedIn banner,"
+   ],
+   [
+    313.4,
+    "YouTube thumbnail, website, email sign off."
+   ],
+   [
+    317.4,
+    "Like it like does a lot in the design system."
+   ],
+   [
+    320.8,
+    "But I would say. Every component, if you want it to, 100%, which if"
+   ],
+   [
+    326.3,
+    "it's your company, if it's your nonprofit, you, like this matters."
+   ],
+   [
+    329.6,
+    "This is so important. You should be iterating so much and seeing such"
+   ],
+   [
+    334.2,
+    "different views, not only on like what you want, but also like, you know, does"
+   ],
+   [
+    339,
+    "another one make me feel certain type of way?"
+   ],
+   [
+    341.4,
+    "Things like no em dashes, no dots."
+   ],
+   [
+    345.3,
+    "Don't overuse punctuation."
+   ],
+   [
+    347.2,
+    "You got to incorporate that because it's part of the design."
+   ],
+   [
+    349.9,
+    "You don't want it to feel corporate."
+   ],
+   [
+    355,
+    "Yeah."
+   ],
+   [
+    356,
+    "So that's kind of like the intersection of the writing style and the visual"
+   ],
+   [
+    360.2,
+    "style when it comes together."
+   ],
+   [
+    361.8,
+    "Yeah. And then personality."
+   ],
+   [
+    364.2,
+    "Apparently, I don't remember."
+   ],
+   [
+    365.6,
+    "But I was like, the outlines that you're doing feel corporate, add fun"
+   ],
+   [
+    368.2,
+    "movement and things that pop."
+   ],
+   [
+    369.6,
+    "And we went back and forth with like sparkles and stickers and running paths."
+   ],
+   [
+    374.1,
+    "And I said, no, no, it's too much."
+   ],
+   [
+    375.8,
+    "We landed on these like hand-drawn lines that kind of look like a track"
+   ],
+   [
+    379.3,
+    "flowing through and then a few small icons."
+   ],
+   [
+    384.7,
+    "But it was fun. Like it's fun to see and then take a step back."
+   ],
+   [
+    388.7,
+    "And that's one for me and like kind of creative."
+   ],
+   [
+    392.4,
+    "Process. I have to step back because sometimes I get too excited and like, oh,"
+   ],
+   [
+    396.1,
+    "this is like Chevron and all this stuff happening."
+   ],
+   [
+    398.5,
+    "And then wait, like if I'm with you or coming for the first time, this isn't,"
+   ],
+   [
+    402.6,
+    "this is going to take away from what we're trying to do in our mission and our"
+   ],
+   [
+    405.4,
+    "goal."
+   ],
+   [
+    406.6,
+    "And so what is the actual end result of it?"
+   ],
+   [
+    409.2,
+    "Like it builds out. Like a folder with all these different, you know,"
+   ],
+   [
+    413.3,
+    "individual assets in it and then a set of instructions or what is the..."
+   ],
+   [
+    417.1,
+    "Yeah. So there's a few different things."
+   ],
+   [
+    418.6,
+    "One is the whole design system."
+   ],
+   [
+    420.5,
+    "So, so colors, type, logo, accents, like 38 different cards"
+   ],
+   [
+    425.5,
+    "of things that I can use. And when you say cards."
+   ],
+   [
+    430.9,
+    "It's like, it's like downloadable assets."
+   ],
+   [
+    435.9,
+    "And then... So it shows it to you all in one kind of..."
+   ],
+   [
+    438.5,
+    "Interactive view. But then you can also export it so that, you know, if you"
+   ],
+   [
+    442.6,
+    "want to use individual pieces or whatever, have it on your laptop for your"
+   ],
+   [
+    447.4,
+    "agent to review or whatever."
+   ],
+   [
+    448.9,
+    "Totally. And the thing that was most important when we were building that was"
+   ],
+   [
+    451.7,
+    "viewing the entire website."
+   ],
+   [
+    454,
+    "When we're building out any marketing material, I'm using the scale."
+   ],
+   [
+    457.6,
+    "I'm not using the design system."
+   ],
+   [
+    459.7,
+    "I felt like for me, the value of the design system was seeing how our brand"
+   ],
+   [
+    464.6,
+    "showed up across different assets."
+   ],
+   [
+    467.3,
+    "So I care the most about the website."
+   ],
+   [
+    468.7,
+    "So I was having it go through the homepage and the impact page and see all"
+   ],
+   [
+    472.6,
+    "that."
+   ],
+   [
+    474.2,
+    "But even when we were building the website, I was using the skill in"
+   ],
+   [
+    479.7,
+    "Claude and seeing what it looked at HTML."
+   ],
+   [
+    483.5,
+    "I wasn't in Claude design saying build it out because Claude design, It's like"
+   ],
+   [
+    489,
+    "it's like truly the design right aspects."
+   ],
+   [
+    492.6,
+    "It didn't have all of our and stats and details."
+   ],
+   [
+    497.7,
+    "And so once I felt like, okay, generally I like this across, you know, all"
+   ],
+   [
+    503,
+    "these different phases and I can show you kind of the design system."
+   ],
+   [
+    505.8,
+    "Then I go over to Claude to actually build the output and just say, implement"
+   ],
+   [
+    510.4,
+    "the Claude skill. I mean, the Run Your City skill."
+   ],
+   [
+    513.5,
+    "You start in the design tab and kind of build out the actual underlying"
+   ],
+   [
+    518.4,
+    "assets."
+   ],
+   [
+    518.9,
+    "But then once you're trying to build the final product, you move over into The"
+   ],
+   [
+    523,
+    "standard Claude interface or whatever other tool that can pull in all the"
+   ],
+   [
+    526.5,
+    "other context and put it together."
+   ],
+   [
+    529.4,
+    "So you think somebody like me even who is not an expert on the design side"
+   ],
+   [
+    533.1,
+    "could use this and it has enough obviously of like an understanding of what"
+   ],
+   [
+    537,
+    "are the key components to help make sure I'm not missing something important?"
+   ],
+   [
+    541.8,
+    "I think, yeah, you could 100% do it."
+   ],
+   [
+    543.7,
+    "I think, I think it's similar."
+   ],
+   [
+    546.5,
+    "to what we'll get to with you with..."
+   ],
+   [
+    549.4,
+    "Wording. I actually think the more valuable way of using it is teaming up with"
+   ],
+   [
+    553.6,
+    "someone who really likes it, can go deep in it, can build it out for you."
+   ],
+   [
+    558.6,
+    "But either way, you can get a baseline of it."
+   ],
+   [
+    560.7,
+    "But I think it's the way that like, I want to build out our wording in"
+   ],
+   [
+    566.6,
+    "the way that you do. I think it's just like, I could do it."
+   ],
+   [
+    570.3,
+    "Yeah. With, but I think you would do it better."
+   ],
+   [
+    573.1,
+    "And I think that's what's so fun is like leaning into your strengths."
+   ],
+   [
+    576.1,
+    "You can really effectively team up with people."
+   ],
+   [
+    578.3,
+    "Yeah. Either way, like you can say, Hey, like this and don't like this and"
+   ],
+   [
+    582.8,
+    "build something pretty special."
+   ],
+   [
+    584.1,
+    "Yeah."
+   ],
+   [
+    584.3,
+    "So maybe what are your tips then?"
+   ],
+   [
+    586.5,
+    "If I were to go in into Claude design, it sounds like it's probably already"
+   ],
+   [
+    591.8,
+    "going to give me options of things, but if not, you know, asking it to give me"
+   ],
+   [
+    595.1,
+    "different options that I can look at and react to rather than me having to"
+   ],
+   [
+    597.9,
+    "feel like I need to. Come up with the magic solution off the bat."
+   ],
+   [
+    601.1,
+    "Yeah. And I think, I think one of the fun things is I think they actually take"
+   ],
+   [
+    604.9,
+    "back of what I said. Knowing you, I think you would just enjoy it less than"
+   ],
+   [
+    609.4,
+    "me."
+   ],
+   [
+    610.1,
+    "And so I'm like, what, don't do that."
+   ],
+   [
+    611.5,
+    "Like, let me do that. But I think the amazing thing about Claude design and"
+   ],
+   [
+    616.4,
+    "some of these tools is you can use your strengths to get output that"
+   ],
+   [
+    622,
+    "you weren't previously, previously be able to."
+   ],
+   [
+    624.1,
+    "So, so you could say, it's a nothing with the design and say, Hey, I feel"
+   ],
+   [
+    629.4,
+    "like our brand is outdated."
+   ],
+   [
+    634.3,
+    "Give me options."
+   ],
+   [
+    636.6,
+    "I really like, and you don't even have to know why, but I really like Charity"
+   ],
+   [
+    641.4,
+    "Water."
+   ],
+   [
+    642.6,
+    "Just give it some inspiration."
+   ],
+   [
+    643.8,
+    "Yeah. Yeah. And is that literally like, I just give it the website and say, I"
+   ],
+   [
+    648.3,
+    "like this website and it'll go."
+   ],
+   [
+    650.2,
+    "Kind of analyze the different components."
+   ],
+   [
+    651.9,
+    "Yeah, and you should probably get multiple, such as an overanchor and one."
+   ],
+   [
+    654.8,
+    "Yeah. But you can go at it very analytically and say,"
+   ],
+   [
+    659.9,
+    "this is my wording. I want something to represent."
+   ],
+   [
+    664.1,
+    "And then you're using your strengths."
+   ],
+   [
+    665.9,
+    "the thing that a little bit grinds my gears is just like"
+   ],
+   [
+    671.4,
+    "Claude's slop, their design slop, and it's becoming so obvious."
+   ],
+   [
+    674.5,
+    "And I think you want when you're building a company, like you,"
+   ],
+   [
+    679.7,
+    "it matters for people to"
+   ],
+   [
+    683.9,
+    "buy into your passion. And I think immediately it conveys a"
+   ],
+   [
+    689.6,
+    "lack of passion when it looks like Claude's slop or, and I'm using Claude as"
+   ],
+   [
+    693.7,
+    "an example. Yeah. I feel like it's just like, even if it Is it true?"
+   ],
+   [
+    698.6,
+    "It kind of suggests that you put a lack of effort into it."
+   ],
+   [
+    701.4,
+    "If you didn't go in and like use your own personal touches or whether it's"
+   ],
+   [
+    704.9,
+    "upfront giving you the instructions to make it personalized to you or going in"
+   ],
+   [
+    708.5,
+    "after."
+   ],
+   [
+    708.9,
+    "In the creative world, AI is very controversial."
+   ],
+   [
+    713.6,
+    "Because it's people's livelihood."
+   ],
+   [
+    716.8,
+    "And like, I think it looks a little crazy to try to figure out what does my"
+   ],
+   [
+    721.6,
+    "future look like? And like, you know, copyright, all that stuff."
+   ],
+   [
+    725.5,
+    "Like, there's some really valid questions."
+   ],
+   [
+    729.7,
+    "However,"
+   ],
+   [
+    731.2,
+    "for me personally, I I think it's been so empowering."
+   ],
+   [
+    734.8,
+    "And I think this painting right behind you, I made when my"
+   ],
+   [
+    739.3,
+    "grandma, sweet, sweet Lorraine, passed."
+   ],
+   [
+    742.8,
+    "And I remember I just dumped a lot of paint on the ground."
+   ],
+   [
+    746.3,
+    "I was going after it. And I got to this point where I was like in the zone"
+   ],
+   [
+    749.9,
+    "after a few hours. And I was like, should I make it?"
+   ],
+   [
+    752.9,
+    "darker? Like, I felt like I was like just pouring all this like bright color."
+   ],
+   [
+    758.7,
+    "I wasn't sure if I was like really."
+   ],
+   [
+    761.4,
+    "And previously I would have just like done in a little bit, seen how it went."
+   ],
+   [
+    766.9,
+    "But I really wanted to like."
+   ],
+   [
+    768.1,
+    "Be in the process. Like I really wanted to."
+   ],
+   [
+    771,
+    "I was listening to music that meant a lot to her and I wanted to like stay in"
+   ],
+   [
+    774.8,
+    "it."
+   ],
+   [
+    775.4,
+    "So I asked, and this is where I wasn't using Claude."
+   ],
+   [
+    778,
+    "I use chat because Claude is really bad at doing realistic photos."
+   ],
+   [
+    784.1,
+    "And I asked chat, hey, what would this look like if I made the lower part of"
+   ],
+   [
+    787.5,
+    "this like darker? So it really felt like it was like kind of going into the"
+   ],
+   [
+    792.4,
+    "yellow."
+   ],
+   [
+    793.1,
+    "And I saw and I hated it. And I was like, no, I like it."
+   ],
+   [
+    795.9,
+    "Like, that doesn't feel like grandma."
+   ],
+   [
+    797.9,
+    "Like, I'm going to keep it bright."
+   ],
+   [
+    799.4,
+    "I'm going to keep it. And I think that, like moments like that, it's like, in"
+   ],
+   [
+    803.3,
+    "my opinion, that's not taking away from the creative process."
+   ],
+   [
+    808.2,
+    "But it's like, it's helping stay in it where I don't have to like take a step"
+   ],
+   [
+    812.1,
+    "back and be like, wait, am I doing the right thing?"
+   ],
+   [
+    814.1,
+    "And I think it's like, for me, it's like a balance."
+   ],
+   [
+    816.8,
+    "Like part of the fun of painting is like the risk of like, I don't really know"
+   ],
+   [
+    820.6,
+    "how this is going to end up."
+   ],
+   [
+    822.3,
+    "Yeah. But I do think there's bigger things that."
+   ],
+   [
+    825.1,
+    "Then I feel like for this that I really wanted to represent what I felt like"
+   ],
+   [
+    830.4,
+    "my grandma was to me. It was like a quick"
+   ],
+   [
+    835.6,
+    "ass that actually had a big impact."
+   ],
+   [
+    838.8,
+    "Wow. So cool."
+   ],
+   [
+    841,
+    "I love it. All right. Any last parting thoughts or advice for folks on the"
+   ],
+   [
+    846.2,
+    "visual side, on the design side of personalization?"
+   ],
+   [
+    851.5,
+    "I think open the design system and"
+   ],
+   [
+    857.1,
+    "come up with something. Say, hey, I want a personal website."
+   ],
+   [
+    861.3,
+    "Look at my LinkedIn or here's my resume."
+   ],
+   [
+    864.5,
+    "I am quiet, but enthusiastic about"
+   ],
+   [
+    869.7,
+    "fricking F1. Could not describe me less, but like, like, see what"
+   ],
+   [
+    875.4,
+    "it is capable of doing because I think when you build a personal website or"
+   ],
+   [
+    878.7,
+    "you build... Like for your company or you build like whatever it is."
+   ],
+   [
+    883.8,
+    "Yeah. Build something for we built an app for a wedding."
+   ],
+   [
+    888.2,
+    "We wanted to make it like there's so many things and it's so fun if you built"
+   ],
+   [
+    892.2,
+    "an app for your best friend on her birthday of you know memories that you have"
+   ],
+   [
+    897,
+    "with her or like in the colors that meant her."
+   ],
+   [
+    900.9,
+    "Like things like that age so fun and you learn how easy it is."
+   ],
+   [
+    904.7,
+    "It sounds so crazy. You learn how easy it is and I think it's it."
+   ],
+   [
+    909.5,
+    "For a lot of us who aren't true UI, UX or designers."
+   ],
+   [
+    914.5,
+    "I don't even know what UI, UX stands for, but it sounds cool."
+   ],
+   [
+    919,
+    "It really helps you level up."
+   ],
+   [
+    920.5,
+    "And honestly, if you are and you're not using these tools, I think it's kind"
+   ],
+   [
+    924,
+    "of an issue. Yeah. Because I think your efficiency is just so much lower."
+   ],
+   [
+    927,
+    "Totally. And I feel like I would guess that for most people, even if they're"
+   ],
+   [
+    931.9,
+    "resistant to try it, because it seems like, you know, I want to still own my"
+   ],
+   [
+    934.7,
+    "process."
+   ],
+   [
+    935.6,
+    "Like. I bet that most people would have a lot of fun with it because it just"
+   ],
+   [
+    939.6,
+    "allows you to produce things and like see ideas come to life so much faster."
+   ],
+   [
+    944.6,
+    "Yes. Than you could before."
+   ],
+   [
+    946.2,
+    "Amazing. I love it. Well, we covered a lot."
+   ],
+   [
+    948.4,
+    "I don't know if that was helpful at all."
+   ],
+   [
+    950,
+    "Yeah. No, I think the other thing that Ben, like, for me that I came away with"
+   ],
+   [
+    955,
+    "from Ben's session was this idea of like, when you see things out there in the"
+   ],
+   [
+    958.2,
+    "world that you like, just like save it."
+   ],
+   [
+    960,
+    "Yeah. And then use it to your point as inspiration, where next time you're"
+   ],
+   [
+    962.7,
+    "going to a project, say, hey, I really like the visual."
+   ],
+   [
+    965.4,
+    "You know, identity or concepts in this project that someone else did."
+   ],
+   [
+    969.3,
+    "I want to kind of, he talks about making like remixes, right?"
+   ],
+   [
+    971.6,
+    "Like, I want to do this new analysis or, you know, random fun experiment, but"
+   ],
+   [
+    976,
+    "like, let's borrow visual inspiration from these three different things."
+   ],
+   [
+    980.6,
+    "And like, what does it look like when they all come together?"
+   ],
+   [
+    982.4,
+    "Which I thought was just such a cool way."
+   ],
+   [
+    983.7,
+    "Because for me, like you said earlier, the blank slate idea is really kind of"
+   ],
+   [
+    987.2,
+    "daunting where it's like, okay, I don't even know where to start."
+   ],
+   [
+    988.8,
+    "But if I can say, hey, I really loved these three things."
+   ],
+   [
+    991.6,
+    "And even if I'm not sure exactly what I loved about them, like, you know."
+   ],
+   [
+    994.6,
+    "Put them all together for me and show me what that looks like."
+   ],
+   [
+    997.4,
+    "It's just like makes it feel so much more accessible to be creative, I guess."
+   ],
+   [
+    1003.1,
+    "Yeah. No. And you did that for the website."
+   ],
+   [
+    1005.5,
+    "I mean, for the, so you built for our wedding weekend, you built."
+   ],
+   [
+    1011.5,
+    "But I didn't have people to design."
+   ],
+   [
+    1013.8,
+    "Well, I think on that one, we had spent some time, like we had built our"
+   ],
+   [
+    1016.3,
+    "wedding website on Zola initially, and we had chosen between the different"
+   ],
+   [
+    1019.2,
+    "themes and whatever. So I was kind of like, hey."
+   ],
+   [
+    1021.5,
+    "Use that. Use that. Use that style."
+   ],
+   [
+    1024.3,
+    "So I think it borrowed some of the fonts in the general feel."
+   ],
+   [
+    1026.6,
+    "Yeah. Which again, yeah, it was super nice versus me having to figure out."
+   ],
+   [
+    1029.3,
+    "Because I saw that. I'm like, my bug is cooking."
+   ],
+   [
+    1032.2,
+    "Yeah. Stay tuned. Coming soon."
+   ],
+   [
+    1035.7,
+    "Coming soon."
+   ],
+   [
+    1037.2,
+    "Wedding prep, featuring AI."
+   ],
+   [
+    1039,
+    "But yeah, I think, and even being able to do mock ups and all that kind of"
+   ],
+   [
+    1042.6,
+    "thing, like we use a lot of that."
+   ],
+   [
+    1044,
+    "Yeah. Kind of using your visual inspiration to say, hey, what would it look"
+   ],
+   [
+    1046.9,
+    "like to have a table spread that kind of fits my vibe?"
+   ],
+   [
+    1050.7,
+    "Yeah."
+   ],
+   [
+    1051.3,
+    "And as we, okay, so as we transition into words, I think the one other thing"
+   ],
+   [
+    1055.7,
+    "that I feel like it's like a mix of design and words is"
+   ],
+   [
+    1060.5,
+    "building for someone. So if you identify exactly who you're building"
+   ],
+   [
+    1066,
+    "for, I think... These tools I've used them a lot to say,"
+   ],
+   [
+    1071.5,
+    "okay, adjust this. This is an internal document."
+   ],
+   [
+    1074.6,
+    "Adjust this for a team on the ground in Nigeria."
+   ],
+   [
+    1077.3,
+    "Adjust this for a team on the ground in Rwanda, in India."
+   ],
+   [
+    1080.7,
+    "And in all of those places, you know, there's where we operate, there could be"
+   ],
+   [
+    1086,
+    "a language barrier, there could be a cultural barrier, there could be"
+   ],
+   [
+    1088.5,
+    "barriers."
+   ],
+   [
+    1089.9,
+    "There's just a different perspective."
+   ],
+   [
+    1091.4,
+    "And I think that. That's so special to be able to say."
+   ],
+   [
+    1095.1,
+    "Totally. I have something and I want it to resonate more for X person."
+   ],
+   [
+    1099.9,
+    "Yeah. And I think that's something that we could never do before."
+   ],
+   [
+    1103,
+    "And it's kind of a transition into the wordy words."
+   ],
+   [
+    1106.5,
+    "Yeah. Which I hate. I hate."
+   ],
+   [
+    1108.5,
+    "I hate."
+   ],
+   [
+    1110,
+    "Yeah. I don't think I've ever talked about dyslexia more since coming to GSB."
+   ],
+   [
+    1115.2,
+    "And I'm like, and I no longer am shameful."
+   ],
+   [
+    1120.6,
+    "Okay. Tell me how you do it."
+   ],
+   [
+    1123.2,
+    "How you make it. I think you more generally are so good at using AI"
+   ],
+   [
+    1128.1,
+    "efficiently."
+   ],
+   [
+    1130.5,
+    "But I think specifically on this, I have never seen you output"
+   ],
+   [
+    1135.7,
+    "Claude Slop when it comes to words, which is shocking."
+   ],
+   [
+    1139.2,
+    "Like the amount of stuff that we pass back and forth, the amount of Claude"
+   ],
+   [
+    1142.7,
+    "Slop that I give to you."
+   ],
+   [
+    1145.2,
+    "How do you do it? Yeah. I mean, I think it's a..."
+   ],
+   [
+    1147.7,
+    "Combination. First of all, that's very kind."
+   ],
+   [
+    1149.5,
+    "Thanks. I definitely am like allergic to Claude Slop at this point."
+   ],
+   [
+    1154.2,
+    "So there's a couple of different ways that I have baked into my way of still"
+   ],
+   [
+    1158.8,
+    "working to do that. One is, and I think we mentioned this in our."
+   ],
+   [
+    1161.3,
+    "Project Connector Skill Episode."
+   ],
+   [
+    1163.2,
+    "Is there certain skills that are very specific about don't use these terms,"
+   ],
+   [
+    1168.5,
+    "avoid these sentence structures, never use em dashes."
+   ],
+   [
+    1171.2,
+    "So there's one that actually some folks at Stanford, there's a class at the"
+   ],
+   [
+    1175.1,
+    "business school called Winning Writing."
+   ],
+   [
+    1176.9,
+    "That's all about how do you communicate effectively."
+   ],
+   [
+    1179.6,
+    "I feel like now everyone, all our classmates have downloaded this."
+   ],
+   [
+    1182.8,
+    "So, you know, somebody made a winning writing skill that consolidates a lot of"
+   ],
+   [
+    1186.3,
+    "the learnings. I'm sure we could."
+   ],
+   [
+    1188.5,
+    "Yeah, we can list it, link to it in the show notes and on the website."
+   ],
+   [
+    1193.3,
+    "And so that incorporates a lot of the professor's tips on how to best"
+   ],
+   [
+    1197.9,
+    "communicate in terms of, you know, lead with the bottom line up front or, you"
+   ],
+   [
+    1203.3,
+    "know, personalizing different components of your outreach to people, all those"
+   ],
+   [
+    1207,
+    "kinds of things. So I used that one."
+   ],
+   [
+    1209.2,
+    "And then there's another one that you mentioned in the previous episode called"
+   ],
+   [
+    1211.8,
+    "Humanizer that is more specific to You know, I think somebody did an"
+   ],
+   [
+    1217.4,
+    "analysis of like what are the biggest giveaways in AI output"
+   ],
+   [
+    1223.1,
+    "that don't sound human. Yeah."
+   ],
+   [
+    1225.2,
+    "And it specifically kind of addresses each of those and says, don't do this,"
+   ],
+   [
+    1228,
+    "don't do this, you know, etc."
+   ],
+   [
+    1230.5,
+    "And where's that? Where do you find that?"
+   ],
+   [
+    1232.6,
+    "That's a skill that I think I just heard about online also."
+   ],
+   [
+    1236.8,
+    "It comes from Claude or it comes from?"
+   ],
+   [
+    1238.2,
+    "I don't think it's baked into Claude."
+   ],
+   [
+    1239.2,
+    "I think somebody built it."
+   ],
+   [
+    1240.4,
+    "Yeah, there's a lot of skills, you know, like skills libraries where people"
+   ],
+   [
+    1243.6,
+    "put them out and share them with other folks."
+   ],
+   [
+    1246.4,
+    "And so I think I took both of those and then also had I just had Claude like"
+   ],
+   [
+    1251.8,
+    "interview me and I said, hey, I want to build a skill to help, you know, match"
+   ],
+   [
+    1256.1,
+    "my writing style for different use cases."
+   ],
+   [
+    1257.8,
+    "I did not know that. Yeah."
+   ],
+   [
+    1259.2,
+    "And then I was thinking, too, you know, I want this to be able to be used for"
+   ],
+   [
+    1262.7,
+    "me to draft emails, but also for me to draft."
+   ],
+   [
+    1265.1,
+    "Document or Slack messages or whatever."
+   ],
+   [
+    1269,
+    "And so what I did is I fed it examples of each of those."
+   ],
+   [
+    1272.8,
+    "So. Because in each of those, the way that you're communicating is quite"
+   ],
+   [
+    1277.1,
+    "different."
+   ],
+   [
+    1277.2,
+    "Yeah, it's a little different."
+   ],
+   [
+    1278,
+    "Like in Slack, I am and want to be more casual and less buttoned"
+   ],
+   [
+    1283.7,
+    "up."
+   ],
+   [
+    1283.9,
+    "Or else if I sent that, then it comes across as like a little weird in Slack."
+   ],
+   [
+    1287.6,
+    "And so I just sent it examples of screenshots or copy paste, here's"
+   ],
+   [
+    1292.1,
+    "communications and Slack. Literally, I'm envisioning trying to do that."
+   ],
+   [
+    1295.9,
+    "Like, I feel like my Slacks could be all over the place."
+   ],
+   [
+    1298.7,
+    "Like one is me, like the Wispr Flow, recording myself, text to speech."
+   ],
+   [
+    1303.7,
+    "And others are like, like they're all over the place."
+   ],
+   [
+    1306,
+    "Like how do you think about what examples to include in like doing it?"
+   ],
+   [
+    1309.6,
+    "an efficient way across all those different..."
+   ],
+   [
+    1312.6,
+    "Yeah, definitely. Especially some of my recent emails now."
+   ],
+   [
+    1317.5,
+    "You know, have been AI generated."
+   ],
+   [
+    1319.2,
+    "So it's like I want to... You just sent 400 emails last night to our little"
+   ],
+   [
+    1322.6,
+    "parents."
+   ],
+   [
+    1323.2,
+    "Yeah. Trying to get parents back in the loop who may not know this running"
+   ],
+   [
+    1327,
+    "season's coming up. But yeah, so I looked back."
+   ],
+   [
+    1329.9,
+    "I went back like two or three years and I looked at my personal email and I"
+   ],
+   [
+    1332.7,
+    "was like, I know that there was no AI involved in this process."
+   ],
+   [
+    1335.8,
+    "Oh, cool. Like, let me pull some examples of what I, you know, sounded like"
+   ],
+   [
+    1340.2,
+    "before I was potentially using any of these tools."
+   ],
+   [
+    1342.1,
+    "What about the me of the world where I'm like, I don't know, like, I don't"
+   ],
+   [
+    1345.9,
+    "know what a sh..."
+   ],
+   [
+    1347.7,
+    "Strong example. Yeah. I feel like there's so much variation and I'm not like I"
+   ],
+   [
+    1351.7,
+    "look at one of these emails and I'm like, oh, I freaking crushed it."
+   ],
+   [
+    1355.2,
+    "Like, they just feel so, I don't know how to get those examples to them train"
+   ],
+   [
+    1358.7,
+    "it."
+   ],
+   [
+    1359.1,
+    "Yeah. Well, I think there's a couple things."
+   ],
+   [
+    1360.4,
+    "One is you can similar what you were saying on the visual side, like ask it,"
+   ],
+   [
+    1364.6,
+    "you know, if I need to respond to this email in my inbox, give me three"
+   ],
+   [
+    1368,
+    "different potential answers and you can either tell it, yeah, like this one,"
+   ],
+   [
+    1371.4,
+    "or you can say. Here's my feedback on why each of these is bad."
+   ],
+   [
+    1375.2,
+    "And then based on that, it can build a profile of what you like, what you"
+   ],
+   [
+    1378.3,
+    "don't."
+   ],
+   [
+    1378.9,
+    "That's genius."
+   ],
+   [
+    1381.7,
+    "I never thought about doing that, but for text."
+   ],
+   [
+    1385,
+    "And you can go back and forth with it and say, you know, like, okay, I gave"
+   ],
+   [
+    1388.4,
+    "you a couple of emails. Tell me, you know, read it back to me."
+   ],
+   [
+    1391.5,
+    "What are you picking up about my preferences?"
+   ],
+   [
+    1394.6,
+    "And, you know, then you can tell it, oh yeah, I think that's right."
+   ],
+   [
+    1397,
+    "Actually no. And the other thing is that realistically, it's not like my past"
+   ],
+   [
+    1400.8,
+    "emails from three years ago were like, The best possible example to train on,"
+   ],
+   [
+    1405.1,
+    "right?"
+   ],
+   [
+    1405.3,
+    "Like if I had more time or today I might do it slightly differently."
+   ],
+   [
+    1408.6,
+    "Right. So I think it's, I kind of dumped all this in to give it initial"
+   ],
+   [
+    1411.5,
+    "context and sense of my style and then went back and forth with it to say,"
+   ],
+   [
+    1416,
+    "okay, based on all this now draft an email response to whatever is the last"
+   ],
+   [
+    1420.7,
+    "email in my inbox. And then go again, go back and forth and say."
+   ],
+   [
+    1424.2,
+    "Here's what I would change or what I'll realistically do a lot of times is"
+   ],
+   [
+    1426.9,
+    "I'll take its draft and just make the changes myself."
+   ],
+   [
+    1429.7,
+    "But then I try to remember to after that, send it back or tell it like, hey,"
+   ],
+   [
+    1433.6,
+    "look at what I actually ended up sending versus what you initially drafted and"
+   ],
+   [
+    1436.6,
+    "learn from the differences so that going forward, you can be more effective."
+   ],
+   [
+    1439.8,
+    "This is awesome. This makes me want to,"
+   ],
+   [
+    1444.1,
+    "I get what you're allergic."
+   ],
+   [
+    1446.8,
+    "And I'm allergic in theory, but then I just don't look that deeply."
+   ],
+   [
+    1450.5,
+    "But I'm going to do that. I'm going to after this say, You know, for school, I"
+   ],
+   [
+    1455.4,
+    "want all my output. It always does weird spacing and, and miss me with the"
+   ],
+   [
+    1460.1,
+    "colors."
+   ],
+   [
+    1460.6,
+    "I don't want dots and, and then incorporate all these like design things and"
+   ],
+   [
+    1466.1,
+    "help me figure out what my voice looks like."
+   ],
+   [
+    1469.7,
+    "Cause I, I, I think that's so not natural for me."
+   ],
+   [
+    1474.5,
+    "And I had never thought about, Hey, I just want to do the same thing with the"
+   ],
+   [
+    1478.9,
+    "design system. But in this case, I don't really know what I want."
+   ],
+   [
+    1483.4,
+    "Give me options. I think that's such a good, it sounds obvious from the design"
+   ],
+   [
+    1488.4,
+    "point of view, but because I'm not like, I don't like the words."
+   ],
+   [
+    1493.3,
+    "I never thought about doing that."
+   ],
+   [
+    1494.7,
+    "It's huge. And just to bring it to life a little bit in case it's helpful,"
+   ],
+   [
+    1497.9,
+    "some of the specific. I'm so sorry."
+   ],
+   [
+    1499.5,
+    "I have to poop. Okay, okay."
+   ],
+   [
+    1501.7,
+    "The coffee has gotten to me."
+   ],
+   [
+    1503.5,
+    "You make a run for it."
+   ],
+   [
+    1505.6,
+    "I like after this episode, yeah, I'm going to do this"
+   ],
+   [
+    1510.9,
+    "and I will include the skill in the description."
+   ],
+   [
+    1515.6,
+    "Because I need this. Yeah."
+   ],
+   [
+    1517.6,
+    "And when I was in the bathroom, the other thing I was thinking about that I"
+   ],
+   [
+    1520.9,
+    "need your advice on is it's not just by email."
+   ],
+   [
+    1525.7,
+    "I don't want my words by like the type."
+   ],
+   [
+    1528.9,
+    "I also want by the theme. So when I'm talking to my professor in Stanford"
+   ],
+   [
+    1533.8,
+    "versus when I'm talking as to a Run Your City parent."
+   ],
+   [
+    1538.5,
+    "Yeah. Yeah. And I think it's pretty much by that."
+   ],
+   [
+    1542.5,
+    "It's either like kind of this like formal corporate or this like fun,"
+   ],
+   [
+    1547.6,
+    "engaging, empowering. And then I think there's like kind of a third bucket"
+   ],
+   [
+    1550.2,
+    "that's like friends, family, that where I go way casual."
+   ],
+   [
+    1555.6,
+    "Give me advice. I'm going to do this right after this episode."
+   ],
+   [
+    1560.1,
+    "How do I, I almost think of it a grid."
+   ],
+   [
+    1562.3,
+    "We have columns and rows. Columns are like the theme and Rose are like email,"
+   ],
+   [
+    1566.5,
+    "Slack, whatever. How do I build this out?"
+   ],
+   [
+    1569,
+    "Totally. I think that's right."
+   ],
+   [
+    1569.7,
+    "And I think it literally can be as simple as just going into Claude and saying,"
+   ],
+   [
+    1573,
+    "Hey, I want to build out, you know, a skill to help you better represent my"
+   ],
+   [
+    1576.5,
+    "writing preferences, thinking about both different formats as well as"
+   ],
+   [
+    1580.5,
+    "different audiences or whatever areas of my life, et cetera."
+   ],
+   [
+    1584.9,
+    "And, you know, if you have the time, I think it works best to go and try to"
+   ],
+   [
+    1588,
+    "find some specific examples of where you feel like you're writing."
+   ],
+   [
+    1591,
+    "Or you can ask it. Yeah, or you can ask it."
+   ],
+   [
+    1592.3,
+    "and hey, go dig through my emails."
+   ],
+   [
+    1594,
+    "Obviously in that case, it might pull from some stuff that you wouldn't view"
+   ],
+   [
+    1598,
+    "as representative of what you want to be like, but that's a faster starting"
+   ],
+   [
+    1601.6,
+    "point."
+   ],
+   [
+    1601.9,
+    "And then I think just giving it a little bit of back and forth of feedback and"
+   ],
+   [
+    1605.9,
+    "advice and testing out up front."
+   ],
+   [
+    1608.1,
+    "Exactly, yeah. Like have it give you a couple examples and tell it what you"
+   ],
+   [
+    1612.7,
+    "like, what you don't, kind of tune it up a little bit."
+   ],
+   [
+    1615,
+    "And then I feel like the big thing is just then as you're using it, continuing"
+   ],
+   [
+    1619.8,
+    "to tell it, okay, here's what I actually sent, whatever, and it should ideally"
+   ],
+   [
+    1624.8,
+    "get better and better until it gets, you know, very close to your, your style"
+   ],
+   [
+    1628.7,
+    "that you want to use. Hi,"
+   ],
+   [
+    1630.4,
+    "We can even present in freaking voice memo where I can listen to it."
+   ],
+   [
+    1633.9,
+    "Yeah. Um, okay. How do I merge that then with, okay, this is like my style and"
+   ],
+   [
+    1638.4,
+    "what I like with like the winning writing skill and the humanizer skill."
+   ],
+   [
+    1642.3,
+    "And like, I now it knows my preference, but like low key, I kind of want it to"
+   ],
+   [
+    1647.1,
+    "like take some of my preference and then like learn from, you know, what's the"
+   ],
+   [
+    1651.2,
+    "best practice based off of data."
+   ],
+   [
+    1652.6,
+    "How, how would you say? Yeah, I would say."
+   ],
+   [
+    1655.4,
+    "You know, start with those two skills and feed that into and just say that"
+   ],
+   [
+    1658.9,
+    "like say I want to, you know, incorporate some of these best practices and"
+   ],
+   [
+    1663.5,
+    "skills that other folks have put together with my own personal flair and"
+   ],
+   [
+    1667,
+    "touch, whatever, and have it borrow across those when it's giving you"
+   ],
+   [
+    1672.3,
+    "examples."
+   ],
+   [
+    1673,
+    "And that is such a good piece of advice."
+   ],
+   [
+    1675.7,
+    "I think a lot of times it was what I was telling my friend the other day is"
+   ],
+   [
+    1681.3,
+    "so much of that. It's like it almost feels crazy to be like No, no, no, but"
+   ],
+   [
+    1685.2,
+    "like, you know this. Like, what do I do next?"
+   ],
+   [
+    1687.5,
+    "And it's like, I should ask Claude exactly what I'm asking you."
+   ],
+   [
+    1693.1,
+    "Yeah. And like, that's when it starts to become so empowering because it"
+   ],
+   [
+    1696.6,
+    "doesn't feel like, hey, the knowledge is on like kind of the other side of the"
+   ],
+   [
+    1700,
+    "wall."
+   ],
+   [
+    1700.5,
+    "The last thing I wanted to get your opinion and just kind of our thoughts on"
+   ],
+   [
+    1704.9,
+    "is how you think using both the text version of what"
+   ],
+   [
+    1710.6,
+    "you're saying and the design version, the personalization has impacted"
+   ],
+   [
+    1715.8,
+    "Run Your City, the nonprofit."
+   ],
+   [
+    1718.3,
+    "Yeah. I mean, there's tons of different ways."
+   ],
+   [
+    1720.1,
+    "You mentioned earlier the website."
+   ],
+   [
+    1721.3,
+    "Obviously that was a huge visual and just across all layers of"
+   ],
+   [
+    1726.8,
+    "communication, just a refresh on how we..."
+   ],
+   [
+    1728.8,
+    "You know, explain and present the organization to families and potential"
+   ],
+   [
+    1733.9,
+    "partners and all that. So having us be able to customize it so much more,"
+   ],
+   [
+    1737.9,
+    "really bring it to life instead of being constrained to the template in a"
+   ],
+   [
+    1741.8,
+    "website builder was, I think, pretty freeing and allowed us to exercise more"
+   ],
+   [
+    1746,
+    "creativity and really make it feel like us."
+   ],
+   [
+    1749.1,
+    "You know, in our grant process, too, I would say these tools."
+   ],
+   [
+    1755,
+    "Off the bat, didn't do a great job of explaining."
+   ],
+   [
+    1758.7,
+    "Really quick grant process."
+   ],
+   [
+    1760.4,
+    "Oh yeah. So for Run Your City, we are applying to different corporate grants"
+   ],
+   [
+    1765.1,
+    "or family foundation grants, et cetera."
+   ],
+   [
+    1767.8,
+    "And what we found is that a lot of these grants are asking similar questions,"
+   ],
+   [
+    1771.3,
+    "but they all have different word limits or specific ways of asking or..."
+   ],
+   [
+    1775.8,
+    "You need to tailor it to each."
+   ],
+   [
+    1778.1,
+    "They want to know our impact at the end of the day and they want it"
+   ],
+   [
+    1780.2,
+    "quantified."
+   ],
+   [
+    1781.4,
+    "But how they ask to get there is a little bit different."
+   ],
+   [
+    1784,
+    "Totally. And so what we did is we spent the time putting together ourselves a"
+   ],
+   [
+    1788.6,
+    "couple really high quality applications."
+   ],
+   [
+    1791.6,
+    "And then we fed those. You literally like, rotate yourself."
+   ],
+   [
+    1795,
+    "Yeah, or yeah, or we used AI to help with the first pass, but then we put in a"
+   ],
+   [
+    1798.9,
+    "lot of manual time, reviewing, tweaking, etc."
+   ],
+   [
+    1801.7,
+    "Yeah. But then what we could do is feed in and say, hey, these are brand"
+   ],
+   [
+    1804.8,
+    "applications that have been successful in the past or that we feel like really"
+   ],
+   [
+    1808,
+    "capture our, you know, ways that we want to communicate our mission, our"
+   ],
+   [
+    1812.1,
+    "impact, etc. Yeah. And then what you can do is marry that with our now live"
+   ],
+   [
+    1815.7,
+    "database that has our latest numbers."
+   ],
+   [
+    1817.7,
+    "Yes. You know, it's going to stay up to date."
+   ],
+   [
+    1821.1,
+    "And then now when we have a new application, we tell it, okay, use this grant"
+   ],
+   [
+    1824.9,
+    "writer skill based on our past best practices in combination with the latest"
+   ],
+   [
+    1829.6,
+    "data to take a first pass."
+   ],
+   [
+    1831.8,
+    "And so now the time that we need to review a given application is way, way"
+   ],
+   [
+    1835.4,
+    "less."
+   ],
+   [
+    1836.1,
+    "Like it's, you know, 95% ready when it first comes out."
+   ],
+   [
+    1840.4,
+    "I remember, first of all, I freaking love it."
+   ],
+   [
+    1843.3,
+    "And I love it for two things."
+   ],
+   [
+    1844.8,
+    "One is there's nothing you'd rather not do."
+   ],
+   [
+    1847.6,
+    "So I love you and Chloe and you bugged so much."
+   ],
+   [
+    1852.6,
+    "Second of all, I get so fired up and"
+   ],
+   [
+    1857.8,
+    "with the nonprofit,"
+   ],
+   [
+    1860.3,
+    "no one makes money. You only care about impact to the kids."
+   ],
+   [
+    1864.6,
+    "So any haters of AI, this is a use case that I"
+   ],
+   [
+    1869.9,
+    "love because it allows us to To communicate our"
+   ],
+   [
+    1875.5,
+    "impact in our mission and do things like that, that we want to be done and we"
+   ],
+   [
+    1880.7,
+    "want to have the financial backing."
+   ],
+   [
+    1882.4,
+    "But realistically, I would rather your brain like back on the theory of"
+   ],
+   [
+    1888,
+    "change and back on, you know, what is our strategy and how do we, you know,"
+   ],
+   [
+    1891.8,
+    "work with our teams with the right to make it happen."
+   ],
+   [
+    1893.5,
+    "Yeah. Doing the thing and talking about doing the thing."
+   ],
+   [
+    1895.9,
+    "And I think that's what's so amazing about some of these examples that don't"
+   ],
+   [
+    1900.2,
+    "come to light is. Is we hear about like, you know, the startup with 20"
+   ],
+   [
+    1905.9,
+    "agents or, you know, whatever, whatever."
+   ],
+   [
+    1908.1,
+    "But there's incredible examples where this enables truly only"
+   ],
+   [
+    1913.7,
+    "deepening impacts and making the world a better place, which I don't think is"
+   ],
+   [
+    1919.2,
+    "the classic AI example that at least I come to mind in the general."
+   ],
+   [
+    1923.7,
+    "And I think it's fun to be able to like."
+   ],
+   [
+    1925.8,
+    "Talk about it because it gets me more excited about AI and then it fuels me"
+   ],
+   [
+    1929,
+    "for some of the more complicated discussions."
+   ],
+   [
+    1931.2,
+    "And like the funders also want us to be spending our time actually doing the"
+   ],
+   [
+    1934.5,
+    "work, creating the impact."
+   ],
+   [
+    1935.9,
+    "So I think it really can be a mutually beneficial thing."
+   ],
+   [
+    1938.3,
+    "And it's just the key is that we make sure that these tools are used in a way"
+   ],
+   [
+    1941.6,
+    "that doesn't misrepresent what we're doing."
+   ],
+   [
+    1943.3,
+    "Right. And that's just a matter of, you know, doing the work to set them up"
+   ],
+   [
+    1946.6,
+    "correctly and still having either the people of the systems in place to review"
+   ],
+   [
+    1949.8,
+    "the output before it's actually sent."
+   ],
+   [
+    1952.4,
+    "Yeah. So yeah, I think it's really important to."
+   ],
+   [
+    1956.4,
+    "Take the time to set this up in a way where you're not going to risk your"
+   ],
+   [
+    1959.3,
+    "credibility."
+   ],
+   [
+    1959.9,
+    "But once you can do that, I think it opens up all kinds of possibilities, both"
+   ],
+   [
+    1962.8,
+    "for the grantees, the grantors, like everybody in this ecosystem in terms of"
+   ],
+   [
+    1967.1,
+    "time saving, increasing and focusing more on impact."
+   ],
+   [
+    1969.7,
+    "I love that. I love that. I love that."
+   ],
+   [
+    1971.8,
+    "I love that. To be honest, we got to wrap because I got to build out my"
+   ],
+   [
+    1975.3,
+    "writing skill. Let's do it."
+   ],
+   [
+    1977,
+    "I would love to have another deep dive on where we use AI across our"
+   ],
+   [
+    1982.7,
+    "nonprofit."
+   ],
+   [
+    1983.2,
+    "And I I think that'd be an amazing episode, just to brainstorm us to know of"
+   ],
+   [
+    1986.6,
+    "where we're using it today, but also where do we kind of want to augment what"
+   ],
+   [
+    1989.8,
+    "we're doing to set us up well for the next year."
+   ],
+   [
+    1993,
+    "I love it. Stay tuned for that."
+   ],
+   [
+    1995.8,
+    "I love this stuff. I fricking eat it up."
+   ],
+   [
+    1999.4,
+    "All right, thank you for giving me a skill and giving me some words."
+   ],
+   [
+    2002.7,
+    "Thank you. We will see you all on the Flippity Flop."
+   ],
+   [
+    2005.8,
+    "Peace."
+   ]
+  ]
+ }
+}

@@ -51,3 +51,9 @@ Pruned 2026-10-03. Josh resolved these items: the Episode 002 replacement choice
 ## Homepage copy choices — 2026-11-25
 
 Resolved by Josh's production instruction. See the November 25 release decision for the chosen copy, navigation and guide cover.
+
+## Episode pages and search (GEO) — 2026-11-29
+
+- Which surname should the site and structured data use for Mary? The GEO brief and the caption glossary say "Mary Eiland"; the homepage About section, the bonus episode's YouTube description and the Builds page say "Mary Blankemeier". The `geo-site` branch uses "Mary Eiland" with "Mary Blankemeier" as `alternateName`.
+- Who adds each new episode to `04_PUBLISHING/site-episode-pages/manifest.json` and runs the `--import`, and when (at closeout)? Until someone does, a new episode's card links to YouTube.
+- Should the homepage show all episodes, or link to an all-episodes page, instead of the six newest plus "All on YouTube"?
