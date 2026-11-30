@@ -201,16 +201,16 @@ page = f'''<!doctype html>
     <div class="g-opening">
       <section class="g-hero">
         <div class="h-wrap g-hero__inner">
-          <p class="kick">Free study guide</p>
+          <p class="kick">A free study guide</p>
           <h1><span class="g-hero__kick">AI from</span> <span class="g-hero__big">0 to 1</span></h1>
-          <p class="g-hero__sub">{PITCH}. <span class="g-screen-only">Keep scrolling</span><span class="g-print-only">Keep going</span>, it gets deeper</p>
-          <div class="g-hero__ctas"><a class="h-btn" href="#level-0-0">Dive in</a><a class="h-btn h-btn--ghost g-screen-only" href="{PDF_URL}" download>Download the PDF</a><a class="h-btn h-btn--ghost g-print-only" href="{SITE}/guide">Read online</a></div>
-          <img class="g-hero__hosts" src="/images/hosts-sticker-640.webp" width="640" height="421" alt="Mary and Josh">
+          <p class="g-hero__start">Anyone can learn this.<br>Start here</p>
+          <div class="g-hero__ctas g-screen-only"><a class="h-btn" href="#level-0-0">Dive in</a><a class="h-btn h-btn--ghost" href="{PDF_URL}" download>Download the PDF</a></div>
+          <div class="g-hero__duo"><img class="g-duo__josh" src="/images/josh-sticker.webp" width="497" height="578" alt="Josh"><img class="g-duo__mary" src="/images/mary-sticker.webp" width="395" height="629" alt="Mary"></div>
           <a class="h-wm g-print-only" href="/" aria-label="Out of Our Depth home"><span class="h-wm__k">Out of our</span><span>Depth</span></a>
         </div>
       </section>
-      <section class="g-why h-wrap"><div class="g-narrow"><p class="kick">Why we made this</p>{WHY}</div></section>
     </div>
+    <section class="g-why h-wrap"><div class="g-narrow"><p class="kick">Why we made this</p>{WHY}</div></section>
     {''.join(level_section(lv, i) for i, lv in enumerate(levels))}
     <section class="lv lv--6 dk" data-depth id="debates"><div class="h-wrap">
       <header class="lv-head lv-head--word"><span class="ft" aria-hidden="true">The bottom</span><div><p class="kick">No right answers down here</p><h2>10 <span class="blue">debates</span></h2><p class="promise">We don't agree on half of these. Pick a side for a follow-up question</p><p class="g-small"><a class="g-print-only" href="{SITE}/guide#debates">Vote in the online guide</a><span class="g-print-only">. </span>We're tallying anonymous picks so we can share the split once enough people weigh in</p></div></header>

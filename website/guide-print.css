@@ -58,19 +58,21 @@ body.guide { print-color-adjust: exact; -webkit-print-color-adjust: exact; font-
   background: var(--cream);
 }
 .guide .g-hero {
-  height: 8.65in;
+  height: 11in;
   padding: 0;
   display: grid;
   align-items: center;
 }
 .g-hero__kick { font-size: 52pt; }
 .g-hero__big { font-size: 116pt; }
-.g-hero__sub { font-size: 16pt; max-width: 5in; }
-.g-hero__hosts { animation: none; width: 4.5in; }
-.g-hero .h-wm { order: -1; margin-bottom: .42in; font-size: 25pt; }
+.g-hero__start { font-size: 22pt; margin: .38in 0 .5in; }
+.g-duo__josh { height: 2.3in; }
+.g-duo__mary { height: 2.4in; margin-top: .18in; }
+.g-hero__duo { gap: .32in; margin-top: 0; }
+.g-hero .h-wm { margin-top: .75in; font-size: 18pt; }
 .guide .h-btn { height: auto; padding: 8pt 14pt; font-size: 10pt; }
 
-.lv--0 { page: surface; }
+.lv--0, .guide .g-why { page: surface; }
 .lv--1 { page: shallow; }
 .lv--2 { page: midwater; }
 .lv--3 { page: under; }

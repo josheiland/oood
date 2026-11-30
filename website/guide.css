@@ -22,7 +22,12 @@
 .g-hero__big { display: block; font-size: 168px; line-height: .86; letter-spacing: -.035em; color: var(--blue); }
 .g-hero__sub { margin: 24px auto 30px; max-width: 560px; font-size: 21px; line-height: 1.45; font-weight: 500; }
 .g-hero__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
-.g-hero__hosts { width: 380px; height: auto; margin-top: 40px; transform: rotate(-2deg); animation: g-float 6s ease-in-out infinite alternate; }
+.g-hero__start { margin: 26px 0 30px; font-weight: 800; text-transform: uppercase; font-size: 30px; line-height: 1.05; letter-spacing: -.01em; }
+/* Photo stickers: Josh on the left, heads the same size and level (Josh at 96% of Mary's height, chins lined up) */
+.g-hero__duo { display: flex; justify-content: center; align-items: flex-start; gap: 34px; margin-top: 40px; }
+.g-hero__duo img { display: block; width: auto; }
+.g-duo__josh { height: 250px; }
+.g-duo__mary { height: 260px; margin-top: 19px; }
 @keyframes g-float { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-12px) rotate(-.5deg); } }
 .g-why { padding-top: 48px; padding-bottom: 24px; }
 .g-why p:not(.kick) { margin: 0 0 14px; font-size: 19px; line-height: 1.6; }
@@ -191,7 +196,10 @@
   .g-hero__big { font-size: 92px; }
   .g-hero__sub { font-size: 18px; }
   .g-hero__ctas { flex-direction: column; align-self: stretch; }
-  .g-hero__hosts { width: 86%; margin-top: 28px; }
+  .g-hero__start { font-size: 22px; }
+  .g-duo__josh { height: 180px; }
+  .g-duo__mary { height: 188px; margin-top: 14px; }
+  .g-hero__duo { gap: 22px; margin-top: 28px; }
   .g-why p:not(.kick) { font-size: 17px; }
   .guide .cards, .mos, .debates, .map-row, .build { grid-template-columns: 1fr; }
   .build { padding: 20px; gap: 18px; } .build h2 { font-size: 24px; }
@@ -208,7 +216,7 @@
   .g-finish { padding: 40px 0 64px; }
   .g-finish h2 { font-size: 64px; }
 }
-@media (prefers-reduced-motion: reduce) { .g-hero__hosts { animation: none; } .mo__in { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .mo__in { transition: none; } }
 @media (max-width: 380px) {
   .lv-head--word .ft { font-size: clamp(36px, 12vw, 46px); }
   .mo__a { font-size: 24px; }
