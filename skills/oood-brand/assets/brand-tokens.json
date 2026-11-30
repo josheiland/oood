@@ -1,0 +1,67 @@
+{
+  "source": "Out of Our Depth Brand Kit.zip",
+  "version": "v2, September 2026",
+  "adopted": "2026-09-25",
+  "colors": {
+    "blue": "#38B6FF",
+    "small_blue": "#0A6BB8",
+    "cream": "#FBF1E5",
+    "foam": "#FDF8F2",
+    "navy": "#0B2A45",
+    "tint": "#BDE5FF",
+    "sky": "#BDE5FF"
+  },
+  "fonts": {
+    "display": {
+      "family": "Teachers",
+      "weight": 800,
+      "case": "uppercase"
+    },
+    "body": {
+      "family": "Teachers",
+      "weights": [
+        400,
+        600
+      ]
+    },
+    "labels": {
+      "family": "JetBrains Mono",
+      "case": "uppercase"
+    }
+  },
+  "waterline_fraction": [
+    0.55,
+    0.62
+  ],
+  "chapter_hold_seconds": 1.5,
+  "chapter_move_pixels": 24,
+  "lower_third_wipe_ms": 300,
+  "thumbnail_max_words": 3,
+  "thumbnail_min_cap_height_fraction": 0.12,
+  "thumbnail_tile_width_fraction": 0.11,
+  "vertical_safe_fraction": 0.14,
+  "updated": "2026-11-25",
+  "color_share": {
+    "neutral_and_photo": 0.7,
+    "navy": 0.2,
+    "blue": 0.1
+  },
+  "depth_steps": {
+    "0ft": "#FBF1E5",
+    "3ft": "#E9F3F8",
+    "6ft": "#CDE8F8",
+    "9ft": "#93D1F7",
+    "12ft": "#38B6FF",
+    "deep_end": "#0B2A45"
+  },
+  "mascots": {
+    "josh": "03_ASSETS/mascots/mascot-josh-sub.png",
+    "mary": "03_ASSETS/mascots/mascot-mary-floatie.png",
+    "use": "separate set; never as stickers or the cursor"
+  },
+  "stickers": {
+    "josh": "03_ASSETS/stickers/josh-sticker.webp",
+    "mary": "03_ASSETS/stickers/mary-sticker.webp",
+    "josh_height_vs_mary": 0.96
+  }
+}
