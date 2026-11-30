@@ -875,3 +875,10 @@ Mary finalized the brand guide and the mascot pair on 25 Nov: Josh in the steel-
 
 Mary picked homepage option A: no mascot on the homepage. The two real photo stickers and their slow float stay. The mascot pair lives on other pages and as the cursor, which still needs her go before it goes live.
 
+## 2026-11-30 — Photo stickers everywhere, mascots cursor-only, Shorts in two cuts
+
+- Decided by Mary. "Our stickers" are the two homepage photo stickers (now also in `03_ASSETS/stickers/`). They go on guides, posts, carousel endings and the Shorts end card.
+- The mascots are only the website cursor. Never on Shorts, guides, carousels, posts, end cards or thumbnails.
+- The marker asterisk is barely used; it felt generic. Human-made touches (real photos, photo stickers) instead.
+- A logo in the middle of a layout is always the centered lockup.
+- Shorts get a clean cut and a branded cut, each with the room or no background, with a tight crop that keeps the hair. Details in `03_ASSETS/brand-guidelines.md` ("Final guide, 2026-11-30"), example frames in `03_ASSETS/shorts-examples/`.

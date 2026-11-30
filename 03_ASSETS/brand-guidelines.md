@@ -24,6 +24,8 @@ Superseded where it differs by the 25 Nov section below. Mary signed off on the 
 
 ## Final guide, 2026-11-25 (Mary)
 
+Superseded where it differs by the 30 Nov section below.
+
 Mary finalized the mascots and the brand guide on 25 Nov. This section wins over everything above it, including the 21 Nov summary. The guide with pictures is the "OOOD Brand Guide" page (https://claude.ai/artifact/NwsKzmYcGUPGR1zjU1vYiR, private), with a PDF copy sent to Josh in Slack on 25 Nov.
 
 ### Locked, not reopening
@@ -91,6 +93,38 @@ Teachers ExtraBold, OUT OF OUR stacked over DEPTH, same gap (about a tenth of DE
 - Intro tagline: FIGURING OUT AI TOGETHER
 - Bio: Underprepared newlyweds at Stanford GSB, learning AI out loud
 - Outro: Love it? Tell Mary. Hate it? Tell Josh.
+
+## Final guide, 2026-11-30 (Mary)
+
+Mary's 30 Nov decisions. This section wins over the 25 Nov section and everything above it where they differ. The guide page and its PDF were updated the same day.
+
+### Stickers are the photo stickers
+
+- "Our stickers" means the two homepage photo stickers: `03_ASSETS/stickers/josh-sticker.webp` and `mary-sticker.webp` (real photos with a cream outline, same files as `website/images/`).
+- Use them on the guide, posts, carousel endings and the Shorts end card. Side by side, never overlapping, Josh on the left, faces the same size (show Josh's file at about 81% of Mary's file height so the faces match). Keep the cream outline; no box, no extra shadow. One sticker moment per piece.
+- Never cut new stickers from other photos without Mary's OK.
+
+### Mascots: website cursor only
+
+- The two mascot files stay final, but their only job is the website cursor on computers, on pages other than the homepage, and only once Mary says go.
+- Never on Shorts, guides, carousels, Instagram posts, end cards, intro cards or thumbnails. This replaces the 25 Nov "where they go" list.
+
+### Symbol: barely used
+
+- The marker asterisk reads generic (Mary calls it the snowflake). Do not add it to new pieces. It stays only on the live PDF cover until that cover is redone; the next cover should drop it or use the photo stickers.
+- Lean on human-made touches instead: real photos, the photo stickers, the hand-drawn underline under a Shorts hook word.
+
+### Logo in the middle is always the centered logo
+
+- Anywhere the Out of Our Depth logo sits in the middle of a layout (end cards, covers, carousel slides), use the centered lockup. The flush-left lockup is only for left-aligned corners.
+
+### Shorts: two cuts, tight crop
+
+- Every Short gets a **clean** cut (one caption line in the cream seam, Teachers 600, navy) and a **branded** cut (hook in Teachers 800 caps with one blue word and the hand-drawn blue underline, then captions, then the blue end card).
+- Each cut can run with the real room behind the hosts or with no background (cutouts on cream). Mary decides per batch.
+- Crop: the head fills about two thirds of its panel, the hair stays in with a small even gap above it, no empty wall or white space. Josh's panel on top, Mary's below, cream seam between them, same zoom.
+- Branded end card: blue background, the centered cream logo, the photo stickers, then "Watch the full episode" and "YouTube, Spotify or Apple Podcasts" in navy. Never the mascot.
+- Example frames: `03_ASSETS/shorts-examples/` (from Photo Booth stills, so soft; real 4K frames will be sharp; words are example words).
 
 ## Feeling and voice
 

@@ -1,18 +1,21 @@
 ---
 name: oood-brand-visuals
-description: Create or review any Out of Our Depth visual (popups, chapter cards, lower thirds, thumbnails, Shorts, Instagram posts, covers, PDFs, website pieces, mascot stickers) using the final 25 Nov 2026 brand guide.
+description: Create or review any Out of Our Depth visual (popups, chapter cards, lower thirds, thumbnails, Shorts, Instagram posts, covers, PDFs, website pieces, photo stickers) using the final brand guide (25 Nov 2026, updated 30 Nov).
 ---
 
 # OOOD brand visuals
 
-## Final guide, 25 Nov 2026
+## Final guide, 25 Nov 2026 (updated 30 Nov)
 
-The brand guide is final. In `brand-guidelines.md`, the "Final guide, 2026-11-25" section wins over everything older in that file. The short version:
+The brand guide is final. In `brand-guidelines.md`, the "Final guide, 2026-11-30" section wins, then the "2026-11-25" section, over everything older in that file. The short version:
 
 - Cream, navy and one bright blue moment per frame. Teachers 800 caps with one blue word; JetBrains Mono for labels only. No serif ever.
-- The marker asterisk is the only symbol. Covers, guides and Instagram use the bare wordmark, not the square tile.
+- Stickers are the two homepage photo stickers in `assets/stickers/` (30 Nov). Use them on guides, posts, carousel endings and the Shorts end card: side by side, Josh on the left, faces the same size, cream outline kept.
+- The marker asterisk is barely used (30 Nov: it reads generic). Do not add it to new pieces. Prefer human-made touches: real photos, the photo stickers. Covers, guides and Instagram use the bare wordmark, not the square tile.
+- A logo in the middle of a layout is always the centered lockup, never the flush-left one.
 - Check every draft against the "Never, on any surface" list before you deliver it. A draft that breaks one goes back.
-- Mascots: only the two approved files in `assets/mascots/` (Josh in the steel-blue sub, Mary on the striped motor floatie). Use them as a pair, same size, Josh on the left. They may flip. Never redraw, recolor, regenerate, tilt, box or re-outline them. One mascot moment per piece. Not on the homepage (option A, 28 Nov: the real photo stickers stay there) and not on YouTube thumbnails until Mary decides.
+- Mascots: only the two approved files in `assets/mascots/` (Josh in the steel-blue sub, Mary on the striped motor floatie), and only as the website cursor (30 Nov). Never on Shorts, guides, carousels, posts, end cards or thumbnails, and not on the homepage. Never redraw, recolor, regenerate, tilt, box or re-outline them.
+- Shorts (30 Nov): make a clean cut (captions only) and a branded cut (hook with one blue word and the blue underline, then the blue end card with the centered logo and the photo stickers). Each with the room or with no background. Tight crop: head about two thirds of its panel, hair kept, no empty wall.
 - YouTube thumbnail style is still open. Show options; do not pick for the hosts.
 - **Shorts, reels, carousels and stories: read [shorts learnings](references/shorts-learnings.md) first.** It holds what Mary has said about real batches (keep the hosts big, less text, generous spacing, always ship raw clips with the reels) and it wins over older defaults. Add her new feedback to it after every batch.
 
