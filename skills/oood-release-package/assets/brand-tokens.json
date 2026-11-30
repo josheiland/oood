@@ -55,12 +55,13 @@
     "deep_end": "#0B2A45"
   },
   "mascots": {
-    "status": "retired 2026-11-30",
-    "archive": "03_ASSETS/archive/mascots-retired-2026-11-30/"
+    "josh": "03_ASSETS/mascots/mascot-josh-sub.png",
+    "mary": "03_ASSETS/mascots/mascot-mary-floatie.png",
+    "use": "separate set; never as stickers or the cursor"
   },
   "stickers": {
     "josh": "03_ASSETS/stickers/josh-sticker.webp",
     "mary": "03_ASSETS/stickers/mary-sticker.webp",
-    "josh_height_vs_mary": 0.91
+    "josh_height_vs_mary": 0.96
   }
 }

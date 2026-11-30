@@ -96,49 +96,51 @@ Teachers ExtraBold, OUT OF OUR stacked over DEPTH, same gap (about a tenth of DE
 
 ## Final guide, 2026-11-30 (Mary)
 
-Mary's 30 Nov decisions. This section wins over the 25 Nov section and everything above it where they differ. The guide page and its PDF were updated the same day.
+This section wins over everything above it. The guide page (https://claude.ai/artifact/NwsKzmYcGUPGR1zjU1vYiR, private) and its PDF match it.
 
-### Stickers are the photo stickers
+### At a glance
 
-- "Our stickers" means the two homepage photo stickers: `03_ASSETS/stickers/josh-sticker.webp` and `mary-sticker.webp` (real photos with a cream outline, same files as `website/images/`).
-- Use them on the guide, posts, carousel endings and the Shorts end card. Side by side, never overlapping, Josh on the left, faces the same size (heads the same size, hair included: show Josh's file at about 91% of Mary's file height). Keep the cream outline; no box, no extra shadow. One sticker moment per piece.
-- Never cut new stickers from other photos without Mary's OK.
+- Cream `#FBF1E5`, navy `#0B2A45`, bright blue `#38B6FF` as the one accent per frame.
+- Teachers 800 caps with one blue word. JetBrains Mono for labels. No serif.
+- The logo is centered whenever it sits in the middle of a layout. Flush left only in corners.
+- No symbol. The asterisk and the snowflake are not used anywhere, covers included. Real photos and the photo stickers carry the human feel.
 
-### Mascots: retired
+### Stickers
 
-- Retired 30 Nov. Josh did not like them as the cursor, and they were already off every other surface. Do not use them anywhere. The files sit in `03_ASSETS/archive/mascots-retired-2026-11-30/` for the record only. Everything in the 25 Nov "Mascots" section is void.
+- The two homepage photo stickers: `03_ASSETS/stickers/josh-sticker.webp`, `mary-sticker.webp` (real photos, cream outline). On guides, posts, carousel endings and the Shorts end card. Pages without a host photo use them.
+- Side by side, never overlapping, Josh on the left.
+- Heads the same size and level, hair included: Josh's file at 96% of Mary's file height, chins lined up. (Face-width matching at 81 to 91% made Mary look bigger.)
+- Cream outline. No box, no extra shadow, no tilt. One sticker moment per piece. New cutouts need Mary's OK.
 
-### Symbol: barely used
+### Mascots
 
-- The marker asterisk reads generic (Mary calls it the snowflake). Do not add it to new pieces. It stays only on the live PDF cover until that cover is redone; the next cover should drop it or use the photo stickers.
-- Lean on human-made touches instead: real photos and the photo stickers.
+- `03_ASSETS/mascots/mascot-josh-sub.png` and `mascot-mary-floatie.png`. A separate set from the stickers, placed by hand only.
+- Never used as stickers, never the website cursor (Josh didn't like it), never on Shorts.
+- Never redrawn, recolored or regenerated. A pair, same size, Josh on the left; may flip. White outline, no box, no tilt.
 
-### Logo in the middle is always the centered logo
+### Shorts
 
-- Anywhere the Out of Our Depth logo sits in the middle of a layout (end cards, covers, carousel slides), use the centered lockup. The flush-left lockup is only for left-aligned corners.
+- 1080x1920, all video. Josh on top, Mary below, equal panels. Heads the same size and level, hair in, small even gap above, no empty wall.
+- When one person talks for a while, go full screen on them sometimes, mixed with stacked.
+- Diagram moments: the talker stays on top with the words; a cream diagram sits below. Words on cream are plain navy.
+- Caption style (only for what we say, plus the hook): Teachers 800 caps, white, navy outline, one blue word, centered on the line where the panels meet; low over the shirt on a full-screen talker. Two lines max, only words actually said. No underline, no highlight blocks.
+- Labels and jokes: small JetBrains Mono caps beside a head, never in the caption spot. The arrow starts under the last word, curves toward the person, stops short of the face, never crosses text.
+- Pop-ins (real photos and screenshots): tilted about 4 degrees, set low in open space beside a head, never over a face, hair, words or the person talking.
+- Two versions of every Short. **Branded:** hook, captions, end card, calm. **Entertaining:** something new every 2 to 3 seconds: pop-ins, a punch-in on the punchline (both panels together), mono labels that poke fun at us, never at the viewer. Both 20 to 30 seconds, cold open on the payoff, one clear lesson. Both go out as trial reels first; the one that holds viewers longer goes to the main grid.
+- End card: blue. The one takeaway on top (navy with one cream word), the photo stickers, "Watch the full episode" and "YouTube, Spotify or Apple Podcasts" in navy, a small centered cream logo at the bottom.
+- Look: soft light, gentle skin, never filtered or reshaped. First frame is a face. No mascots.
+- Examples and a motion mock (built from stills): `03_ASSETS/shorts-examples/`.
 
-### Shorts: all video, outlined words (Mary's idea, 30 Nov)
+### Thumbnails, covers, cards
 
-- No cream seam. Both panels are video (Josh on top, Mary below, equal panels). All you see is video.
-- Words are white Teachers with a navy outline (the thumbnail treatment), centered horizontally and centered on the line where the two panels meet. Never on a face or hair. No underline, no highlight blocks. Hook a little smaller than before (about 74 px on a 1080-wide frame; captions about 56 px).
-- Diagram moments: only when a picture explains it better than the words. A cream panel with the diagram goes on top and the video sits below. Words on cream are plain navy, no outline.
-- Heads are always the same size, hair included. Tight crop, hair kept, a small even gap above, no empty wall. Never make one host bigger than the other.
-- Two cuts: **clean** (one outlined caption line) and **branded** (outlined hook, Teachers 800 caps with one blue word, then captions, then the blue end card).
-- End card, top to bottom, evenly spaced: the one clear takeaway from the video (Teachers 800 caps, navy with one cream word), the photo stickers with heads level and the same size, "Watch the full episode" and "YouTube, Spotify or Apple Podcasts" in navy, then a small centered cream logo at the bottom.
-- Example frames: `03_ASSETS/shorts-examples/` (Photo Booth stills, so soft; words and diagram are examples).
+- YouTube thumbnails: the full real photo, white words with one blue word and a navy outline, bottom left, never over a face, no logo. Built in Figma; YouTube Test and Compare picks between versions.
+- Study guide and PDF covers: calm center, "AI from", a big blue 0 to 1, "Anyone can learn this. Start here". No asterisk.
+- Outro card: the small words (TELL MARY, TELL JOSH, LET US KNOW) in navy; cream on blue is too faint.
+- Instagram carousels end on the photo stickers.
 
-### Open calls (Mary to decide; recommendations in the guide page)
+### Website
 
-1. Study guide cover: drop the asterisk (recommended) or keep it.
-2. Which cut goes where: branded on the main grid and YouTube Shorts, clean as trial reels (recommended).
-3. Diagrams: at most one per Short, from one cream Figma template (recommended).
-4. One talker: stay stacked (recommended) or go full screen on that person.
-5. Outro card: small cream words become navy (recommended).
-6. Who stands on the left: the homepage has Mary on the left; everything else has Josh on the left. Recommended: Josh on the left everywhere and flip the homepage.
-
-### Thumbnails: option A, final 30 Nov
-
-- The full real photo, warm and bright. White words with one blue word and a navy outline, bottom left, below the faces. No highlight, no logo, nothing over faces. One real prop when it helps. Option B (the navy set) is dropped. YouTube Test and Compare still has the last word.
+- Homepage update in PR #3 (branch `site/josh-left-equal-heads`): Josh on the left, heads the same size and level. Merge after checking the preview.
 
 ## Feeling and voice
 

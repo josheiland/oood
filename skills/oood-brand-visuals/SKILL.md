@@ -5,23 +5,22 @@ description: Create or review any Out of Our Depth visual (popups, chapter cards
 
 # OOOD brand visuals
 
-## Final guide, 25 Nov 2026 (updated 30 Nov)
+## Final guide (30 Nov 2026)
 
-The brand guide is final. In `brand-guidelines.md`, the "Final guide, 2026-11-30" section wins, then the "2026-11-25" section, over everything older in that file. The short version:
+In `brand-guidelines.md`, the "Final guide, 2026-11-30" section wins over everything older. The short version:
 
-- Cream, navy and one bright blue moment per frame. Teachers 800 caps with one blue word; JetBrains Mono for labels only. No serif ever.
-- Stickers are the two homepage photo stickers in `assets/stickers/` (30 Nov). Use them on guides, posts, carousel endings and the Shorts end card: side by side, Josh on the left, heads the same size and level, hair included (Josh's file at about 91% of Mary's height, chins lined up), cream outline kept.
-- The marker asterisk is barely used (30 Nov: it reads generic). Do not add it to new pieces. Prefer human-made touches: real photos, the photo stickers. Covers, guides and Instagram use the bare wordmark, not the square tile.
-- A logo in the middle of a layout is always the centered lockup, never the flush-left one.
-- Check every draft against the "Never, on any surface" list before you deliver it. A draft that breaks one goes back.
-- Mascots: retired 30 Nov. Never use them. Use the photo stickers or real photos.
-- Shorts (30 Nov): all video, no cream seam. White words with a navy outline, centered on the line where the panels meet, never on a face or hair, no underline. Diagram moments: cream panel with the diagram on top, video below, navy words on cream. Heads always the same size and level; never make one host bigger. Clean cut (captions only) and branded cut (hook with one blue word, then the end card: takeaway on top, photo stickers, "Watch the full episode", small centered logo at the bottom).
-- YouTube thumbnails (30 Nov): option A. Full real photo, white words with one blue word and a navy outline, bottom left, no highlight, nothing over faces.
-- **Shorts, reels, carousels and stories: read [shorts learnings](references/shorts-learnings.md) first.** It holds what Mary has said about real batches (keep the hosts big, less text, generous spacing, always ship raw clips with the reels) and it wins over older defaults. Add her new feedback to it after every batch.
+- Cream, navy and one bright blue moment per frame. Teachers 800 caps with one blue word; JetBrains Mono for labels only. No serif. No asterisk or snowflake anywhere.
+- A logo in the middle of a layout is always the centered lockup.
+- Stickers are the two homepage photo stickers in `assets/stickers/`: side by side, Josh on the left, heads the same size and level (Josh's file at 96% of Mary's height, chins lined up). Never make one host bigger.
+- Mascots (`assets/mascots/`) are a separate set: never stickers, never the cursor, never on Shorts. Never redraw them.
+- Shorts: all video, stacked, heads equal. The caption style (Teachers 800 caps, white, navy outline, one blue word, on the panel join) is only for what we say and the hook. Labels are small mono caps beside a head with an arrow that never crosses text. Pop-ins tilt about 4 degrees and sit low in open space, never over a face or the talker. Diagrams on cream below the talker. Branded and entertaining versions; end card with the takeaway, stickers and a small logo.
+- Thumbnails: full real photo, outlined white words with one blue word, bottom left.
+- Check every draft against the "Never, on any surface" list before you deliver it.
+- **Shorts, reels, carousels and stories: read [shorts learnings](references/shorts-learnings.md) first** and add Mary's new feedback after every batch.
 
 Read live `03_ASSETS/brand-guidelines.md` and `brand-tokens.json` when available; otherwise use [brand guide](references/brand-guide.md) and `assets/brand-tokens.json`. The source ZIP was supplied and adopted by Josh on 2026-09-25. Read [editorial direction](references/editorial-direction.md) for tone. Live instructions override snapshots.
 
-Inspect original artwork and the actual target frame before modifying or compositing it. The kit contains older assets that conflict with its current instructions: the primary icon is square and two-line, not `icon-circle.png`. Preserve originals; do not infer approved variants from filenames. Do not invent host photos or redraw the logo with generative imagery. AI-made objects are fine; AI never makes or alters a host's face.
+Inspect original artwork and the actual target frame before modifying or compositing it. The kit contains older assets that conflict with its current instructions: the primary icon is square and two-line, not `icon-circle.png`. Preserve originals; do not infer approved variants from filenames. Do not invent host photos or redraw the logo with generative imagery. AI-made objects are fine; AI never makes or alters a host's face, except the two approved mascot files.
 
 Use Teachers, the kit colors, and the cream/foam waterline. Render typography and exact brand geometry deterministically in vector/layout tools. AI image generation may help a specifically requested illustration or background, but must not replace exact type/logo composition or fabricate documentary evidence. If fonts are missing, resolve them or report the blocker; no silent font substitution in final assets.
 
