@@ -133,10 +133,15 @@ This section wins over everything above it. The guide page (https://claude.ai/ar
 
 ### Thumbnails, covers, cards
 
-- YouTube thumbnails: the full real photo, white words with one blue word and a navy outline, bottom left, never over a face, no logo. Built in Figma; YouTube Test and Compare picks between versions.
-- Study guide and PDF covers: calm center, "AI from", a big blue 0 to 1, "Anyone can learn this. Start here". No asterisk.
-- Outro card: the small words (TELL MARY, TELL JOSH, LET US KNOW) in navy; cream on blue is too faint.
+- YouTube thumbnails: the full real photo with one warm, even grade (never washed out or gray). Words in Teachers ExtraBold caps, white, navy outline, one blue word. Bottom left; top left if that would cover a face; top right only when both would. Never on a face. No logo.
+- Props: real photos of objects (the globe, eggs) or flat cards (the email card, SKILL.md card, the "Loading / Updating your AI skills" card). No cartoon or illustrated objects, nothing that looks AI-made. Diagrams are the exception.
+- Kids episodes: a real Run Your City photo of kids, only with a signed media release.
+- Blur: cut us out, fill the background behind us, then blur. Never a glow or halo around hair or faces.
+- The 12 current thumbnails live in `03_ASSETS/thumbnails/`, rendered by `scripts/render-thumbnails.py`. Render to images (not live HTML text), so the PDF never shows hollow outlined words.
+- Study guide and PDF covers: calm center, "AI from", a big blue 0 to 1, "Anyone can learn this. Start here", then the photo stickers (heads the same size). No asterisk.
+- Outro card: the small words (TELL MARY, TELL JOSH, LET US KNOW) in navy.
 - Instagram carousels end on the photo stickers.
+- Mascots: now and then for fun (an occasional post, story or carousel slide), never on most pieces.
 
 ### Website
 

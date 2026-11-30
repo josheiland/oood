@@ -12,9 +12,11 @@ In `brand-guidelines.md`, the "Final guide, 2026-11-30" section wins over everyt
 - Cream, navy and one bright blue moment per frame. Teachers 800 caps with one blue word; JetBrains Mono for labels only. No serif. No asterisk or snowflake anywhere.
 - A logo in the middle of a layout is always the centered lockup.
 - Stickers are the two homepage photo stickers in `assets/stickers/`: side by side, Josh on the left, heads the same size and level (Josh's file at 96% of Mary's height, chins lined up). Never make one host bigger.
-- Mascots (`assets/mascots/`) are a separate set: never stickers, never the cursor, never on Shorts. Never redraw them.
+- Mascots (`assets/mascots/`) are a separate set, used now and then for fun: never stickers, never the cursor, never on Shorts. Never redraw them.
 - Shorts: all video, stacked, heads equal. The caption style (Teachers 800 caps, white, navy outline, one blue word, on the panel join) is only for what we say and the hook. Labels are small mono caps beside a head with an arrow that never crosses text. Pop-ins tilt about 4 degrees and sit low in open space, never over a face or the talker. Diagrams on cream below the talker. Branded and entertaining versions; end card with the takeaway, stickers and a small logo.
-- Thumbnails: full real photo, outlined white words with one blue word, bottom left.
+- Thumbnails: full real photo with one warm grade; outlined white caps with one blue word, bottom left, or top left if that would cover a face. Render with `scripts/render-thumbnails.py`.
+- Real photos only: no cartoon or illustrated props, nothing that looks AI-made. Flat cards (email, SKILL.md, loading bar) and diagrams are fine. Blur only by cutting us out and filling behind us first: no halos.
+- Covers carry the photo stickers. Mascots appear now and then for fun, not on most pieces.
 - Check every draft against the "Never, on any surface" list before you deliver it.
 - **Shorts, reels, carousels and stories: read [shorts learnings](references/shorts-learnings.md) first** and add Mary's new feedback after every batch.
 
