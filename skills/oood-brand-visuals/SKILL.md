@@ -10,13 +10,13 @@ description: Create or review any Out of Our Depth visual (popups, chapter cards
 The brand guide is final. In `brand-guidelines.md`, the "Final guide, 2026-11-30" section wins, then the "2026-11-25" section, over everything older in that file. The short version:
 
 - Cream, navy and one bright blue moment per frame. Teachers 800 caps with one blue word; JetBrains Mono for labels only. No serif ever.
-- Stickers are the two homepage photo stickers in `assets/stickers/` (30 Nov). Use them on guides, posts, carousel endings and the Shorts end card: side by side, Josh on the left, faces the same size, cream outline kept.
+- Stickers are the two homepage photo stickers in `assets/stickers/` (30 Nov). Use them on guides, posts, carousel endings and the Shorts end card: side by side, Josh on the left, heads the same size with hair included (Josh's file at about 91% of Mary's height), cream outline kept.
 - The marker asterisk is barely used (30 Nov: it reads generic). Do not add it to new pieces. Prefer human-made touches: real photos, the photo stickers. Covers, guides and Instagram use the bare wordmark, not the square tile.
 - A logo in the middle of a layout is always the centered lockup, never the flush-left one.
 - Check every draft against the "Never, on any surface" list before you deliver it. A draft that breaks one goes back.
 - Mascots: only the two approved files in `assets/mascots/` (Josh in the steel-blue sub, Mary on the striped motor floatie), and only as the website cursor (30 Nov). Never on Shorts, guides, carousels, posts, end cards or thumbnails, and not on the homepage. Never redraw, recolor, regenerate, tilt, box or re-outline them.
-- Shorts (30 Nov): make a clean cut (captions only) and a branded cut (hook with one blue word and the blue underline, then the blue end card with the centered logo and the photo stickers). Each with the room or with no background. Tight crop: head about two thirds of its panel, hair kept, no empty wall.
-- YouTube thumbnail style is still open. Show options; do not pick for the hosts.
+- Shorts (30 Nov): all video, no cream seam. Words are white with a navy outline where the two panels meet, never on a face or hair. Cream only behind a diagram while it is on screen. Heads always the same size; never make one host bigger. Clean cut (captions only) and branded cut (hook with one blue word and the blue underline, then the blue end card with the centered logo and the photo stickers).
+- YouTube thumbnails (30 Nov): option A. Full real photo, white words with one blue word and a navy outline, bottom left, no highlight, nothing over faces.
 - **Shorts, reels, carousels and stories: read [shorts learnings](references/shorts-learnings.md) first.** It holds what Mary has said about real batches (keep the hosts big, less text, generous spacing, always ship raw clips with the reels) and it wins over older defaults. Add her new feedback to it after every batch.
 
 Read live `03_ASSETS/brand-guidelines.md` and `brand-tokens.json` when available; otherwise use [brand guide](references/brand-guide.md) and `assets/brand-tokens.json`. The source ZIP was supplied and adopted by Josh on 2026-09-25. Read [editorial direction](references/editorial-direction.md) for tone. Live instructions override snapshots.

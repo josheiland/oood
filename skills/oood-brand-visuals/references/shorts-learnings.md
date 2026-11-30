@@ -70,3 +70,4 @@ Ask these rather than guessing:
 - 2026-11-22: Mary on E014: caption spacing too close to the top; "clean and crisp".
 - 2026-11-29: Mary on E015 reel 01: too zoomed out; too much text, not visually satisfying. Josh: she doesn't really like the E015 reels and wants the raw clips to rework.
 - 2026-11-30: Mary set the Shorts system: head crop tight but hair kept, no weird white space or empty wall; a clean cut and a branded cut; each with the room or no background; branded end card uses the photo stickers and the centered logo, never the mascot. Mock frames in `03_ASSETS/shorts-examples/`.
+- 2026-11-30 (later): Mary switched Shorts to all video with outlined words where the panels meet; cream only behind diagrams. Heads must always be the same size: "stop making me bigger". Thumbnails: option A over B.

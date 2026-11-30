@@ -101,7 +101,7 @@ Mary's 30 Nov decisions. This section wins over the 25 Nov section and everythin
 ### Stickers are the photo stickers
 
 - "Our stickers" means the two homepage photo stickers: `03_ASSETS/stickers/josh-sticker.webp` and `mary-sticker.webp` (real photos with a cream outline, same files as `website/images/`).
-- Use them on the guide, posts, carousel endings and the Shorts end card. Side by side, never overlapping, Josh on the left, faces the same size (show Josh's file at about 81% of Mary's file height so the faces match). Keep the cream outline; no box, no extra shadow. One sticker moment per piece.
+- Use them on the guide, posts, carousel endings and the Shorts end card. Side by side, never overlapping, Josh on the left, faces the same size (heads the same size, hair included: show Josh's file at about 91% of Mary's file height). Keep the cream outline; no box, no extra shadow. One sticker moment per piece.
 - Never cut new stickers from other photos without Mary's OK.
 
 ### Mascots: website cursor only
@@ -118,13 +118,19 @@ Mary's 30 Nov decisions. This section wins over the 25 Nov section and everythin
 
 - Anywhere the Out of Our Depth logo sits in the middle of a layout (end cards, covers, carousel slides), use the centered lockup. The flush-left lockup is only for left-aligned corners.
 
-### Shorts: two cuts, tight crop
+### Shorts: all video, outlined words (Mary's idea, 30 Nov)
 
-- Every Short gets a **clean** cut (one caption line in the cream seam, Teachers 600, navy) and a **branded** cut (hook in Teachers 800 caps with one blue word and the hand-drawn blue underline, then captions, then the blue end card).
-- Each cut can run with the real room behind the hosts or with no background (cutouts on cream). Mary decides per batch.
-- Crop: the head fills about two thirds of its panel, the hair stays in with a small even gap above it, no empty wall or white space. Josh's panel on top, Mary's below, cream seam between them, same zoom.
-- Branded end card: blue background, the centered cream logo, the photo stickers, then "Watch the full episode" and "YouTube, Spotify or Apple Podcasts" in navy. Never the mascot.
-- Example frames: `03_ASSETS/shorts-examples/` (from Photo Booth stills, so soft; real 4K frames will be sharp; words are example words).
+- No cream seam. Both panels are video (Josh on top, Mary below, equal panels). All you see is video.
+- Words are white Teachers with a navy outline (the thumbnail treatment), sitting where the panels meet, over Josh's shirt. Never on a face or Mary's hair. No highlight blocks.
+- Cream only appears behind a diagram or visual, and only while it is on screen (it takes over one panel).
+- Heads are always the same size, hair included. Tight crop, hair kept, small even gap above, no empty wall. Never make one host bigger than the other.
+- Two cuts: **clean** (one outlined caption line) and **branded** (outlined hook, Teachers 800 caps with one blue word and the hand-drawn blue underline, then captions, then the blue end card).
+- Branded end card: blue, the centered cream logo, the photo stickers with heads the same size, then "Watch the full episode" and "YouTube, Spotify or Apple Podcasts" in navy. Never the mascot.
+- Example frames: `03_ASSETS/shorts-examples/` (Photo Booth stills, so soft; words and diagram are examples).
+
+### Thumbnails: option A, final 30 Nov
+
+- The full real photo, warm and bright. White words with one blue word and a navy outline, bottom left, below the faces. No highlight, no logo, nothing over faces. One real prop when it helps. Option B (the navy set) is dropped. YouTube Test and Compare still has the last word.
 
 ## Feeling and voice
 
