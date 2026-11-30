@@ -74,7 +74,7 @@ Teachers ExtraBold, OUT OF OUR stacked over DEPTH, same gap (about a tenth of DE
 
 - **Shapes:** middle dots, "|" separators, pills or circles around labels, divider lines, red dot markers, thick white frames on photos (a thin even outline is fine), a color block behind a photo, gradients, drop shadows or tilts on the logo.
 - **Type:** em dashes, en dashes, ellipses, curly quotes, emoji, a period at the end of the last line of a block, early line wraps, all-lowercase headlines, handwritten reactions ("??", "lol"), accent words in any blue but the bright blue.
-- **Truth:** made-up facts, numbers, quotes, backstory or jokes stated as fact; AI-made photos or faces of the hosts (mascot files excepted); cutouts of people who were not there; an episode link not found in the captions; a redrawn or generated logo. AI-made objects are fine.
+- **Truth:** made-up facts, numbers, quotes, backstory or jokes stated as fact; AI-made photos or faces of the hosts; cutouts of people who were not there; an episode link not found in the captions; a redrawn or generated logo. AI-made objects are fine.
 - **Faces:** words, captions, stickers or photos over a face; a head cropped at an edge; two hosts at different zoom; a filtered or washed-out look.
 - **Feel:** making anyone feel behind; sounding cocky or like a course or company; hype words (unlock, leverage, seamless, transformative); walls of text or strings of short choppy sentences.
 
@@ -104,15 +104,14 @@ Mary's 30 Nov decisions. This section wins over the 25 Nov section and everythin
 - Use them on the guide, posts, carousel endings and the Shorts end card. Side by side, never overlapping, Josh on the left, faces the same size (heads the same size, hair included: show Josh's file at about 91% of Mary's file height). Keep the cream outline; no box, no extra shadow. One sticker moment per piece.
 - Never cut new stickers from other photos without Mary's OK.
 
-### Mascots: website cursor only
+### Mascots: retired
 
-- The two mascot files stay final, but their only job is the website cursor on computers, on pages other than the homepage, and only once Mary says go.
-- Never on Shorts, guides, carousels, Instagram posts, end cards, intro cards or thumbnails. This replaces the 25 Nov "where they go" list.
+- Retired 30 Nov. Josh did not like them as the cursor, and they were already off every other surface. Do not use them anywhere. The files sit in `03_ASSETS/archive/mascots-retired-2026-11-30/` for the record only. Everything in the 25 Nov "Mascots" section is void.
 
 ### Symbol: barely used
 
 - The marker asterisk reads generic (Mary calls it the snowflake). Do not add it to new pieces. It stays only on the live PDF cover until that cover is redone; the next cover should drop it or use the photo stickers.
-- Lean on human-made touches instead: real photos, the photo stickers, the hand-drawn underline under a Shorts hook word.
+- Lean on human-made touches instead: real photos and the photo stickers.
 
 ### Logo in the middle is always the centered logo
 
@@ -121,12 +120,21 @@ Mary's 30 Nov decisions. This section wins over the 25 Nov section and everythin
 ### Shorts: all video, outlined words (Mary's idea, 30 Nov)
 
 - No cream seam. Both panels are video (Josh on top, Mary below, equal panels). All you see is video.
-- Words are white Teachers with a navy outline (the thumbnail treatment), sitting where the panels meet, over Josh's shirt. Never on a face or Mary's hair. No highlight blocks.
-- Cream only appears behind a diagram or visual, and only while it is on screen (it takes over one panel).
-- Heads are always the same size, hair included. Tight crop, hair kept, small even gap above, no empty wall. Never make one host bigger than the other.
-- Two cuts: **clean** (one outlined caption line) and **branded** (outlined hook, Teachers 800 caps with one blue word and the hand-drawn blue underline, then captions, then the blue end card).
-- Branded end card: blue, the centered cream logo, the photo stickers with heads the same size, then "Watch the full episode" and "YouTube, Spotify or Apple Podcasts" in navy. Never the mascot.
+- Words are white Teachers with a navy outline (the thumbnail treatment), centered horizontally and centered on the line where the two panels meet. Never on a face or hair. No underline, no highlight blocks. Hook a little smaller than before (about 74 px on a 1080-wide frame; captions about 56 px).
+- Diagram moments: only when a picture explains it better than the words. A cream panel with the diagram goes on top and the video sits below. Words on cream are plain navy, no outline.
+- Heads are always the same size, hair included. Tight crop, hair kept, a small even gap above, no empty wall. Never make one host bigger than the other.
+- Two cuts: **clean** (one outlined caption line) and **branded** (outlined hook, Teachers 800 caps with one blue word, then captions, then the blue end card).
+- End card, top to bottom, evenly spaced: the one clear takeaway from the video (Teachers 800 caps, navy with one cream word), the photo stickers with heads level and the same size, "Watch the full episode" and "YouTube, Spotify or Apple Podcasts" in navy, then a small centered cream logo at the bottom.
 - Example frames: `03_ASSETS/shorts-examples/` (Photo Booth stills, so soft; words and diagram are examples).
+
+### Open calls (Mary to decide; recommendations in the guide page)
+
+1. Study guide cover: drop the asterisk (recommended) or keep it.
+2. Which cut goes where: branded on the main grid and YouTube Shorts, clean as trial reels (recommended).
+3. Diagrams: at most one per Short, from one cream Figma template (recommended).
+4. One talker: stay stacked (recommended) or go full screen on that person.
+5. Outro card: small cream words become navy (recommended).
+6. Who stands on the left: the homepage has Mary on the left; everything else has Josh on the left. Recommended: Josh on the left everywhere and flip the homepage.
 
 ### Thumbnails: option A, final 30 Nov
 
