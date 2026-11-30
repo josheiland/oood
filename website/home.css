@@ -221,8 +221,8 @@
 .h-about__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .h-who { display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: center; padding: 22px; border-radius: 24px; background: var(--foam); }
 .h-who img { width: 100%; height: auto; transform: rotate(-2deg); }
-.h-who:first-child img { width: 75%; justify-self: center; }
-.h-who:nth-child(2) img { transform: rotate(2deg); }
+/* Josh first, Mary second. Mary's photo at 76% so both heads read the same size (brand guide: Josh at 96% of Mary's sticker height) */
+.h-who:nth-child(2) img { width: 76%; justify-self: center; transform: rotate(2deg); }
 .h-who > div { align-self: start; }
 .h-who h4 { margin: 6px 0 12px; font-weight: 800; font-size: 30px; line-height: .95; text-transform: uppercase; }
 .h-who h4 span { display: block; }
