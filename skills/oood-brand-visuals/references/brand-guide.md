@@ -117,7 +117,7 @@ This section wins over everything above it. The guide page (https://claude.ai/ar
 ### Mascots
 
 - `03_ASSETS/mascots/mascot-josh-sub.png` and `mascot-mary-floatie.png`. A separate set from the stickers, placed by hand only.
-- Never used as stickers, never the website cursor (Josh didn't like it), never on Shorts.
+- Never used as stickers, never the website cursor (Josh didn't like it). Now and then on a Short to switch it up.
 - Never redrawn, recolored or regenerated. A pair, same size, Josh on the left; may flip. White outline, no box, no tilt.
 
 ### Shorts
@@ -130,20 +130,21 @@ This section wins over everything above it. The guide page (https://claude.ai/ar
 - Pop-ins (real photos and screenshots): tilted about 4 degrees, set low in open space beside a head, never over a face, hair, words or the person talking.
 - Two versions of every Short. **Branded:** hook, captions, end card, calm. **Entertaining:** something new every 2 to 3 seconds: pop-ins, a punch-in on the punchline (both panels together), mono labels that poke fun at us, never at the viewer. Both 20 to 30 seconds, cold open on the payoff, one clear lesson. Both go out as trial reels first; the one that holds viewers longer goes to the main grid.
 - End card: blue. The one takeaway on top (navy with one cream word), the photo stickers, "Watch the full episode" and "YouTube, Spotify or Apple Podcasts" in navy, a small centered cream logo at the bottom.
-- Look: soft light, gentle skin, never filtered or reshaped. First frame is a face. No mascots.
+- Look: soft light, gentle skin, never filtered or reshaped. First frame is a face. The mascots now and then, to switch it up.
 - Examples and a motion mock (built from stills): `03_ASSETS/shorts-examples/`.
 
 ### Thumbnails, covers, cards
 
-- YouTube thumbnails: the full real photo with one warm, even grade (never washed out or gray). Words in Teachers ExtraBold caps, white, navy outline, one blue word. Bottom left; top left if that would cover a face; top right only when both would. Never on a face. No logo.
-- Props: real photos of objects (the globe, eggs) or flat cards (the email card, SKILL.md card, the "Loading / Updating your AI skills" card). No cartoon or illustrated objects, nothing that looks AI-made. Diagrams are the exception.
-- Kids episodes: a real Run Your City photo of kids, only with a signed media release.
+- YouTube thumbnails: the full real photo with one warm, even grade (never washed out, gray or hazy). Words in Teachers ExtraBold caps, white, navy outline, one blue word, one size on every thumbnail. Bottom left; top left if that would cover a face; a right corner only when both would. When the words need room, the photo zooms a little and slides; the text never shrinks. Never on a face. No logo.
+- One add per thumbnail at most, counting what is already in our hands (the water bottle, the eggs, the phone). Adds are a realistic photo card (the kids photo) or a flat card (the email card, SKILL.md card, the "Loading / Updating your AI skills" card). No cartoon or illustrated objects, nothing that looks AI-made. Diagrams are the exception.
+- Never a real child's photo without a signed media release.
 - Blur: cut us out, fill the background behind us, then blur. Never a glow or halo around hair or faces.
 - The 12 current thumbnails live in `03_ASSETS/thumbnails/`, rendered by `scripts/render-thumbnails.py`. Render to images (not live HTML text), so the PDF never shows hollow outlined words.
 - Study guide and PDF covers: calm center, "AI from", a big blue 0 to 1, "Anyone can learn this. Start here", then the photo stickers (heads the same size). No asterisk.
 - Outro card: the small words (TELL MARY, TELL JOSH, LET US KNOW) in navy.
 - Instagram carousels end on the photo stickers.
-- Mascots: now and then for fun (an occasional post, story or carousel slide), never on most pieces.
+- Mascots: now and then for fun (an occasional Short, post, story or carousel slide), never on most pieces.
+- Instagram: every post, carousel and story uses the carousel look (cream grid paper, mono labels on sky, one white card, one blue word, real photos). The older plain templates are dropped; new ones come later.
 
 ### Website
 
