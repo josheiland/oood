@@ -135,8 +135,8 @@ This section wins over everything above it. The guide page (https://claude.ai/ar
 
 ### Thumbnails, covers, cards
 
-- YouTube thumbnails: the full real photo with one warm, even grade (never washed out, gray or hazy). Words in Teachers ExtraBold caps, white, navy outline, one blue word, one size on every thumbnail. Bottom left; top left if that would cover a face; a right corner only when both would. When the words need room, the photo zooms a little and slides; the text never shrinks. Never on a face. No logo.
-- One add per thumbnail at most, counting what is already in our hands (the water bottle, the eggs, the phone). Adds are a realistic photo card (the kids photo) or a flat card (the email card, SKILL.md card, the "Loading / Updating your AI skills" card). No cartoon or illustrated objects, nothing that looks AI-made. Diagrams are the exception.
+- YouTube thumbnails: the full real photo as shot. No color filters or tints (an auto color grade gave them a green haze). A dull photo only gets a light brightness lift. Words in Teachers ExtraBold caps, white, navy outline, one blue word, one size on every thumbnail. Short titles stay on one line. Bottom left; top left if that would cover a face; a right corner (right-aligned) only when both would. When the words need room, the photo zooms a little and slides; the text never shrinks. Never on a face. No logo.
+- One add per thumbnail at most, counting what is already in our hands (the water bottle, the eggs, the phone). Adds are a real photo or a flat card (the email card, SKILL.md card, the "Loading / Updating your AI skills" card). No cartoon or illustrated objects, nothing that looks AI-made (a generated kids photo was rejected). Diagrams are the exception.
 - Never a real child's photo without a signed media release.
 - Blur: cut us out, fill the background behind us, then blur. Never a glow or halo around hair or faces.
 - The 12 current thumbnails live in `03_ASSETS/thumbnails/`, rendered by `scripts/render-thumbnails.py`. Render to images (not live HTML text), so the PDF never shows hollow outlined words.
@@ -148,7 +148,7 @@ This section wins over everything above it. The guide page (https://claude.ai/ar
 
 ### Website
 
-- Homepage update in PR #3 (branch `site/josh-left-equal-heads`): Josh on the left, heads the same size and level. Merge after checking the preview.
+- Homepage update in PR #3 (branch `site/josh-left-equal-heads`): Josh on the left, heads the same size and level, in the hero and the About cards (Mary's About photo at 76% width). Until it merges, the live site shows Mary on the left and slightly bigger.
 
 ## Feeling and voice
 

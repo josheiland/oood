@@ -1,11 +1,12 @@
 """Render OOOD YouTube thumbnails (1280x720) from a base photo.
 
 Rules it enforces (brand-guidelines.md, Final guide 2026-11-30):
-- One warm grade on every photo (pulls brightness, contrast and color toward one target).
+- Photos as shot: no color filters or tints. Only a dull photo gets a luminance-only lift.
 - Words: Teachers ExtraBold caps, white, navy outline, one blue word.
   One size (100px) on every thumbnail. Bottom left; top left if that would cover a face; a right
-  corner only when both would. The photo zooms (up to 20%) and slides to make room, never the text.
-- One add per thumbnail at most: a realistic photo card or a flat card (email, SKILL.md, loading bar). No cartoons.
+  corner only when both would (right-aligned there). Short titles stay on one line.
+  The photo zooms (up to 10%) and slides to make room, never the text.
+- One add per thumbnail at most: a flat card (email, SKILL.md, loading bar) or a real photo. No cartoons, nothing AI-looking.
 Face boxes come from MediaPipe FaceLandmarker (see FACES json).
 """
 import json, numpy as np, cv2
@@ -19,29 +20,16 @@ def M(sz,w='Medium'):
 FACES=json.load(open('/home/claude/bg/ai/faces.json'))
 
 def grade(im,k):
-    a0=np.asarray(im).astype(np.float32)
-    lo=np.percentile(a0,0.6,axis=(0,1)); hi=np.percentile(a0,99.6,axis=(0,1))
-    lo=np.minimum(lo,40); a0=np.clip((a0-lo)/(np.maximum(hi-lo,1))*247+4,0,255)
-    lab8=cv2.cvtColor(a0.astype(np.uint8),cv2.COLOR_RGB2LAB)
-    cl=cv2.createCLAHE(clipLimit=1.6,tileGridSize=(6,6)).apply(lab8[...,0])
-    lab8[...,0]=(lab8[...,0]*0.6+cl*0.4).astype(np.uint8)
-    im=Image.fromarray(cv2.cvtColor(lab8,cv2.COLOR_LAB2RGB))
+    """Real photo as shot. Only handle and jobs get a gentle luminance-only contrast lift (no color shift)."""
+    if k not in ('handle','jobs'): return im
     a=np.asarray(im).astype(np.float32)/255
     lab=cv2.cvtColor(a,cv2.COLOR_RGB2LAB); L=lab[...,0]
-    m,s=L.mean(),L.std()
-    tm,ts=52.0,24.5   # target mean and spread (0-100 L)
-    # gentle: move 70% of the way
-    gm=m+(tm-m)*.7; gs=s+(ts-s)*.7
-    L2=(L-m)*(gs/s)+gm
-    # protect highlights: soft roll-off above 92
-    L2=np.where(L2>93,93+(L2-93)*.5,L2)
+    lo,hi=np.percentile(L,1),np.percentile(L,99.5)
+    L2=(L-lo)/(hi-lo)*(98-3)+3
+    L2=L+(L2-L)*0.6
+    m=L2.mean(); L2=(L2-m)*1.06+m
     lab[...,0]=np.clip(L2,0,100)
     out=cv2.cvtColor(lab,cv2.COLOR_LAB2RGB)
-    hsv=cv2.cvtColor(np.clip(out,0,1),cv2.COLOR_RGB2HSV)
-    S=hsv[...,1]; ms=S.mean()
-    target=.29; boost=np.clip(1+(target-ms)/max(ms,.05)*.8,0.95,1.35)
-    hsv[...,1]=np.clip(S*(1+(boost-1)*(1-S)),0,1)   # vibrance: low-sat pixels move more
-    out=cv2.cvtColor(hsv,cv2.COLOR_HSV2RGB)
     return Image.fromarray((np.clip(out,0,1)*255).astype(np.uint8))
 
 def text_size(lines,f):
@@ -50,12 +38,13 @@ def text_size(lines,f):
     h=len(lines)*f*.92+sw*2+f*.12
     return w,h
 def parse(lines,blue): return [[(w+' ',w.strip(' ')==blue or w.rstrip('?,.!')==blue.rstrip('?,.!') and w.startswith(blue[:3])) for w in l.split(' ')] for l in lines]
-def draw_text(base,lines,blue,x,y,f):
+def draw_text(base,lines,blue,x,y,f,align='L',bw=None):
     fn=T(f); sw=round(f*.075)
     sh=Image.new('RGBA',base.size,(0,0,0,0)); d=ImageDraw.Draw(sh)
     lay=Image.new('RGBA',base.size,(0,0,0,0)); dl=ImageDraw.Draw(lay)
     for i,l in enumerate(lines):
-        cx=x+sw; cy=y+i*f*.92
+        lw=fn.getlength(''.join(t for t,_ in l).rstrip(' '))
+        cx=(x+sw) if align=='L' else (x+bw-sw-lw); cy=y+i*f*.92
         for word,isb in l:
             wtxt=word.rstrip(' ')
             d.text((cx,cy+f*.05),wtxt,font=fn,fill=(7,28,48,110),stroke_width=sw,stroke_fill=(7,28,48,110))
@@ -122,7 +111,7 @@ def kids_card(w=300,r=-5):
     m=Image.new('L',ph.size,0); ImageDraw.Draw(m).rounded_rectangle([0,0,ph.width,ph.height],radius=8,fill=255); c.paste(ph,(40+pad,40+pad),m)
     return c.rotate(r,resample=Image.BICUBIC,expand=True)
 KIDS=kids_card if os.path.exists('/home/claude/bg/thumbs/kids.jpg') else None
-GZ=[('kids',['Our AI','kids?'],'kids?',KIDS),('claude',['Put Claude','to work'],'Claude',None),('sense',['Making sense','of AI'],'AI',None),
+GZ=[('kids',['Our AI','kids?'],'kids?',None),('claude',['Put Claude','to work'],'Claude',None),('sense',['Making sense','of AI'],'AI',None),
  ('eggs',['Eggs explain','AI agents'],'agents',None),('coach',['100K with an','AI coach?'],'coach?',None),('email',['Your emails','sound like AI'],'AI','mail'),
  ('ido',['AI,','I do'],'I do',None),('behind',['Already behind','on AI?'],'behind','progress'),('jobs',['Will AI take','our jobs?'],'jobs?',None),
  ('say',['I wouldn’t','say that'],'that','skill'),('dc',['Data center','next door?'],'door?',None),('handle',['Hey AI,','handle this'],'AI,',None)]
@@ -139,28 +128,29 @@ FONT=100
 def render(k,lines,blue,prop):
     src=grade(Image.open(f'/home/claude/bg/out/img/bw_{k}.jpg').convert('RGB'),k)
     W,H=1280,720
-    faces0=FACES[k]['faces']; lines=[l.upper() for l in lines]; blue=blue.upper(); L=blue_flags(lines,blue)
-    f=FONT; w,h=text_size(L,f); M_=44
-    spots={'BL':(M_,H-30-h),'TL':(M_,30),'BR':(W-M_-w,H-30-h),'TR':(W-M_-w,30)}
+    faces0=FACES[k]['faces']; lines=[l.upper() for l in lines]; blue=blue.upper()
+    f=FONT; M_=44; PEN={'BL':0,'TL':1,'BR':1.5,'TR':2}
     best=None
-    PEN={'BL':0,'TL':1,'BR':1.5,'TR':2}
-    for z in [1.0,1.05,1.1,1.15,1.2]:
-        sw,sh=W*z,H*z
-        xs=sorted(set([0,(sw-W)/2,sw-W])); ys=sorted(set([0,(sh-H)/2,sh-H]))
-        for name in ['BL','TL','BR','TR']:
-            x,y=spots[name]
-            for cx in xs:
-                for cy in ys:
-                    fb=[[b[0]*z-cx,b[1]*z-cy,b[2]*z-cx,b[3]*z-cy] for b in faces0]
-                    if any(b[0]<60 or b[2]>W-60 or b[1]<20 for b in fb): continue
-                    if overlap([x,y,x+w,y+h],fb,pad=.06)==0:
-                        cost=(z-1)*20+PEN[name]+abs(cx-(sw-W)/2)/400
-                        if best is None or cost<best[0]: best=(cost,z,cx,cy,name,fb)
+    for li,lns in enumerate([[' '.join(lines)],lines] if len(lines)>1 else [lines]):
+        L=blue_flags(lns,blue); w,h=text_size(L,f)
+        if w>W*0.62 and li==0: continue
+        spots={'BL':(M_,H-30-h),'TL':(M_,30),'BR':(W-M_-w,H-30-h),'TR':(W-M_-w,30)}
+        for z in [1.0,1.05,1.1]:
+            sw_,sh_=W*z,H*z
+            xs=sorted(set([0,(sw_-W)/2,sw_-W])); ys=sorted(set([0,(sh_-H)/2,sh_-H]))
+            for name in ['BL','TL','BR','TR']:
+                x,y=spots[name]
+                for cx in xs:
+                    for cy in ys:
+                        fb=[[bb[0]*z-cx,bb[1]*z-cy,bb[2]*z-cx,bb[3]*z-cy] for bb in faces0]
+                        if any(bb[0]<60 or bb[2]>W-60 or bb[1]<20 for bb in fb): continue
+                        if overlap([x,y,x+w,y+h],fb,pad=.06)==0:
+                            cost=(z-1)*20+PEN[name]+abs(cx-(sw_-W)/2)/400+li*1.2
+                            if best is None or cost<best[0]: best=(cost,z,cx,cy,name,fb,L,w,h,spots[name])
     if not best: raise SystemExit('no fit '+k)
-    _,z,cx,cy,pos,faces=best
+    _,z,cx,cy,pos,faces,L,w,h,(x,y)=best
     base=src.resize((round(W*z),round(H*z)),Image.LANCZOS).crop((round(cx),round(cy),round(cx)+W,round(cy)+H)).convert('RGBA')
-    x,y=spots[pos]
-    draw_text(base,L,blue,x,y,f)
+    draw_text(base,L,blue,x,y,f,align=('R' if pos in ('BR','TR') else 'L'),bw=w)
     if prop:
         im=prop() if callable(prop) else {'mail':mail_card,'skill':skill_card,'progress':progress_card}[prop]()
         cands=[(W-im.width-20,24),(30,24),(W-im.width-20,H-im.height-20),(30,H-im.height-20)]
