@@ -34,7 +34,7 @@
 /* Hero */
 /* Base sizes live in custom properties so the phone breakpoint can change them; --hs (set by the
    fit script after the hero in index.html) shrinks them so the form and the listen line load on screen */
-.h-hero { --pad: 64px; --kick: 52px; --big: 150px; --gap: 40px; --mary: 184px; --josh: 232px;
+.h-hero { --pad: 64px; --kick: 52px; --big: 150px; --gap: 40px; --mary: 184px; --josh: 242px; --jlift: 33px;
   padding: calc(var(--pad) * var(--hs, 1)) 0 88px; text-align: center; }
 .h-hero__inner { display: flex; flex-direction: column; align-items: center; }
 .h-hero h1 { margin: 0; font-weight: 800; text-transform: uppercase; }
@@ -49,6 +49,8 @@
 .h-host--mary img { width: calc(var(--mary) * var(--hs, 1)); }
 .h-host--josh { --tilt: 1.4deg; animation-duration: 6.8s; animation-delay: -3.2s; }
 .h-host--josh img { width: calc(var(--josh) * var(--hs, 1)); }
+/* Heads the same size and level (brand guide): Josh at 96% of Mary's sticker height, chins lined up */
+.h-host--josh { margin-bottom: calc(var(--jlift, 0px) * var(--hs, 1)); }
 @keyframes h-float { from { transform: translateY(0) rotate(0); } to { transform: translateY(-12px) rotate(var(--tilt)); } }
 .h-host:focus-visible { outline: 0; }
 .h-host:focus-visible img { filter: drop-shadow(0 0 10px rgba(56,182,255,.9)); }
@@ -175,7 +177,7 @@
   .h-nav .h-btn { grid-area: btn; }
   .h-links { grid-area: links; justify-content: space-between; gap: 10px; }
   .h-links a { font-size: 11px; letter-spacing: .1em; }
-  .h-hero { --pad: 36px; --kick: 26px; --big: 58px; --gap: 44px; --mary: 140px; --josh: 176px; --hsmin: .82; padding-bottom: 64px; }
+  .h-hero { --pad: 36px; --kick: 26px; --big: 58px; --gap: 44px; --mary: 140px; --josh: 184px; --jlift: 25px; --hsmin: .82; padding-bottom: 64px; }
   .h-hosts { gap: 14px; }
   .h-hero .h-note { white-space: normal; text-wrap: balance; font-size: 14px; }
   .h-bubble { font-size: 13px; max-width: 160px; }
