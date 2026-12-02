@@ -27,7 +27,7 @@ window.OOOD = {
   episodes: [
     // episodes:start
     {
-      id: 'gq_7Z7tkadc', number: '015', title: 'How to Use ChatGPT & Claude to HACK Cyber Monday',
+      id: 'gq_7Z7tkadc', number: '015', title: 'How to Use ChatGPT & Claude to HACK Holiday Shopping',
       published: '2026-11-29T16:35:52+00:00',
       url: 'https://www.youtube.com/watch?v=gq_7Z7tkadc',
       thumbnail: 'https://i.ytimg.com/vi/gq_7Z7tkadc/maxresdefault.jpg'
