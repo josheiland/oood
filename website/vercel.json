@@ -40,6 +40,11 @@
       "permanent": false
     },
     {
+      "source": "/subscribe",
+      "destination": "https://www.youtube.com/@OutOfOurDepthPod?sub_confirmation=1",
+      "permanent": false
+    },
+    {
       "source": "/instagram",
       "destination": "https://www.instagram.com/outofourdepthpod/",
       "permanent": false
