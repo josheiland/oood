@@ -27,6 +27,12 @@ window.OOOD = {
   episodes: [
     // episodes:start
     {
+      id: '80vQteM3sns', number: '016', title: 'Retired Engineer (Dad) WOWED by Claude',
+      published: '2026-12-09T01:45:36+00:00',
+      url: 'https://www.youtube.com/watch?v=80vQteM3sns',
+      thumbnail: 'https://i.ytimg.com/vi/80vQteM3sns/maxresdefault.jpg'
+    },
+    {
       id: 'gq_7Z7tkadc', number: '015', title: 'How to Use ChatGPT & Claude to HACK Holiday Shopping',
       published: '2026-11-29T16:35:52+00:00',
       url: 'https://www.youtube.com/watch?v=gq_7Z7tkadc',
