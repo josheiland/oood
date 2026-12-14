@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=referrer content=no-referrer><meta http-equiv=Content-Security-Policy content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; img-src data:; form-action 'none'; base-uri 'none'">
+<title>Week by week · Out of Our Depth</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#132b35;font:17px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif}main{max-width:740px;margin:auto;padding:0 16px 52px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{padding:18px 0}header a{color:inherit;font-size:15px;font-weight:950;line-height:.9;letter-spacing:-.5px;text-decoration:none}header a b{display:block;font-size:22px}button,input,textarea,select{font:inherit;color:inherit;border:1px solid #bac7c5;background:white;border-radius:12px;padding:10px;max-width:100%;min-height:44px}button{cursor:pointer;font-weight:650;font-size:15px}button:hover{border-color:#0086c8}input,textarea{display:block;width:100%;margin:5px 0 12px;font-size:17px}textarea{resize:vertical}nav{border-bottom:1px solid #ced6d3;gap:0;margin-bottom:16px}nav button{flex:1;background:none;border:0;border-radius:0;border-bottom:4px solid transparent}nav .on{border-color:#0875ab}.main,.on2{background:#112f40;color:white;border-color:#112f40}.sun{background:#ffdc59;color:#102a3a;border:0}section,.hero{background:white;margin:12px 0;border:1px solid #dbe1da;border-radius:21px;padding:20px}.hero{background:#102f40;color:white;border:0}.hero em{color:#65cbff;font-style:normal}small,label,.label{font:700 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1px}.hero small{color:#a1e0ff}h1,h2,h3,p{margin:0 0 10px;overflow-wrap:anywhere}h1{font-size:clamp(30px,7vw,47px);line-height:1.05;letter-spacing:-1.3px;margin:9px 0 14px}h2{font-size:23px;letter-spacing:-.6px}h3{font-size:18px}a{color:#076794}.muted,footer{font-size:14px;color:#50626a}.task{display:flex;gap:12px;align-items:center;background:none;text-align:left;width:100%;margin:6px 0 12px;font-size:18px;border:0;padding:4px 0;overflow-wrap:anywhere}.task span{border:2px solid #79929b;border-radius:50%;display:inline-grid;place-items:center;flex:0 0 28px;height:28px}.task.done span{background:#afe8b7;color:#143928;border:0}.note{background:#dff3fe;padding:14px;border-radius:16px 16px 2px 16px;max-width:94%;margin:8px 0 8px auto;white-space:pre-wrap;overflow-wrap:anywhere}.line{border-top:1px solid #dae0db;padding:14px 0}summary{cursor:pointer;font-weight:700;padding:10px 0}audio{width:100%}.demo{background:#ffeb9e;padding:9px 14px;border-radius:12px;font-size:14px}.sm{font-size:14px;padding:6px 9px;min-height:38px}.grow{flex:1}#toast{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);background:#112f40;color:white;border-radius:18px;padding:12px 18px;width:max-content;max-width:94%;z-index:5}#toast:empty{display:none}button:disabled{opacity:.5}.active{border-left:5px solid #38b6ff;padding-left:12px}.month{font-size:13px}footer{padding-top:12px}details{overflow-wrap:anywhere}#prompt{font-size:16px}progress{width:100%;accent-color:#38b6ff}button:focus-visible{outline:3px solid #1384cc}@media print{header,nav,button:not(.task),footer,#compose,.demo{display:none}section,.hero{break-inside:avoid;color:black;background:white}.hero small{color:black}}
+</style>
+<main><header><a href="/">OUT OF OUR<b>DEPTH</b></a><strong>Week by week</strong><button id=mode class=sm></button></header>
+<div id=banner></div><nav><button data-tab=week>This week</button><button data-tab=plan>Plan</button><button data-tab=history>Log</button></nav><div id=app></div>
+<footer><details open><summary>Try this with your AI of choice</summary><p id=prompt>Before you build me a plan, interview me about what I’ve tried before, why I stopped, what my actual week looks like and what I’m unwilling to change. Then help me design the simplest system I’ll realistically stick with. Give me one must-have, one nice-to-have and one fallback if my week goes sideways.</p><button id=copy>Copy prompt</button></details>
+<p>Entries stay in this browser on this device. Clearing site data or using a private tab can lose them. Export a backup from Log. Anyone using this browser profile can see them. No account, cloud sync or automatic messages. Weekly suggestions use simple rules. Use your own plan and coach for training decisions.</p></footer>
+<div id=toast role=status></div></main>
+<script>
+const $=q=>document.querySelector(q), app=$('#app'), esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const fmt=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-'), date=s=>new Date(s+'T12:00:00'),plus=(s,n)=>{let d=date(s);d.setDate(d.getDate()+n);return fmt(d)},today=fmt(new Date()),mon=s=>plus(s,-((date(s).getDay()+6)%7)),thisWeek=mon(today),short=s=>date(s).toLocaleDateString('en-US',{month:'short',day:'numeric'}),range=w=>short(w)+' – '+short(plus(w,6))
+const phases=[[1,3,'Preparation','Choose the weekly routine you can keep.'],[4,9,'Build','Track what fits around the rest of your week.'],[10,18,'Marathon specific','Review the focus in your plan and what you learned.'],[19,20,'Taper','Check your race logistics and your coach’s plan.']]
+let mode=location.hash==='#boston'?'boston':location.hash==='#mine'?'mine':'demo',tab='week',week=thisWeek,state,rec,voice='',draft='',timer,recording=false
+const key=()=> 'oood.week.v2.'+mode
+function msg(s){$('#toast').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('#toast').textContent='',3700)}
+function save(){try{localStorage.setItem(key(),JSON.stringify(state));return true}catch{alert('Unable to save. Export your log or free up browser storage.');return false}}
+function make(){return {title:mode==='boston'?'Boston · Sub 3:00':mode==='demo'?'My first marathon':'My goal',weeks:{}}}
+function load(){state=make();try{state=JSON.parse(localStorage.getItem(key()))||state}catch{msg('Storage unavailable. Export before leaving.')}week=thisWeek;tab=mode==='mine'&&state.title==='My goal'?'plan':'week';render()}
+function phase(w){let n=1+Math.round((date(w)-date('2026-11-30'))/604800000),p=phases.find(x=>x[0]<=n&&n<=x[1]);return p?['Week '+n+' of 20 · '+p[2],p[3]]:[n<1?'Before the block':n===21?'Race week':'After Boston','Record what you want to remember.']}
+function initial(w){let d=mode==='demo',b=mode==='boston';return {focus:d?'Keep moving around class':b?phase(w)[1]:'Choose a focus',must:d?'90-minute run':b?'Log one session from my plan':'Pick one priority',nice:d?'Bike if it rains':b?'Note one thing that made it easier':'Add a fallback',done:[false,false],notes:[],review:''}}
+function current(){return state.weeks[week]??=initial(week)}
+function tasks(w){return ['must','nice'].map((k,i)=>'<small>'+(i?'Nice to have':'Must-have')+'</small><button class="task '+(w.done[i]?'done':'')+'" aria-pressed="'+w.done[i]+'" data-tick="'+i+'"><span>'+(w.done[i]?'✓':'')+'</span>'+esc(w[k])+'</button>').join('')}
+function summary(w){let all=w.notes.map(n=>n.text).join(' '),n=w.notes.length;return '<p>'+n+' check-in'+(n===1?'':'s')+' · '+(w.done[0]?'Main priority complete':'Main priority still open')+'</p><p>'+(n===0&&!w.done[0]?'What got in the way this week?':/rain|weather|storm/i.test(all)?'Weather came up. Pick an indoor fallback before the next busy day.':/work|class|meeting|travel/i.test(all)?'Your schedule changed. Reserve a backup time before adding another priority.':w.done[0]?'What made this week work? Keep that part of the routine.':'Choose a smaller commitment or move it to a day you control.')+'</p>'}
+function notes(w){return [...w.notes].sort((a,b)=>b.day.localeCompare(a.day)||b.id-a.id).map(n=>'<div class=line><small>'+short(n.day)+'</small><div class=note>'+esc(n.text)+(n.voice?'<audio controls data-audio="'+n.id+'"></audio>':'')+'</div><button class=sm data-edit="'+n.id+'">Edit note</button></div>').join('')}
+function render(){
+ let w=current(),b=mode==='boston',d=mode==='demo'
+ $('#mode').textContent=d?(sessionStorage.getItem('lastLog')?'My log':'Start my own'):'View example'
+ $('#banner').innerHTML=d?'<div class=demo><b>Example week</b> · Try a change of plan. Your own log is separate.</div>':''
+ document.querySelectorAll('nav button').forEach(el=>el.className=el.dataset.tab===tab?'on':'')
+ let head='<div class=row><button id=prev aria-label="Previous week">←</button><button id=now>'+range(week)+'</button><button id=next aria-label="Next week">→</button></div>'
+ if(tab==='week')app.innerHTML=head+'<div class=hero><small>'+esc(state.title)+'</small><h1>'+esc(w.focus)+'</h1>'+(b?'<p><em>'+phase(week)[0]+'</em></p>':'')+'<button id=adjust class=sun>Edit priorities</button></div><section>'+tasks(w)+'</section><section id=compose><div class=row><h2>Check in</h2><input aria-label="Entry date" type=date style="width:auto" id=day min="'+week+'" max="'+plus(week,6)+'" value="'+(week===thisWeek?today:week)+'"></div><textarea id=note rows=2 placeholder="What did you do? What changed?" aria-label="Check-in">'+esc(draft)+'</textarea><div class=row><button id=mic>Voice note</button><button id=log class=main>Log it ↑</button></div><p id=status class=muted>'+(voice?'Recording attached.':'Use keyboard dictation for voice to text.')+'</p></section>'+ (w.notes.length?'<section><h2>What happened</h2>'+notes(w)+'</section>':'')+'<section><h2>Weekly review</h2>'+summary(w)+'<textarea id=review aria-label="Reflection" placeholder="What would I change next week?">'+esc(w.review)+'</textarea><button id=carry>Plan next week →</button></section>'
+ if(tab==='plan')app.innerHTML=head+'<section><h2>Your plan</h2><label>Goal<input id=title maxlength=80 value="'+esc(state.title)+'"></label>'+['focus','must','nice'].map((k,i)=>'<label>'+['This week’s focus','Must-have','Nice to have'][i]+'<input id="'+k+'" maxlength=120 value="'+esc(w[k])+'"></label>').join('')+'<button class=main id=apply>Save week</button></section>'+(b?'<section><h2>Road to Boston</h2><p>April 19, 2027 · Select any week to fill in priorities from your plan.</p>'+phases.map(([a,z,t,f])=>'<div class="line '+(week>=plus("2026-11-30",7*(a-1))&&week<plus("2026-11-30",7*z)?'active':'')+'"><small>'+short(plus("2026-11-30",7*(a-1)))+' – '+short(plus("2026-11-30",7*z-1))+'</small><h3>'+t+'</h3><p>'+f+'</p><div class=row>'+Array.from({length:z-a+1},(_,j)=>'<button data-week="'+plus("2026-11-30",7*(a+j-1))+'">W'+(a+j)+'</button>').join('')+'</div></div>').join('')+'<p class=muted>Calendar based on the <a href="https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/">B.A.A. training phases</a> and <a href="https://www.baa.org/races/boston-marathon/">race date</a>. Weekly prompts are ours. No prescribed mileage or pace.</p></section>':'')
+ if(tab==='history')app.innerHTML='<section><h2>'+esc(state.title)+'</h2><div class=row><button id=export>Back up log</button><button id=restore>Import backup</button><button id=print>Print / PDF</button></div><input hidden style="display:none" type=file accept=".json" id=file><p class=muted>Backups include audio. Store yours privately.</p></section>'+Object.keys(state.weeks).sort().reverse().filter(k=>{let a=state.weeks[k];return a.planned||a.notes.length||a.review||a.done.some(Boolean)}).map(k=>{let a=state.weeks[k];return '<section><button data-week="'+k+'">'+range(k)+' · '+k.slice(0,4)+'</button><h2>'+esc(a.focus)+'</h2><p>'+['must','nice'].map((f,i)=>(a.done[i]?'✓ ':'○ ')+esc(a[f])).join('<br>')+'</p>'+summary(a)+notes(a)+'<p>'+esc(a.review)+'</p></section>'}).join('')+'<p>Only saved weeks appear here.</p>'
+ document.querySelectorAll('audio').forEach(a=>{let n=Object.values(state.weeks).flatMap(x=>x.notes).find(n=>String(n.id)===a.dataset.audio);if(n?.voice)a.src=URL.createObjectURL(new Blob([Uint8Array.from(atob(n.voice.split(',')[1]),c=>c.charCodeAt(0))],{type:n.voice.slice(5,n.voice.indexOf(';'))}))})
+}
+function go(t,w=week){week=w;tab=t;render();scrollTo(0,0)}
+document.addEventListener('input',e=>{if(e.target.id==='note')draft=e.target.value;if(e.target.id==='review'){current().review=e.target.value;save()}})
+document.addEventListener('click',async e=>{
+ let b=e.target.closest('button');if(!b)return
+ let id=b.id,a=b.dataset,w=current()
+ if(recording&&id!=='mic')return msg('Finish recording first.')
+ if(id==='copy'){try{await navigator.clipboard.writeText($('#prompt').innerText);msg('Prompt copied')}catch{msg('Select the prompt to copy it.')}return}
+ if(id==='mic'){
+  if(rec?.state==='recording'){rec.stop();return}
+  let stream
+  try{
+   recording=true;stream=await navigator.mediaDevices.getUserMedia({audio:true})
+   let parts=[];rec=new MediaRecorder(stream,{audioBitsPerSecond:24000});rec.ondataavailable=x=>parts.push(x.data)
+   rec.onstop=()=>{stream.getTracks().forEach(t=>t.stop());let f=new FileReader();f.onload=()=>{recording=false;voice=f.result;$('#status').textContent='Recording attached. Tap Log it to save.';b.textContent='Record again'};f.readAsDataURL(new Blob(parts,{type:rec.mimeType}))}
+   rec.start();b.textContent='Stop recording';$('#status').textContent='Recording up to 30 seconds…';let r=rec;setTimeout(()=>{if(r.state==='recording')r.stop()},30000)
+  }catch(err){console.warn(err.name);stream?.getTracks().forEach(t=>t.stop());recording=false;msg('Use keyboard dictation or type a note.')}return
+ }
+ if(id==='log'){
+  if(!draft.trim()&&!voice)return msg('Add a note first.')
+  if(!$('#day').value||!$('#day').checkValidity())return msg('Choose a day in this week.')
+  w.notes.push({day:$('#day').value,id:Date.now(),text:draft.trim(),voice})
+  if(!save()){w.notes.pop();return}
+  voice=draft='';render();msg('Saved to your log');return
+ }
+ if(a.tick!==undefined){let i=+a.tick;w.done[i]=!w.done[i];if(!save())w.done[i]=!w.done[i];render();return}
+ if(a.edit){let n=Object.values(state.weeks).flatMap(x=>x.notes).find(n=>n.id===+a.edit);let s=prompt('Edit this entry',n.text);if(s!==null&&(s.trim()||n.voice)){n.text=s;save();render()}return}
+ if(id==='apply'){
+  let [t,f,m,n]=['title','focus','must','nice'].map(k=>$('#'+k).value.trim());if(!t||!f||!m)return msg('Add a goal, focus and priority.')
+  if(m!==w.must)w.done[0]=false;if(n!==w.nice)w.done[1]=false
+  state.title=t;Object.assign(w,{focus:f,must:m,nice:n||'Leave room for a change',planned:true});if(save())go('week');return
+ }
+ if(id==='print')return print()
+ if(id==='export'){let l=document.createElement('a');l.href=URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'}));l.download='week-'+mode+'-'+today+'.json';l.click();setTimeout(()=>URL.revokeObjectURL(l.href),10000);return}
+ if(id==='restore'){
+  $('#file').onchange=async ev=>{try{
+   let f=ev.target.files[0];if(f.size>6000000)throw Error()
+   let data=JSON.parse(await f.text());if(typeof data.title!=='string'||!data.weeks||Array.isArray(data.weeks))throw Error()
+   for(let [k,v] of Object.entries(data.weeks)){
+    if(!/^\d{4}-\d\d-\d\d$/.test(k)||mon(k)!==k||!Array.isArray(v.done)||v.done.length!==2||!v.done.every(z=>typeof z==='boolean')||!Array.isArray(v.notes)||![v.focus,v.must,v.nice,v.review].every(s=>typeof s==='string'))throw Error()
+    for(let n of v.notes)if(!Number.isSafeInteger(n.id)||typeof n.text!=='string'||typeof n.day!=='string'||mon(n.day)!==k||typeof n.voice!=='string'||n.voice&&!/^data:audio\/[\w.+-]+(;[^,]*)?;base64,[A-Za-z0-9+/]+=*$/.test(n.voice))throw Error()
+   }
+   if(confirm('Replace the current log with this backup?')){let prev=state;state=data;if(!save())state=prev;render()}
+  }catch{msg('Check the backup file. No import completed.')}};$('#file').click();return
+ }
+ if((voice||draft)&&!confirm('Leave this unsaved note?'))return
+ voice=draft=''
+ if(id==='mode'){if(mode!=='demo')sessionStorage.setItem('lastLog',mode);location.hash=mode==='demo'?(sessionStorage.getItem('lastLog')||'mine'):'demo';location.reload();return}
+ if(id==='carry'){
+  let k=plus(week,7),v=state.weeks[k]
+  if(!v||!(v.planned||v.notes.length||v.review||v.done.some(Boolean))){
+   let text=w.notes.map(n=>n.text).join(' ')
+   state.weeks[k]={...initial(k),focus:w.review.trim().slice(0,120)||initial(k).focus,must:w.done[0]?initial(k).must:w.must,nice:/rain|storm|weather/i.test(text)?'Choose an indoor fallback':/class|travel|work|meeting/i.test(text)?'Reserve a backup time':w.nice}
+  }
+  go('plan',k);msg('Review the draft and save when ready.');return
+ }
+ if(a.tab)go(a.tab);if(a.week)go('week',a.week);if(id==='adjust')go('plan')
+ if(id==='prev'||id==='next'||id==='now')go(tab,id==='now'?thisWeek:plus(week,id==='prev'?-7:7))
+})
+window.onhashchange=()=>location.reload();load()
+</script></html>
