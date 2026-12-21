@@ -27,6 +27,12 @@ window.OOOD = {
   episodes: [
     // episodes:start
     {
+      id: 'Aa4Y_3SJGb0', number: '017', title: 'How Claude Helped Mary Survive Her First Ultramarathon',
+      published: '2026-12-21T12:14:08+00:00',
+      url: 'https://www.youtube.com/watch?v=Aa4Y_3SJGb0',
+      thumbnail: 'https://i.ytimg.com/vi/Aa4Y_3SJGb0/maxresdefault.jpg'
+    },
+    {
       id: '80vQteM3sns', number: '016', title: 'Retired Engineer (Dad) WOWED by Claude',
       published: '2026-12-09T01:45:36+00:00',
       url: 'https://www.youtube.com/watch?v=80vQteM3sns',
