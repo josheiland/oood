@@ -27,6 +27,12 @@ window.OOOD = {
   episodes: [
     // episodes:start
     {
+      id: '9s6O3g7Dsmk', number: '018', title: 'How ChatGPT and Claude Actually Think',
+      published: '2026-12-23T22:52:24+00:00',
+      url: 'https://www.youtube.com/watch?v=9s6O3g7Dsmk',
+      thumbnail: 'https://i.ytimg.com/vi/9s6O3g7Dsmk/maxresdefault.jpg'
+    },
+    {
       id: 'Aa4Y_3SJGb0', number: '017', title: 'How Claude Helped Mary Survive Her First Ultramarathon',
       published: '2026-12-21T12:14:08+00:00',
       url: 'https://www.youtube.com/watch?v=Aa4Y_3SJGb0',
