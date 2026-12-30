@@ -27,6 +27,12 @@ window.OOOD = {
   episodes: [
     // episodes:start
     {
+      id: '1SH6oYOrWtE', number: '019', title: 'What Happens When You Hit Send on ChatGPT?!',
+      published: '2026-12-29T22:48:47+00:00',
+      url: 'https://www.youtube.com/watch?v=1SH6oYOrWtE',
+      thumbnail: 'https://i.ytimg.com/vi/1SH6oYOrWtE/maxresdefault.jpg'
+    },
+    {
       id: '9s6O3g7Dsmk', number: '018', title: 'How ChatGPT and Claude Actually Think',
       published: '2026-12-23T22:52:24+00:00',
       url: 'https://www.youtube.com/watch?v=9s6O3g7Dsmk',
