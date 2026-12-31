@@ -11,7 +11,7 @@
 
 const HASH = 'newsletter:subscribers';
 const LIMIT_PER_HOUR = 30;
-const SOURCES = ['website', 'popup']; // the band at the bottom of the homepage, and the pop-up
+const SOURCES = ['website', 'popup', 'newsletter']; // the homepage form, the pop-up, and the /newsletter page
 const EMAIL = /^[^\s@<>()[\]\\,;:"]+@[^\s@<>()[\]\\,;:"]+\.[a-z]{2,}$/i;
 
 async function redis(commands) {

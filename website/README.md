@@ -200,3 +200,7 @@ Builds contains five projects and the Mollick ten-hour note. The wedding tracker
 The guide now has 52 words. Its ten debate questions each reveal a side-specific follow-up. `/api/debate-votes` uses the existing Upstash variables and maintains one choice per browser per question. Counts are in Redis hashes `debate:v1:<id>:counts`, with fields `0` and `1`. No totals appear in the UI yet. When editing debate text keep IDs and answer order stable, or use a new ID for materially different choices. The guide regenerates from `guide-levels.json`. Builds is hand-written.
 
 Featured builds use a photo or screenshot beside a short description and collapsed prompts. The wedding tracker preview shows the public workbook's All tasks sheet. Mary's personal site is cropped from the [published personalization tutorial](https://www.youtube.com/watch?v=V_DVa4fi3q0&t=1844s), and the race coach shows the [El Cruce training page](https://el-cruce-training.vercel.app/). Learn-topic source links and the rationale for the two deep-end additions are in [the research note](../02_RESEARCH/2026-11-25-guide-big-questions.md).
+
+## Newsletter page (2026-12-31)
+
+`newsletter.html` is a signup-only page at outofourdepth.com/newsletter, made for links in posts (Josh). It uses the homepage styles and the same `/api/subscribe` form, saved with source `newsletter`. `/subscribe` still goes to YouTube.

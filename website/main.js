@@ -213,7 +213,7 @@
       fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ email: email, website: notes.website.value })
+        body: JSON.stringify({ email: email, website: notes.website.value, source: notes.getAttribute('data-source') || undefined })
       })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
         .then(function (res) {
