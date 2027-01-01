@@ -27,6 +27,12 @@ window.OOOD = {
   episodes: [
     // episodes:start
     {
+      id: 'ExTyajbBjW8', number: '020', title: 'Our Predictions for AI in 2027 and What the Heck Happened in 2026',
+      published: '2026-12-31T23:00:02+00:00',
+      url: 'https://www.youtube.com/watch?v=ExTyajbBjW8',
+      thumbnail: 'https://i.ytimg.com/vi/ExTyajbBjW8/maxresdefault.jpg'
+    },
+    {
       id: '1SH6oYOrWtE', number: '019', title: 'What Happens When You Hit Send on ChatGPT?!',
       published: '2026-12-29T22:48:47+00:00',
       url: 'https://www.youtube.com/watch?v=1SH6oYOrWtE',
